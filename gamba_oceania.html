@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>中学地理　オセアニア州</title>
+<style>
+:root{
+  --pri:#16a34a;--pri-d:#14532d;--pri-l:#bbf7d0;
+  --pink:#db2777;--pink-d:#9d174d;--pink-bg:#fce7f3;
+  --gray:#6b7280;--light:#f0fdf4;--card:#fff;
+  --radius:14px;--shadow:0 4px 18px rgba(0,0,0,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{background:#f0fdf4;font-family:'Helvetica Neue',Arial,'Hiragino Sans',sans-serif;color:#1e293b;}
+header{background:linear-gradient(135deg,var(--pri-d),var(--pri));color:#fff;text-align:center;padding:28px 20px 22px;}
+header h1{font-size:clamp(1.3rem,4vw,2rem);font-weight:900;letter-spacing:.04em;}
+header p{margin-top:6px;font-size:.93rem;opacity:.88;}
+.units{max-width:860px;margin:30px auto;padding:0 16px;}
+.unit-card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);margin-bottom:32px;overflow:hidden;}
+.unit-header{background:linear-gradient(90deg,var(--pri-d),var(--pri));color:#fff;padding:14px 22px;display:flex;align-items:center;gap:12px;}
+.unit-num{background:#fff;color:var(--pri-d);font-weight:900;font-size:1.1rem;border-radius:50%;width:36px;height:36px;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.unit-header h2{font-size:1.1rem;font-weight:800;}
+.unit-body{padding:22px;}
+.exp-img{margin:14px 0;}
+.exp-text{line-height:1.95;font-size:.97rem;margin:10px 0;}
+.exp-text p{margin-bottom:.85em;}
+.exp-text h3{font-size:.97rem;color:var(--pri-d);margin:1em 0 .5em;border-left:3px solid var(--pri);padding-left:8px;font-weight:800;}
+.pt-box{background:#dcfce7;border-left:4px solid #16a34a;border-radius:0 8px 8px 0;padding:11px 15px;margin:10px 0;font-size:.91rem;line-height:1.8;}
+.warn-box{background:#fee2e2;border-left:4px solid #dc2626;border-radius:0 8px 8px 0;padding:11px 15px;margin:10px 0;font-size:.91rem;line-height:1.8;}
+.memo-box{background:#f0fdf4;border-left:4px solid #16a34a;border-radius:0 8px 8px 0;padding:11px 15px;margin:10px 0;font-size:.88rem;line-height:1.8;}
+.amber-box{background:#fef3c7;border-left:4px solid #b45309;border-radius:0 8px 8px 0;padding:11px 15px;margin:10px 0;font-size:.91rem;line-height:1.8;}
+.info-box{background:#f0fdff;border-left:4px solid #0e7490;border-radius:0 8px 8px 0;padding:11px 15px;margin:10px 0;font-size:.91rem;line-height:1.8;}
+.eq-box{background:#f8fafc;border:1.5px solid #e2e8f0;border-radius:10px;padding:14px;margin:10px 0;text-align:center;}
+.eq-box .eq{font-size:1rem;font-weight:800;color:var(--pri-d);letter-spacing:.03em;}
+.exp-tbl{width:100%;border-collapse:collapse;font-size:.85rem;margin:10px 0;}
+.exp-tbl th{background:var(--pri);color:#fff;padding:8px 10px;text-align:left;}
+.exp-tbl td{padding:8px 10px;border-bottom:1px solid #e5e7eb;vertical-align:top;line-height:1.65;}
+.exp-tbl tr:nth-child(even) td{background:#f9fafb;}
+.exp-tbl .nc{font-weight:700;white-space:nowrap;}
+.badge-p{background:#dcfce7;color:#14532d;border:1px solid #bbf7d0;font-size:.68rem;font-weight:700;padding:1px 7px;border-radius:10px;display:inline-block;margin-left:4px;}
+.kw-list{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 16px;}
+.kw{background:var(--pri-l);color:var(--pri-d);border-radius:20px;padding:4px 14px;font-size:.88rem;font-weight:700;}
+/* mini-test toggle */
+.mini-btn{display:flex;align-items:center;gap:8px;cursor:pointer;user-select:none;background:var(--pink-bg);border:2.5px solid var(--pink);color:var(--pink-d);font-size:.97rem;font-weight:800;padding:10px 22px;border-radius:40px;margin:14px 0 0;transition:.2s;}
+.mini-btn:hover{background:var(--pink);color:#fff;}
+.mini-section{display:none;margin-top:16px;background:#fdf2f8;border:2px solid #f9a8d4;border-radius:12px;padding:18px;}
+.mini-section.open{display:block;}
+.q-block{margin-bottom:22px;}
+.q-block h4{font-size:.98rem;font-weight:800;color:var(--pri-d);margin-bottom:10px;}
+/* Word bank chips */
+.mchips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0;}
+.mchip{background:#fff;border:2.5px solid var(--pink);color:var(--pink-d);border-radius:20px;padding:5px 16px;font-size:.93rem;font-weight:700;cursor:pointer;transition:.18s;}
+.mchip:hover{background:var(--pink);color:#fff;}
+.mchip.used{opacity:.35;pointer-events:none;}
+/* Blanks */
+.mdz-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:8px 0;}
+.mdz{display:inline-flex;align-items:center;justify-content:center;min-width:80px;height:36px;border:2.5px dashed var(--pink);border-radius:8px;padding:0 10px;font-size:.93rem;font-weight:700;cursor:pointer;color:var(--pink-d);transition:.18s;background:#fff;}
+.mdz.filled{border-style:solid;background:#fce7f3;}
+.mdz.correct{border-color:#16a34a;background:#dcfce7;color:#166534;}
+.mdz.wrong{border-color:#dc2626;background:#fee2e2;color:#991b1b;}
+.mdz-label{font-size:.9rem;color:#374151;}
+/* 4択 */
+.choice-list{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0;}
+@media(max-width:480px){.choice-list{grid-template-columns:1fr;}}
+.choice-btn{padding:10px 14px;border:2.5px solid #d1d5db;border-radius:10px;background:#fff;font-size:.93rem;cursor:pointer;text-align:left;transition:.18s;}
+.choice-btn:hover{border-color:var(--pri);background:var(--pri-l);}
+.choice-btn.correct{border-color:#16a34a;background:#dcfce7;color:#166534;font-weight:700;}
+.choice-btn.wrong{border-color:#dc2626;background:#fee2e2;color:#991b1b;}
+.choice-btn:disabled{cursor:default;}
+/* Check / Sample buttons */
+.btn-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;}
+.check-btn{background:var(--pri);color:#fff;border:none;border-radius:22px;padding:8px 22px;font-size:.93rem;font-weight:700;cursor:pointer;transition:.18s;}
+.check-btn:hover{background:var(--pri-d);}
+.sample-btn{background:#fff;color:var(--gray);border:2px solid #d1d5db;border-radius:22px;padding:8px 22px;font-size:.93rem;font-weight:700;cursor:pointer;transition:.18s;}
+.sample-btn:hover{background:#f3f4f6;}
+.msample{display:none;background:#fef9c3;border:1.5px solid #fbbf24;border-radius:8px;padding:8px 14px;font-size:.9rem;margin-top:8px;}
+.msample.show{display:block;}
+.fb-msg{font-size:.9rem;margin-top:6px;font-weight:600;}
+/* Score pips */
+.mini-score-row{display:flex;gap:6px;align-items:center;margin-bottom:10px;}
+.mini-score-pip{width:14px;height:14px;border-radius:50%;background:#e5e7eb;border:2px solid #d1d5db;transition:.3s;}
+.mini-score-pip.pass{background:#16a34a;border-color:#166534;}
+/* Pass banner */
+.pass-banner{display:none;background:linear-gradient(90deg,#166534,#16a34a);color:#fff;text-align:center;padding:16px;border-radius:10px;margin-top:16px;font-size:1.1rem;font-weight:900;}
+.pass-banner.show{display:block;}
+canvas#confetti-canvas{position:fixed;top:0;left:0;pointer-events:none;width:100%;height:100%;z-index:9999;}
+
+header{position:relative;}
+.back-link{display:inline-flex;align-items:center;gap:5px;background:rgba(255,255,255,.15);color:#fff;border:1.5px solid rgba(255,255,255,.55);border-radius:20px;padding:5px 14px;font-size:.78rem;font-weight:700;text-decoration:none;margin-bottom:10px;transition:.18s;}
+.back-link:hover{background:rgba(255,255,255,.32);}
+
+.bottom-nav{max-width:860px;margin:28px auto 10px;padding:0 16px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap;}
+.nav-btn{display:inline-flex;align-items:center;gap:6px;border-radius:24px;padding:11px 24px;font-size:.92rem;font-weight:700;text-decoration:none;transition:.18s;border:2px solid var(--pri);}
+.nav-btn.nav-back{background:#fff;color:var(--pri-d);}
+.nav-btn.nav-back:hover{background:var(--pri-l);}
+.nav-btn.nav-next{background:var(--pri);color:#fff;}
+.nav-btn.nav-next:hover{background:var(--pri-d);}
+.nav-btn.nav-disabled{background:#f1f5f9;color:#94a3b8;border-color:#e2e8f0;cursor:default;pointer-events:none;}
+
+
+.q-img{width:100%;max-width:100%;display:block;margin:0 0 12px;border-radius:10px;border:1px solid #e5e7eb;}
+
+</style>
+</head>
+<body>
+<canvas id="confetti-canvas"></canvas>
+<header>
+  <div style="text-align:left;"><a class="back-link" href="geo_index.html">← 単元一覧に戻る</a></div>
+  <h1>🦘 オセアニア州</h1>
+  <p>中学地理　地図で確認・ミニテストで実力チェック</p>
+</header>
+<div class="units">
+
+<div class="unit-card" id="card_kubun">
+  <div class="unit-header">
+    <div class="unit-num">1</div>
+    <h2>オセアニア州の区分</h2>
+  </div>
+  <div class="unit-body">
+    <div class="exp-img"><img  src="img/oc_kubun_ans.png" style="width:100%;border-radius:10px;" onerror="this.outerHTML='<div style=&quot;padding:22px;border:2px dashed #86efac;border-radius:10px;text-align:center;color:#166534;font-size:.85rem;&quot;>🖼 図は準備中です（img/oc_kubun_ans.png）</div>'"><div style="font-size:.8rem;color:var(--gray);text-align:center;margin-top:4px;">オセアニア州の区分</div></div>
+    <div class="exp-text"><p>オセアニア州は、<b>オーストラリア大陸</b>と<b>ニュージーランド</b>、そして太平洋にちらばる数千の島々からなります。島々は3つの地域に分けられ、<b>ミクロネシア</b>は「小さな島々」、<b>ポリネシア</b>は「たくさんの島」、<b>メラネシア</b>は「黒い島々」という意味です。<b>ハワイ諸島</b>はポリネシアに入ります。</p><p>オーストラリアは、もとイギリスの植民地です。国土の大部分は雨の少ない地域で砂漠が多く、「<b>乾燥大陸</b>」と呼ばれます。南半球にあるので、季節は日本と逆で、12〜2月が夏です。</p><p>ニュージーランドは<b>温帯</b>で、<b>羊</b>の頭数が人口より多い国です。2024年は羊が約2,360万頭、人口が約530万人で、羊は人の約4.5倍です（1982年ごろは約22倍もいました）。火山が多い国でもあります。</p><p>ミクロネシア・ポリネシア・メラネシアの島々には、<b>さんご礁</b>や火山島が多くあります。さんご礁の島（ツバルやキリバスなど）は低い土地が多く、海面上昇で国土が水没する危機にあります。</p><div class="pt-box"><b>ミクロネシア</b>＝小さな島々／<b>ポリネシア</b>＝たくさんの島（ハワイ諸島）／<b>メラネシア</b>＝黒い島々<br><b>オーストラリア</b>＝もとイギリス領の乾燥大陸／<b>ニュージーランド</b>＝温帯で羊が人口より多い・火山が多い</div></div>
+    <div class="kw-list"></div>
+    <button class="mini-btn" onclick="toggleMini('kubun')">
+      🧪 ミニテストに挑戦！
+      <span id="mini-badge-kubun" style="background:#fff;color:var(--pink-d);border-radius:12px;padding:2px 10px;font-size:.82rem;margin-left:8px;">0 / 5</span>
+    </button>
+    <div class="mini-section" id="mini_kubun">
+      <div class="mini-score-row" id="pips_kubun"><div class="mini-score-pip" id="pip_kubun_1"></div><div class="mini-score-pip" id="pip_kubun_2"></div><div class="mini-score-pip" id="pip_kubun_3"></div><div class="mini-score-pip" id="pip_kubun_4"></div><div class="mini-score-pip" id="pip_kubun_5"></div></div>
+<div class="q-block" id="qblock_kubun_q1">
+  <h4>Q1. 地図の①〜⑥に当てはまる語句を語群から選んで入れましょう。</h4>
+  <img class="q-img" src="img/oc_kubun_num.png"  onerror="this.outerHTML='<div style=&quot;padding:22px;border:2px dashed #86efac;border-radius:10px;text-align:center;color:#166534;font-size:.85rem;&quot;>🖼 図は準備中です（img/oc_kubun_num.png）</div>'">
+  <div class="mchips" id="chips_kubun_q1"></div>
+  <div class="mdz-row"><span class="mdz-label">①</span><span class="mdz" id="mdz_kubun_q1_0" onclick="returnChip('kubun',1,0)">&nbsp;</span> <span class="mdz-label">②</span><span class="mdz" id="mdz_kubun_q1_1" onclick="returnChip('kubun',1,1)">&nbsp;</span> <span class="mdz-label">③</span><span class="mdz" id="mdz_kubun_q1_2" onclick="returnChip('kubun',1,2)">&nbsp;</span> <span class="mdz-label">④</span><span class="mdz" id="mdz_kubun_q1_3" onclick="returnChip('kubun',1,3)">&nbsp;</span> <span class="mdz-label">⑤</span><span class="mdz" id="mdz_kubun_q1_4" onclick="returnChip('kubun',1,4)">&nbsp;</span> <span class="mdz-label">⑥</span><span class="mdz" id="mdz_kubun_q1_5" onclick="returnChip('kubun',1,5)">&nbsp;</span></div>
+  <div class="btn-row">
+    <button class="check-btn" onclick="checkMiniBank('kubun',1)">✔ 答え合わせ</button>
+    <button class="sample-btn" onclick="showSample('kubun',1)">💡 答えを見る</button>
+  </div>
+  <div class="fb-msg" id="fb_kubun_q1"></div>
+  <div class="msample" id="samp_kubun_q1">答え: ①=ミクロネシア / ②=ポリネシア / ③=メラネシア / ④=オーストラリア / ⑤=ニュージーランド / ⑥=乾燥</div>
+</div><div class="q-block" id="qblock_kubun_q2">
+  <h4>Q2. ミクロネシアは「[①]」、ポリネシアは「[②]」、メラネシアは「[③]」という意味。</h4>
+  <div class="mchips" id="chips_kubun_q2"></div>
+  <div class="mdz-row"><span class="mdz-label">①</span><span class="mdz" id="mdz_kubun_q2_0" onclick="returnChip('kubun',2,0)">&nbsp;</span> <span class="mdz-label">②</span><span class="mdz" id="mdz_kubun_q2_1" onclick="returnChip('kubun',2,1)">&nbsp;</span> <span class="mdz-label">③</span><span class="mdz" id="mdz_kubun_q2_2" onclick="returnChip('kubun',2,2)">&nbsp;</span></div>
+  <div class="btn-row">
+    <button class="check-btn" onclick="checkMiniBank('kubun',2)">✔ 答え合わせ</button>
+    <button class="sample-btn" onclick="showSample('kubun',2)">💡 答えを見る</button>
+  </div>
+  <div class="fb-msg" id="fb_kubun_q2"></div>
+  <div class="msample" id="samp_kubun_q2">答え: ①=小さな島々 / ②=たくさんの島 / ③=黒い島々</div>
+</div><div class="q-block" id="qblock_kubun_q3">
+  <h4>Q3. ハワイ諸島は、どの地域に入りますか。</h4>
+  <div class="choice-list" id="choices_kubun_q3"><button class="choice-btn" id="ch_kubun_q3_0" onclick="pick4('kubun',3,0,2,'kubun_q3')">オーストラリア</button><button class="choice-btn" id="ch_kubun_q3_1" onclick="pick4('kubun',3,1,2,'kubun_q3')">ミクロネシア</button><button class="choice-btn" id="ch_kubun_q3_2" onclick="pick4('kubun',3,2,2,'kubun_q3')">ポリネシア</button><button class="choice-btn" id="ch_kubun_q3_3" onclick="pick4('kubun',3,3,2,'kubun_q3')">メラネシア</button></div>
+  <div class="fb-msg" id="fb_kubun_q3"></div>
+  <div class="msample" id="samp_kubun_q3">正解: ポリネシア　ハワイ諸島はポリネシアに入ります。</div>
+</div><div class="q-block" id="qblock_kubun_q4">
+  <h4>Q4. 「羊の頭数が人口より多い」ことで有名な、温帯の国は？</h4>
+  <div class="choice-list" id="choices_kubun_q4"><button class="choice-btn" id="ch_kubun_q4_0" onclick="pick4('kubun',4,0,3,'kubun_q4')">オーストラリア</button><button class="choice-btn" id="ch_kubun_q4_1" onclick="pick4('kubun',4,1,3,'kubun_q4')">フィジー</button><button class="choice-btn" id="ch_kubun_q4_2" onclick="pick4('kubun',4,2,3,'kubun_q4')">パプアニューギニア</button><button class="choice-btn" id="ch_kubun_q4_3" onclick="pick4('kubun',4,3,3,'kubun_q4')">ニュージーランド</button></div>
+  <div class="fb-msg" id="fb_kubun_q4"></div>
+  <div class="msample" id="samp_kubun_q4">正解: ニュージーランド　ニュージーランドです。火山が多い国でもあります。</div>
+</div><div class="q-block" id="qblock_kubun_q5">
+  <h4>Q5. オーストラリアが「乾燥大陸」と呼ばれる理由は？</h4>
+  <div class="choice-list" id="choices_kubun_q5"><button class="choice-btn" id="ch_kubun_q5_0" onclick="pick4('kubun',5,0,1,'kubun_q5')">火山が多いから</button><button class="choice-btn" id="ch_kubun_q5_1" onclick="pick4('kubun',5,1,1,'kubun_q5')">砂漠が多いから</button><button class="choice-btn" id="ch_kubun_q5_2" onclick="pick4('kubun',5,2,1,'kubun_q5')">熱帯雨林におおわれているから</button><button class="choice-btn" id="ch_kubun_q5_3" onclick="pick4('kubun',5,3,1,'kubun_q5')">一年中雪が降るから</button></div>
+  <div class="fb-msg" id="fb_kubun_q5"></div>
+  <div class="msample" id="samp_kubun_q5">正解: 砂漠が多いから　国土の大部分が雨の少ない地域で、砂漠が多いためです。</div>
+</div>
+      <div class="pass-banner" id="pass_kubun">🎉 この単元クリア！すばらしい！ 🎉</div>
+    </div>
+  </div>
+</div>
+
+<div class="unit-card" id="card_hito">
+  <div class="unit-header">
+    <div class="unit-num">2</div>
+    <h2>人々のくらし（先住民・白豪主義・多文化社会）</h2>
+  </div>
+  <div class="unit-body">
+    <div class="exp-text"><p>オセアニア州の人々は<b>キリスト教徒</b>が多いです。オーストラリアの先住民は<b>アボリジニ</b>、ニュージーランドの先住民は<b>マオリ</b>族です。</p><p>オーストラリアでは、20世紀初めから<b>白豪主義</b>という政策がとられ、ヨーロッパ系白人以外の移民が制限されていました。この政策は1970年代以降になくなり、非ヨーロッパ系の移民も認められました。</p><p>ベトナム戦争のときの難民や、ホンコンが中国に返還されたときの移民を多く受け入れ、特に<b>アジア</b>系の移民が増えました。現在は、さまざまな国からの移民を受け入れ、いろいろな文化が混ざり合う<b>多文化社会</b>になっています。</p><div class="pt-box">先住民は、オーストラリア＝<b>アボリジニ</b>、ニュージーランド＝<b>マオリ</b>族<br><b>白豪主義</b>＝白人以外の移民を制限した政策（1970年代以降なくなる）<br><b>アジア</b>系の移民が増え、<b>多文化社会</b>になった</div></div>
+    <div class="kw-list"></div>
+    <button class="mini-btn" onclick="toggleMini('hito')">
+      🧪 ミニテストに挑戦！
+      <span id="mini-badge-hito" style="background:#fff;color:var(--pink-d);border-radius:12px;padding:2px 10px;font-size:.82rem;margin-left:8px;">0 / 5</span>
+    </button>
+    <div class="mini-section" id="mini_hito">
+      <div class="mini-score-row" id="pips_hito"><div class="mini-score-pip" id="pip_hito_1"></div><div class="mini-score-pip" id="pip_hito_2"></div><div class="mini-score-pip" id="pip_hito_3"></div><div class="mini-score-pip" id="pip_hito_4"></div><div class="mini-score-pip" id="pip_hito_5"></div></div>
+<div class="q-block" id="qblock_hito_q1">
+  <h4>Q1. オセアニア州の人々は[①]教徒が多い。オーストラリアの先住民は[②]、ニュージーランドの先住民は[③]族。</h4>
+  <div class="mchips" id="chips_hito_q1"></div>
+  <div class="mdz-row"><span class="mdz-label">①</span><span class="mdz" id="mdz_hito_q1_0" onclick="returnChip('hito',1,0)">&nbsp;</span> <span class="mdz-label">②</span><span class="mdz" id="mdz_hito_q1_1" onclick="returnChip('hito',1,1)">&nbsp;</span> <span class="mdz-label">③</span><span class="mdz" id="mdz_hito_q1_2" onclick="returnChip('hito',1,2)">&nbsp;</span></div>
+  <div class="btn-row">
+    <button class="check-btn" onclick="checkMiniBank('hito',1)">✔ 答え合わせ</button>
+    <button class="sample-btn" onclick="showSample('hito',1)">💡 答えを見る</button>
+  </div>
+  <div class="fb-msg" id="fb_hito_q1"></div>
+  <div class="msample" id="samp_hito_q1">答え: ①=キリスト / ②=アボリジニ / ③=マオリ</div>
+</div><div class="q-block" id="qblock_hito_q2">
+  <h4>Q2. オーストラリアでは20世紀初めから[①]主義という政策で白人以外の移民が制限されていたが、1970年代以降なくなり、特に[②]系の移民が増え、さまざまな文化が混在する[③]社会になっている。</h4>
+  <div class="mchips" id="chips_hito_q2"></div>
+  <div class="mdz-row"><span class="mdz-label">①</span><span class="mdz" id="mdz_hito_q2_0" onclick="returnChip('hito',2,0)">&nbsp;</span> <span class="mdz-label">②</span><span class="mdz" id="mdz_hito_q2_1" onclick="returnChip('hito',2,1)">&nbsp;</span> <span class="mdz-label">③</span><span class="mdz" id="mdz_hito_q2_2" onclick="returnChip('hito',2,2)">&nbsp;</span></div>
+  <div class="btn-row">
+    <button class="check-btn" onclick="checkMiniBank('hito',2)">✔ 答え合わせ</button>
+    <button class="sample-btn" onclick="showSample('hito',2)">💡 答えを見る</button>
+  </div>
+  <div class="fb-msg" id="fb_hito_q2"></div>
+  <div class="msample" id="samp_hito_q2">答え: ①=白豪 / ②=アジア / ③=多文化</div>
+</div><div class="q-block" id="qblock_hito_q3">
+  <h4>Q3. オーストラリアで、ヨーロッパ系白人以外の移民を制限していた政策は？</h4>
+  <div class="choice-list" id="choices_hito_q3"><button class="choice-btn" id="ch_hito_q3_0" onclick="pick4('hito',3,0,2,'hito_q3')">プランテーション</button><button class="choice-btn" id="ch_hito_q3_1" onclick="pick4('hito',3,1,2,'hito_q3')">アパルトヘイト</button><button class="choice-btn" id="ch_hito_q3_2" onclick="pick4('hito',3,2,2,'hito_q3')">白豪主義</button><button class="choice-btn" id="ch_hito_q3_3" onclick="pick4('hito',3,3,2,'hito_q3')">モノカルチャー</button></div>
+  <div class="fb-msg" id="fb_hito_q3"></div>
+  <div class="msample" id="samp_hito_q3">正解: 白豪主義　白豪主義です。1970年代以降になくなりました。</div>
+</div><div class="q-block" id="qblock_hito_q4">
+  <h4>Q4. ニュージーランドの先住民は？</h4>
+  <div class="choice-list" id="choices_hito_q4"><button class="choice-btn" id="ch_hito_q4_0" onclick="pick4('hito',4,0,1,'hito_q4')">アイヌ</button><button class="choice-btn" id="ch_hito_q4_1" onclick="pick4('hito',4,1,1,'hito_q4')">マオリ族</button><button class="choice-btn" id="ch_hito_q4_2" onclick="pick4('hito',4,2,1,'hito_q4')">アボリジニ</button><button class="choice-btn" id="ch_hito_q4_3" onclick="pick4('hito',4,3,1,'hito_q4')">インディオ</button></div>
+  <div class="fb-msg" id="fb_hito_q4"></div>
+  <div class="msample" id="samp_hito_q4">正解: マオリ族　ニュージーランドの先住民はマオリ族です。アボリジニはオーストラリアの先住民です。</div>
+</div><div class="q-block" id="qblock_hito_q5">
+  <h4>Q5. 現在のオーストラリアが「多文化社会」といわれる理由は？</h4>
+  <div class="choice-list" id="choices_hito_q5"><button class="choice-btn" id="ch_hito_q5_0" onclick="pick4('hito',5,0,2,'hito_q5')">先住民だけが住んでいるから</button><button class="choice-btn" id="ch_hito_q5_1" onclick="pick4('hito',5,1,2,'hito_q5')">外国人の入国を禁止しているから</button><button class="choice-btn" id="ch_hito_q5_2" onclick="pick4('hito',5,2,2,'hito_q5')">さまざまな国からの移民を受け入れているから</button><button class="choice-btn" id="ch_hito_q5_3" onclick="pick4('hito',5,3,2,'hito_q5')">白人以外の移民を制限しているから</button></div>
+  <div class="fb-msg" id="fb_hito_q5"></div>
+  <div class="msample" id="samp_hito_q5">正解: さまざまな国からの移民を受け入れているから　さまざまな国からの移民を受け入れ、いろいろな文化が混在する社会になっているためです。</div>
+</div>
+      <div class="pass-banner" id="pass_hito">🎉 この単元クリア！すばらしい！ 🎉</div>
+    </div>
+  </div>
+</div>
+
+<div class="unit-card" id="card_boeki">
+  <div class="unit-header">
+    <div class="unit-num">3</div>
+    <h2>オーストラリアの貿易</h2>
+  </div>
+  <div class="unit-body">
+    <div class="exp-img"><img  src="img/oc_boeki_ans.png" style="width:100%;border-radius:10px;" onerror="this.outerHTML='<div style=&quot;padding:22px;border:2px dashed #86efac;border-radius:10px;text-align:center;color:#166534;font-size:.85rem;&quot;>🖼 図は準備中です（img/oc_boeki_ans.png）</div>'"><div style="font-size:.8rem;color:var(--gray);text-align:center;margin-top:4px;">貿易相手国（1960年と2024年）</div></div>
+    <div class="exp-text"><p>オーストラリアは、かつて<b>イギリス</b>の植民地でした。そのため、1960年代の貿易相手国の1位はイギリス（31%）でした。2024年は、1位が<b>中国</b>（約25%）、2位がアメリカ（約11%）、3位が<b>日本</b>（約9%）、4位が韓国で、近隣のアジアの国々との結びつきが強くなっています。</p><p>輸出品も大きく変わりました。1960年は1位が<b>羊毛</b>（40.5%）で、小麦・肉類が続きました。2024年は1位が<b>鉄鉱石</b>（19.3%）、2位が<b>石炭</b>（13.2%）、3位が天然ガス（10.5%）です。中国や韓国の工業化が進んで鉄鋼業がさかんになり、質の良いオーストラリアの石炭・鉄鉱石が、たくさん必要とされるようになったからです。</p><p>日本にとっても、鉄鉱石と石炭の輸入相手国は<b>オーストラリア</b>です。2015年には日豪EPA（経済連携協定）が発効し、牛肉などの貿易が広がりました。なお、2024年の割合は、商品とサービスの輸出の合計に対するものです。</p><div class="pt-box">貿易相手国は、1960年＝<b>イギリス</b>が1位、2024年＝<b>中国</b>が1位<br>輸出品は、<b>羊毛</b>（1960年）から<b>鉄鉱石・石炭</b>（2024年）へ<br>日本にとって鉄鉱石・石炭の最大の輸入相手国は<b>オーストラリア</b></div></div>
+    <div class="kw-list"></div>
+    <button class="mini-btn" onclick="toggleMini('boeki')">
+      🧪 ミニテストに挑戦！
+      <span id="mini-badge-boeki" style="background:#fff;color:var(--pink-d);border-radius:12px;padding:2px 10px;font-size:.82rem;margin-left:8px;">0 / 6</span>
+    </button>
+    <div class="mini-section" id="mini_boeki">
+      <div class="mini-score-row" id="pips_boeki"><div class="mini-score-pip" id="pip_boeki_1"></div><div class="mini-score-pip" id="pip_boeki_2"></div><div class="mini-score-pip" id="pip_boeki_3"></div><div class="mini-score-pip" id="pip_boeki_4"></div><div class="mini-score-pip" id="pip_boeki_5"></div><div class="mini-score-pip" id="pip_boeki_6"></div></div>
+<div class="q-block" id="qblock_boeki_q1">
+  <h4>Q1. オーストラリアは[①]の植民地だったため、1960年代の貿易相手国の1位は[①]だった。2024年は1位が[②]で、アメリカ・[③]・韓国などが続く。</h4>
+  <div class="mchips" id="chips_boeki_q1"></div>
+  <div class="mdz-row"><span class="mdz-label">①</span><span class="mdz" id="mdz_boeki_q1_0" onclick="returnChip('boeki',1,0)">&nbsp;</span> <span class="mdz-label">②</span><span class="mdz" id="mdz_boeki_q1_1" onclick="returnChip('boeki',1,1)">&nbsp;</span> <span class="mdz-label">③</span><span class="mdz" id="mdz_boeki_q1_2" onclick="returnChip('boeki',1,2)">&nbsp;</span></div>
+  <div class="btn-row">
+    <button class="check-btn" onclick="checkMiniBank('boeki',1)">✔ 答え合わせ</button>
+    <button class="sample-btn" onclick="showSample('boeki',1)">💡 答えを見る</button>
+  </div>
+  <div class="fb-msg" id="fb_boeki_q1"></div>
+  <div class="msample" id="samp_boeki_q1">答え: ①=イギリス / ②=中国 / ③=日本</div>
+</div><div class="q-block" id="qblock_boeki_q2">
+  <h4>Q2. このグラフのⒷに当てはまる国は？（2024年）</h4>
+  <img class="q-img" src="img/oc_boeki_q.png"  onerror="this.outerHTML='<div style=&quot;padding:22px;border:2px dashed #86efac;border-radius:10px;text-align:center;color:#166534;font-size:.85rem;&quot;>🖼 図は準備中です（img/oc_boeki_q.png）</div>'">
+  <div class="choice-list" id="choices_boeki_q2"><button class="choice-btn" id="ch_boeki_q2_0" onclick="pick4('boeki',2,0,3,'boeki_q2')">イギリス</button><button class="choice-btn" id="ch_boeki_q2_1" onclick="pick4('boeki',2,1,3,'boeki_q2')">日本</button><button class="choice-btn" id="ch_boeki_q2_2" onclick="pick4('boeki',2,2,3,'boeki_q2')">アメリカ</button><button class="choice-btn" id="ch_boeki_q2_3" onclick="pick4('boeki',2,3,3,'boeki_q2')">中国</button></div>
+  <div class="fb-msg" id="fb_boeki_q2"></div>
+  <div class="msample" id="samp_boeki_q2">正解: 中国　Ⓑは中国です。2024年の貿易相手国の1位です。</div>
+</div><div class="q-block" id="qblock_boeki_q3">
+  <h4>Q3. このグラフのⓆに当てはまる輸出品は？（2024年）</h4>
+  <img class="q-img" src="img/oc_yushutsu_q.png"  onerror="this.outerHTML='<div style=&quot;padding:22px;border:2px dashed #86efac;border-radius:10px;text-align:center;color:#166534;font-size:.85rem;&quot;>🖼 図は準備中です（img/oc_yushutsu_q.png）</div>'">
+  <div class="choice-list" id="choices_boeki_q3"><button class="choice-btn" id="ch_boeki_q3_0" onclick="pick4('boeki',3,0,1,'boeki_q3')">米</button><button class="choice-btn" id="ch_boeki_q3_1" onclick="pick4('boeki',3,1,1,'boeki_q3')">鉄鉱石</button><button class="choice-btn" id="ch_boeki_q3_2" onclick="pick4('boeki',3,2,1,'boeki_q3')">バナナ</button><button class="choice-btn" id="ch_boeki_q3_3" onclick="pick4('boeki',3,3,1,'boeki_q3')">羊毛</button></div>
+  <div class="fb-msg" id="fb_boeki_q3"></div>
+  <div class="msample" id="samp_boeki_q3">正解: 鉄鉱石　Ⓠは鉄鉱石です。Ⓡは石炭です。</div>
+</div><div class="q-block" id="qblock_boeki_q4">
+  <h4>Q4. 1960年のオーストラリアの輸出品の1位は？</h4>
+  <div class="choice-list" id="choices_boeki_q4"><button class="choice-btn" id="ch_boeki_q4_0" onclick="pick4('boeki',4,0,2,'boeki_q4')">石炭</button><button class="choice-btn" id="ch_boeki_q4_1" onclick="pick4('boeki',4,1,2,'boeki_q4')">鉄鉱石</button><button class="choice-btn" id="ch_boeki_q4_2" onclick="pick4('boeki',4,2,2,'boeki_q4')">羊毛</button><button class="choice-btn" id="ch_boeki_q4_3" onclick="pick4('boeki',4,3,2,'boeki_q4')">金</button></div>
+  <div class="fb-msg" id="fb_boeki_q4"></div>
+  <div class="msample" id="samp_boeki_q4">正解: 羊毛　1960年の1位は羊毛（40.5%）で、小麦や肉類が続きました。</div>
+</div><div class="q-block" id="qblock_boeki_q5">
+  <h4>Q5. 鉄鉱石と石炭が、輸出の上位になった理由は？</h4>
+  <div class="choice-list" id="choices_boeki_q5"><button class="choice-btn" id="ch_boeki_q5_0" onclick="pick4('boeki',5,0,3,'boeki_q5')">オーストラリアで鉄道が発達したから</button><button class="choice-btn" id="ch_boeki_q5_1" onclick="pick4('boeki',5,1,3,'boeki_q5')">羊毛の値段が下がったから</button><button class="choice-btn" id="ch_boeki_q5_2" onclick="pick4('boeki',5,2,3,'boeki_q5')">イギリスがたくさん買うようになったから</button><button class="choice-btn" id="ch_boeki_q5_3" onclick="pick4('boeki',5,3,3,'boeki_q5')">中国や韓国の工業化が進み、鉄鋼業がさかんになったから</button></div>
+  <div class="fb-msg" id="fb_boeki_q5"></div>
+  <div class="msample" id="samp_boeki_q5">正解: 中国や韓国の工業化が進み、鉄鋼業がさかんになったから　中国や韓国で鉄鋼業がさかんになり、質の良い鉄鉱石や石炭が必要とされるようになったからです。</div>
+</div><div class="q-block" id="qblock_boeki_q6">
+  <h4>Q6. 日本にとって、鉄鉱石と石炭の最大の輸入相手国は？</h4>
+  <div class="choice-list" id="choices_boeki_q6"><button class="choice-btn" id="ch_boeki_q6_0" onclick="pick4('boeki',6,0,1,'boeki_q6')">ブラジル</button><button class="choice-btn" id="ch_boeki_q6_1" onclick="pick4('boeki',6,1,1,'boeki_q6')">オーストラリア</button><button class="choice-btn" id="ch_boeki_q6_2" onclick="pick4('boeki',6,2,1,'boeki_q6')">中国</button><button class="choice-btn" id="ch_boeki_q6_3" onclick="pick4('boeki',6,3,1,'boeki_q6')">インドネシア</button></div>
+  <div class="fb-msg" id="fb_boeki_q6"></div>
+  <div class="msample" id="samp_boeki_q6">正解: オーストラリア　オーストラリアです。</div>
+</div>
+      <div class="pass-banner" id="pass_boeki">🎉 この単元クリア！すばらしい！ 🎉</div>
+    </div>
+  </div>
+</div>
+
+<div class="unit-card" id="card_chizu">
+  <div class="unit-header">
+    <div class="unit-num">4</div>
+    <h2>オーストラリアの産業と地形</h2>
+  </div>
+  <div class="unit-body">
+    <div class="exp-img"><img  src="img/oc_chizu_ans.png" style="width:100%;border-radius:10px;" onerror="this.outerHTML='<div style=&quot;padding:22px;border:2px dashed #86efac;border-radius:10px;text-align:center;color:#166534;font-size:.85rem;&quot;>🖼 図は準備中です（img/oc_chizu_ans.png）</div>'"><div style="font-size:.8rem;color:var(--gray);text-align:center;margin-top:4px;">オーストラリアの産業と地形</div></div>
+    <div class="exp-text"><p>オーストラリアは、地域ごとに農業・牧畜・鉱産資源がちがいます。<b>牧羊地帯</b>・<b>牧牛地帯</b>では羊や牛を放牧し、南部の海ぞいは<b>小麦地帯</b>です。内陸の<b>大鑽井（だいさんせい）盆地</b>では、地下水を井戸でくみ上げて牛や羊を育てています。雨が少なくても、地下にたまった水を使えるからです。</p><p>鉱産資源では、<b>鉄鉱石</b>はおもに西部、<b>石炭</b>はおもに東部でとれます。東部を南北にのびる<b>グレートディバイディング山脈</b>のあたりです。石炭は地表近くにあるため、地面を大きくけずって掘る<b>露天掘り</b>で採掘します。北部には、アルミニウムの原料の<b>ボーキサイト</b>や、<b>ウラン</b>の鉱山があります。</p><p>国の西部には<b>グレートサンディー砂漠</b>などの砂漠が広がります。首都は<b>キャンベラ</b>ですが、人口が最大の都市は<b>シドニー</b>（約560万人）です。</p><div class="pt-box"><b>牧羊・牧牛・小麦</b>の地帯、<b>大鑽井盆地</b>は地下水を利用<br><b>鉄鉱石</b>＝西部／<b>石炭</b>＝東部（<b>露天掘り</b>）／北部に<b>ボーキサイト・ウラン</b><br>首都は<b>キャンベラ</b>、人口最大の都市は<b>シドニー</b></div></div>
+    <div class="kw-list"></div>
+    <button class="mini-btn" onclick="toggleMini('chizu')">
+      🧪 ミニテストに挑戦！
+      <span id="mini-badge-chizu" style="background:#fff;color:var(--pink-d);border-radius:12px;padding:2px 10px;font-size:.82rem;margin-left:8px;">0 / 6</span>
+    </button>
+    <div class="mini-section" id="mini_chizu">
+      <div class="mini-score-row" id="pips_chizu"><div class="mini-score-pip" id="pip_chizu_1"></div><div class="mini-score-pip" id="pip_chizu_2"></div><div class="mini-score-pip" id="pip_chizu_3"></div><div class="mini-score-pip" id="pip_chizu_4"></div><div class="mini-score-pip" id="pip_chizu_5"></div><div class="mini-score-pip" id="pip_chizu_6"></div></div>
+<div class="q-block" id="qblock_chizu_q1">
+  <h4>Q1. 地図の②⑥⑦⑨⑩⑫⑬に当てはまる語句を語群から選んで入れましょう。</h4>
+  <img class="q-img" src="img/oc_chizu_num.png"  onerror="this.outerHTML='<div style=&quot;padding:22px;border:2px dashed #86efac;border-radius:10px;text-align:center;color:#166534;font-size:.85rem;&quot;>🖼 図は準備中です（img/oc_chizu_num.png）</div>'">
+  <div class="mchips" id="chips_chizu_q1"></div>
+  <div class="mdz-row"><span class="mdz-label">②</span><span class="mdz" id="mdz_chizu_q1_0" onclick="returnChip('chizu',1,0)">&nbsp;</span> <span class="mdz-label">⑥</span><span class="mdz" id="mdz_chizu_q1_1" onclick="returnChip('chizu',1,1)">&nbsp;</span> <span class="mdz-label">⑦</span><span class="mdz" id="mdz_chizu_q1_2" onclick="returnChip('chizu',1,2)">&nbsp;</span> <span class="mdz-label">⑨</span><span class="mdz" id="mdz_chizu_q1_3" onclick="returnChip('chizu',1,3)">&nbsp;</span> <span class="mdz-label">⑩</span><span class="mdz" id="mdz_chizu_q1_4" onclick="returnChip('chizu',1,4)">&nbsp;</span> <span class="mdz-label">⑫</span><span class="mdz" id="mdz_chizu_q1_5" onclick="returnChip('chizu',1,5)">&nbsp;</span> <span class="mdz-label">⑬</span><span class="mdz" id="mdz_chizu_q1_6" onclick="returnChip('chizu',1,6)">&nbsp;</span></div>
+  <div class="btn-row">
+    <button class="check-btn" onclick="checkMiniBank('chizu',1)">✔ 答え合わせ</button>
+    <button class="sample-btn" onclick="showSample('chizu',1)">💡 答えを見る</button>
+  </div>
+  <div class="fb-msg" id="fb_chizu_q1"></div>
+  <div class="msample" id="samp_chizu_q1">答え: ②=ボーキサイト / ⑥=鉄鉱石 / ⑦=石炭 / ⑨=グレートディバイディング / ⑩=牧羊 / ⑫=グレートサンディー / ⑬=小麦</div>
+</div><div class="q-block" id="qblock_chizu_q2">
+  <h4>Q2. 地図の①③④⑤⑧⑪⑭に当てはまる語句を語群から選んで入れましょう。</h4>
+  <img class="q-img" src="img/oc_chizu_num.png"  onerror="this.outerHTML='<div style=&quot;padding:22px;border:2px dashed #86efac;border-radius:10px;text-align:center;color:#166534;font-size:.85rem;&quot;>🖼 図は準備中です（img/oc_chizu_num.png）</div>'">
+  <div class="mchips" id="chips_chizu_q2"></div>
+  <div class="mdz-row"><span class="mdz-label">①</span><span class="mdz" id="mdz_chizu_q2_0" onclick="returnChip('chizu',2,0)">&nbsp;</span> <span class="mdz-label">③</span><span class="mdz" id="mdz_chizu_q2_1" onclick="returnChip('chizu',2,1)">&nbsp;</span> <span class="mdz-label">④</span><span class="mdz" id="mdz_chizu_q2_2" onclick="returnChip('chizu',2,2)">&nbsp;</span> <span class="mdz-label">⑤</span><span class="mdz" id="mdz_chizu_q2_3" onclick="returnChip('chizu',2,3)">&nbsp;</span> <span class="mdz-label">⑧</span><span class="mdz" id="mdz_chizu_q2_4" onclick="returnChip('chizu',2,4)">&nbsp;</span> <span class="mdz-label">⑪</span><span class="mdz" id="mdz_chizu_q2_5" onclick="returnChip('chizu',2,5)">&nbsp;</span> <span class="mdz-label">⑭</span><span class="mdz" id="mdz_chizu_q2_6" onclick="returnChip('chizu',2,6)">&nbsp;</span></div>
+  <div class="btn-row">
+    <button class="check-btn" onclick="checkMiniBank('chizu',2)">✔ 答え合わせ</button>
+    <button class="sample-btn" onclick="showSample('chizu',2)">💡 答えを見る</button>
+  </div>
+  <div class="fb-msg" id="fb_chizu_q2"></div>
+  <div class="msample" id="samp_chizu_q2">答え: ①=牧牛 / ③=ウラン / ④=大鑽井 / ⑤=牧牛 / ⑧=露天掘り / ⑪=シドニー / ⑭=キャンベラ</div>
+</div><div class="q-block" id="qblock_chizu_q3">
+  <h4>Q3. オーストラリアの首都は[①]で、人口が最大の都市は[②]。ニュージーランドは[③]帯に属する。</h4>
+  <div class="mchips" id="chips_chizu_q3"></div>
+  <div class="mdz-row"><span class="mdz-label">①</span><span class="mdz" id="mdz_chizu_q3_0" onclick="returnChip('chizu',3,0)">&nbsp;</span> <span class="mdz-label">②</span><span class="mdz" id="mdz_chizu_q3_1" onclick="returnChip('chizu',3,1)">&nbsp;</span> <span class="mdz-label">③</span><span class="mdz" id="mdz_chizu_q3_2" onclick="returnChip('chizu',3,2)">&nbsp;</span></div>
+  <div class="btn-row">
+    <button class="check-btn" onclick="checkMiniBank('chizu',3)">✔ 答え合わせ</button>
+    <button class="sample-btn" onclick="showSample('chizu',3)">💡 答えを見る</button>
+  </div>
+  <div class="fb-msg" id="fb_chizu_q3"></div>
+  <div class="msample" id="samp_chizu_q3">答え: ①=キャンベラ / ②=シドニー / ③=温</div>
+</div><div class="q-block" id="qblock_chizu_q4">
+  <h4>Q4. 地表近くの石炭を、地面をけずって掘る採掘方法は？</h4>
+  <div class="choice-list" id="choices_chizu_q4"><button class="choice-btn" id="ch_chizu_q4_0" onclick="pick4('chizu',4,0,3,'chizu_q4')">砂金とり</button><button class="choice-btn" id="ch_chizu_q4_1" onclick="pick4('chizu',4,1,3,'chizu_q4')">坑道掘り</button><button class="choice-btn" id="ch_chizu_q4_2" onclick="pick4('chizu',4,2,3,'chizu_q4')">井戸掘り</button><button class="choice-btn" id="ch_chizu_q4_3" onclick="pick4('chizu',4,3,3,'chizu_q4')">露天掘り</button></div>
+  <div class="fb-msg" id="fb_chizu_q4"></div>
+  <div class="msample" id="samp_chizu_q4">正解: 露天掘り　露天掘りです。オーストラリアの東部で石炭の採掘に使われています。</div>
+</div><div class="q-block" id="qblock_chizu_q5">
+  <h4>Q5. オーストラリアで、鉄鉱石が多くとれる地域は？</h4>
+  <div class="choice-list" id="choices_chizu_q5"><button class="choice-btn" id="ch_chizu_q5_0" onclick="pick4('chizu',5,0,2,'chizu_q5')">南東部</button><button class="choice-btn" id="ch_chizu_q5_1" onclick="pick4('chizu',5,1,2,'chizu_q5')">北東部</button><button class="choice-btn" id="ch_chizu_q5_2" onclick="pick4('chizu',5,2,2,'chizu_q5')">西部</button><button class="choice-btn" id="ch_chizu_q5_3" onclick="pick4('chizu',5,3,2,'chizu_q5')">東部の海ぞい</button></div>
+  <div class="fb-msg" id="fb_chizu_q5"></div>
+  <div class="msample" id="samp_chizu_q5">正解: 西部　鉄鉱石はおもに西部でとれます。石炭は東部です。</div>
+</div><div class="q-block" id="qblock_chizu_q6">
+  <h4>Q6. 大鑽井盆地について、正しい説明は？</h4>
+  <div class="choice-list" id="choices_chizu_q6"><button class="choice-btn" id="ch_chizu_q6_0" onclick="pick4('chizu',6,0,2,'chizu_q6')">石炭の露天掘りがさかんである</button><button class="choice-btn" id="ch_chizu_q6_1" onclick="pick4('chizu',6,1,2,'chizu_q6')">雪が積もる高地である</button><button class="choice-btn" id="ch_chizu_q6_2" onclick="pick4('chizu',6,2,2,'chizu_q6')">地下水を井戸でくみ上げ、牛や羊を育てている</button><button class="choice-btn" id="ch_chizu_q6_3" onclick="pick4('chizu',6,3,2,'chizu_q6')">小麦の大きな畑が広がっている</button></div>
+  <div class="fb-msg" id="fb_chizu_q6"></div>
+  <div class="msample" id="samp_chizu_q6">正解: 地下水を井戸でくみ上げ、牛や羊を育てている　地下水を利用して、牛や羊を育てています。</div>
+</div>
+      <div class="pass-banner" id="pass_chizu">🎉 この単元クリア！すばらしい！ 🎉</div>
+    </div>
+  </div>
+</div>
+
+</div><!-- /units -->
+
+<div class="bottom-nav">
+  <a class="nav-btn nav-back" href="geo_index.html">← 単元一覧に戻る</a>
+  <span class="nav-btn nav-disabled">次の単元へ（準備中）→</span>
+</div>
+<script>
+
+const miniState = {};
+const miniScore = {};
+const miniTotal = {};
+const miniDone = {};
+
+
+miniScore['kubun'] = 0; miniTotal['kubun'] = 5; miniDone['kubun'] = [false, false, false, false, false];
+miniScore['hito'] = 0; miniTotal['hito'] = 5; miniDone['hito'] = [false, false, false, false, false];
+miniScore['boeki'] = 0; miniTotal['boeki'] = 6; miniDone['boeki'] = [false, false, false, false, false, false];
+miniScore['chizu'] = 0; miniTotal['chizu'] = 6; miniDone['chizu'] = [false, false, false, false, false, false];
+
+// ============================================================
+// Toggle mini section
+// ============================================================
+function toggleMini(secId) {
+  const el = document.getElementById('mini_' + secId);
+  el.classList.toggle('open');
+}
+
+// ============================================================
+// Word bank: initialize
+// ============================================================
+function initMiniBank(secId, qNum, words, answers, freeGroups) {
+  const key = secId + '_q' + qNum;
+  miniState[key] = {
+    words: [...words],
+    answers: [...answers],
+    filled: new Array(answers.length).fill(null),
+    chipUsed: new Array(words.length).fill(false),
+    freeGroups: freeGroups || []
+  };
+  // Build chips in shuffled order
+  const container = document.getElementById('chips_' + key);
+  if (!container) return;
+  container.innerHTML = '';
+  const order = [...Array(words.length).keys()];
+  for (let i = order.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [order[i], order[j]] = [order[j], order[i]];
+  }
+  order.forEach(i => {
+    const btn = document.createElement('button');
+    btn.className = 'mchip';
+    btn.id = 'chip_' + key + '_' + i;
+    btn.textContent = words[i];
+    btn.onclick = () => fillMDZ(secId, qNum, i);
+    container.appendChild(btn);
+  });
+}
+
+// ============================================================
+// Fill blank
+// ============================================================
+function fillMDZ(secId, qNum, chipIdx) {
+  const key = secId + '_q' + qNum;
+  const st = miniState[key];
+  if (!st || st.chipUsed[chipIdx]) return;
+  // Find first empty blank
+  const emptyIdx = st.filled.findIndex(v => v === null);
+  if (emptyIdx < 0) return;
+  st.filled[emptyIdx] = chipIdx;
+  st.chipUsed[chipIdx] = true;
+  document.getElementById('chip_' + key + '_' + chipIdx).classList.add('used');
+  const mdz = document.getElementById('mdz_' + key + '_' + emptyIdx);
+  if (mdz) { mdz.textContent = st.words[chipIdx]; mdz.classList.add('filled'); }
+}
+
+// ============================================================
+// Return chip (click on filled blank)
+// ============================================================
+function returnChip(secId, qNum, blankIdx) {
+  const key = secId + '_q' + qNum;
+  const st = miniState[key];
+  if (!st || st.filled[blankIdx] === null) return;
+  const chipIdx = st.filled[blankIdx];
+  st.filled[blankIdx] = null;
+  st.chipUsed[chipIdx] = false;
+  document.getElementById('chip_' + key + '_' + chipIdx).classList.remove('used');
+  const mdz = document.getElementById('mdz_' + key + '_' + blankIdx);
+  if (mdz) { mdz.textContent = '\u00a0'; mdz.className = 'mdz'; }
+}
+
+// ============================================================
+// Check word bank answer
+// ============================================================
+function checkMiniBank(secId, qNum) {
+  const key = secId + '_q' + qNum;
+  const st = miniState[key];
+  if (!st) return;
+  // Pre-compute which blank indices belong to freeGroups and whether each group is satisfied
+  const freeBlankSet = new Set();
+  const freeBlankCorrect = {};
+  (st.freeGroups || []).forEach(group => {
+    const filledVals = group.map(bi => st.filled[bi] !== null ? st.words[st.filled[bi]].replace(/（.*?）/,'') : null);
+    const correctVals = group.map(bi => st.answers[bi].replace(/（.*?）/,'')).slice().sort();
+    const filledSorted = [...filledVals].sort();
+    const groupOK = filledVals.every(v => v !== null) && filledSorted.every((v,i) => v === correctVals[i]);
+    group.forEach(bi => { freeBlankSet.add(bi); freeBlankCorrect[bi] = groupOK; });
+  });
+
+  let allCorrect = true;
+  st.filled.forEach((chipIdx, bi) => {
+    const mdz = document.getElementById('mdz_' + key + '_' + bi);
+    if (!mdz) return;
+    if (chipIdx === null) { allCorrect = false; return; }
+    let isCorrect;
+    if (freeBlankSet.has(bi)) {
+      isCorrect = freeBlankCorrect[bi];
+    } else {
+      const word = st.words[chipIdx];
+      const correct = st.answers[bi];
+      isCorrect = (word === correct || word.replace(/（.*?）/,'') === correct.replace(/（.*?）/,''));
+    }
+    if (isCorrect) {
+      mdz.classList.remove('wrong'); mdz.classList.add('correct');
+    } else {
+      mdz.classList.remove('correct'); mdz.classList.add('wrong');
+      allCorrect = false;
+    }
+  });
+  const fb = document.getElementById('fb_' + key);
+  if (allCorrect) {
+    if (fb) fb.textContent = '✅ 正解！すばらしい！';
+    markPass(secId, qNum - 1);
+    flowerPetals();
+  } else {
+    if (fb) fb.textContent = '❌ もう一度確認しよう！';
+  }
+}
+
+// ============================================================
+// Show sample answer
+// ============================================================
+function showSample(secId, qNum) {
+  const key = secId + '_q' + qNum;
+  const el = document.getElementById('samp_' + key);
+  if (el) el.classList.toggle('show');
+}
+
+// ============================================================
+// 4-choice picker
+// ============================================================
+function pick4(secId, qNum, chosen, correct, qid) {
+  const btns = document.querySelectorAll('#choices_' + qid + ' .choice-btn');
+  btns.forEach(b => b.disabled = true);
+  const fb = document.getElementById('fb_' + qid);
+  if (chosen === correct) {
+    btns[chosen].classList.add('correct');
+    if (fb) fb.textContent = '✅ 正解！';
+    markPass(secId, qNum - 1);
+    flowerPetals();
+  } else {
+    btns[chosen].classList.add('wrong');
+    btns[correct].classList.add('correct');
+    if (fb) fb.textContent = '❌ 残念！正解は上の緑のボタンです。';
+    document.getElementById('samp_' + qid).classList.add('show');
+  }
+}
+
+// ============================================================
+// Mark pass & check unit completion
+// ============================================================
+function markPass(secId, qIdx) {
+  if (miniDone[secId][qIdx]) return;
+  miniDone[secId][qIdx] = true;
+  miniScore[secId]++;
+  const pip = document.getElementById('pip_' + secId + '_' + (qIdx + 1));
+  if (pip) pip.classList.add('pass');
+  const badge = document.getElementById('mini-badge-' + secId);
+  if (badge) badge.textContent = miniScore[secId] + ' / ' + miniTotal[secId];
+  if (miniScore[secId] >= miniTotal[secId]) {
+    const banner = document.getElementById('pass_' + secId);
+    if (banner) banner.classList.add('show');
+    fireConfetti();
+  }
+}
+
+// ============================================================
+// Flower petals animation (single question correct)
+// ============================================================
+function flowerPetals() {
+  const canvas = document.getElementById('confetti-canvas');
+  const ctx = canvas.getContext('2d');
+  canvas.width = window.innerWidth; canvas.height = window.innerHeight;
+  const petals = [];
+  const colors = ['#f472b6','#fb7185','#fbbf24','#34d399','#60a5fa','#a78bfa'];
+  for (let i = 0; i < 60; i++) {
+    petals.push({
+      x: Math.random() * canvas.width,
+      y: -20 - Math.random() * 200,
+      r: 4 + Math.random() * 6,
+      color: colors[Math.floor(Math.random() * colors.length)],
+      vx: (Math.random() - 0.5) * 3,
+      vy: 2 + Math.random() * 3,
+      rot: Math.random() * Math.PI * 2,
+      rotV: (Math.random() - 0.5) * 0.15
+    });
+  }
+  let frame = 0;
+  function draw() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    petals.forEach(p => {
+      ctx.save();
+      ctx.translate(p.x, p.y);
+      ctx.rotate(p.rot);
+      ctx.fillStyle = p.color;
+      ctx.beginPath();
+      ctx.ellipse(0, 0, p.r, p.r * 0.55, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+      p.x += p.vx; p.y += p.vy; p.rot += p.rotV;
+    });
+    frame++;
+    if (frame < 80) requestAnimationFrame(draw);
+    else ctx.clearRect(0, 0, canvas.width, canvas.height);
+  }
+  draw();
+}
+
+// ============================================================
+// Confetti (unit complete)
+// ============================================================
+function fireConfetti() {
+  const canvas = document.getElementById('confetti-canvas');
+  const ctx = canvas.getContext('2d');
+  canvas.width = window.innerWidth; canvas.height = window.innerHeight;
+  const pieces = [];
+  const colors = ['#f472b6','#fbbf24','#34d399','#60a5fa','#a78bfa','#fb7185','#fff'];
+  for (let i = 0; i < 150; i++) {
+    pieces.push({
+      x: Math.random() * canvas.width,
+      y: -20 - Math.random() * 300,
+      w: 8 + Math.random() * 10,
+      h: 4 + Math.random() * 6,
+      color: colors[Math.floor(Math.random() * colors.length)],
+      vx: (Math.random() - 0.5) * 5,
+      vy: 3 + Math.random() * 4,
+      rot: Math.random() * Math.PI * 2,
+      rotV: (Math.random() - 0.5) * 0.2
+    });
+  }
+  let frame2 = 0;
+  function draw2() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    pieces.forEach(p => {
+      ctx.save();
+      ctx.translate(p.x, p.y);
+      ctx.rotate(p.rot);
+      ctx.fillStyle = p.color;
+      ctx.fillRect(-p.w/2, -p.h/2, p.w, p.h);
+      ctx.restore();
+      p.x += p.vx; p.y += p.vy; p.rot += p.rotV;
+    });
+    frame2++;
+    if (frame2 < 140) requestAnimationFrame(draw2);
+    else ctx.clearRect(0, 0, canvas.width, canvas.height);
+  }
+  draw2();
+}
+
+
+
+// Initialize all word banks
+initMiniBank('kubun',1,["ミクロネシア", "ポリネシア", "メラネシア", "オーストラリア", "ニュージーランド", "乾燥"],["ミクロネシア", "ポリネシア", "メラネシア", "オーストラリア", "ニュージーランド", "乾燥"],[]);
+initMiniBank('kubun',2,["小さな島々", "たくさんの島", "黒い島々"],["小さな島々", "たくさんの島", "黒い島々"],[]);
+initMiniBank('hito',1,["キリスト", "アボリジニ", "マオリ"],["キリスト", "アボリジニ", "マオリ"],[]);
+initMiniBank('hito',2,["白豪", "アジア", "多文化"],["白豪", "アジア", "多文化"],[]);
+initMiniBank('boeki',1,["イギリス", "中国", "日本"],["イギリス", "中国", "日本"],[]);
+initMiniBank('chizu',1,["ボーキサイト", "鉄鉱石", "石炭", "グレートディバイディング", "牧羊", "グレートサンディー", "小麦"],["ボーキサイト", "鉄鉱石", "石炭", "グレートディバイディング", "牧羊", "グレートサンディー", "小麦"],[]);
+initMiniBank('chizu',2,["牧牛", "ウラン", "大鑽井", "牧牛", "露天掘り", "シドニー", "キャンベラ"],["牧牛", "ウラン", "大鑽井", "牧牛", "露天掘り", "シドニー", "キャンベラ"],[]);
+initMiniBank('chizu',3,["キャンベラ", "シドニー", "温"],["キャンベラ", "シドニー", "温"],[]);
+</script>
+</body></html>
