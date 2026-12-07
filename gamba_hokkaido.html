@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>中学地理　北海道</title>
+<style>
+:root{
+  --pri:#16a34a;--pri-d:#14532d;--pri-l:#bbf7d0;
+  --pink:#db2777;--pink-d:#9d174d;--pink-bg:#fce7f3;
+  --gray:#6b7280;--light:#f0fdf4;--card:#fff;
+  --radius:14px;--shadow:0 4px 18px rgba(0,0,0,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{background:#f0fdf4;font-family:'Helvetica Neue',Arial,'Hiragino Sans',sans-serif;color:#1e293b;}
+header{background:linear-gradient(135deg,var(--pri-d),var(--pri));color:#fff;text-align:center;padding:28px 20px 22px;}
+header h1{font-size:clamp(1.3rem,4vw,2rem);font-weight:900;letter-spacing:.04em;}
+header p{margin-top:6px;font-size:.93rem;opacity:.88;}
+.units{max-width:860px;margin:30px auto;padding:0 16px;}
+.unit-card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);margin-bottom:32px;overflow:hidden;}
+.unit-header{background:linear-gradient(90deg,var(--pri-d),var(--pri));color:#fff;padding:14px 22px;display:flex;align-items:center;gap:12px;}
+.unit-num{background:#fff;color:var(--pri-d);font-weight:900;font-size:1.1rem;border-radius:50%;width:36px;height:36px;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.unit-header h2{font-size:1.1rem;font-weight:800;}
+.unit-body{padding:22px;}
+.exp-img{margin:14px 0;}
+.exp-text{line-height:1.95;font-size:.97rem;margin:10px 0;}
+.exp-text p{margin-bottom:.85em;}
+.exp-text h3{font-size:.97rem;color:var(--pri-d);margin:1em 0 .5em;border-left:3px solid var(--pri);padding-left:8px;font-weight:800;}
+.pt-box{background:#dcfce7;border-left:4px solid #16a34a;border-radius:0 8px 8px 0;padding:11px 15px;margin:10px 0;font-size:.91rem;line-height:1.8;}
+.warn-box{background:#fee2e2;border-left:4px solid #dc2626;border-radius:0 8px 8px 0;padding:11px 15px;margin:10px 0;font-size:.91rem;line-height:1.8;}
+.memo-box{background:#f0fdf4;border-left:4px solid #16a34a;border-radius:0 8px 8px 0;padding:11px 15px;margin:10px 0;font-size:.88rem;line-height:1.8;}
+.amber-box{background:#fef3c7;border-left:4px solid #b45309;border-radius:0 8px 8px 0;padding:11px 15px;margin:10px 0;font-size:.91rem;line-height:1.8;}
+.info-box{background:#f0fdff;border-left:4px solid #0e7490;border-radius:0 8px 8px 0;padding:11px 15px;margin:10px 0;font-size:.91rem;line-height:1.8;}
+.eq-box{background:#f8fafc;border:1.5px solid #e2e8f0;border-radius:10px;padding:14px;margin:10px 0;text-align:center;}
+.eq-box .eq{font-size:1rem;font-weight:800;color:var(--pri-d);letter-spacing:.03em;}
+.exp-tbl{width:100%;border-collapse:collapse;font-size:.85rem;margin:10px 0;}
+.exp-tbl th{background:var(--pri);color:#fff;padding:8px 10px;text-align:left;}
+.exp-tbl td{padding:8px 10px;border-bottom:1px solid #e5e7eb;vertical-align:top;line-height:1.65;}
+.exp-tbl tr:nth-child(even) td{background:#f9fafb;}
+.exp-tbl .nc{font-weight:700;white-space:nowrap;}
+.badge-p{background:#dcfce7;color:#14532d;border:1px solid #bbf7d0;font-size:.68rem;font-weight:700;padding:1px 7px;border-radius:10px;display:inline-block;margin-left:4px;}
+.kw-list{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 16px;}
+.kw{background:var(--pri-l);color:var(--pri-d);border-radius:20px;padding:4px 14px;font-size:.88rem;font-weight:700;}
+/* mini-test toggle */
+.mini-btn{display:flex;align-items:center;gap:8px;cursor:pointer;user-select:none;background:var(--pink-bg);border:2.5px solid var(--pink);color:var(--pink-d);font-size:.97rem;font-weight:800;padding:10px 22px;border-radius:40px;margin:14px 0 0;transition:.2s;}
+.mini-btn:hover{background:var(--pink);color:#fff;}
+.mini-section{display:none;margin-top:16px;background:#fdf2f8;border:2px solid #f9a8d4;border-radius:12px;padding:18px;}
+.mini-section.open{display:block;}
+.q-block{margin-bottom:22px;}
+.q-block h4{font-size:.98rem;font-weight:800;color:var(--pri-d);margin-bottom:10px;}
+/* Word bank chips */
+.mchips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0;}
+.mchip{background:#fff;border:2.5px solid var(--pink);color:var(--pink-d);border-radius:20px;padding:5px 16px;font-size:.93rem;font-weight:700;cursor:pointer;transition:.18s;}
+.mchip:hover{background:var(--pink);color:#fff;}
+.mchip.used{opacity:.35;pointer-events:none;}
+/* Blanks */
+.mdz-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:8px 0;}
+.mdz{display:inline-flex;align-items:center;justify-content:center;min-width:80px;height:36px;border:2.5px dashed var(--pink);border-radius:8px;padding:0 10px;font-size:.93rem;font-weight:700;cursor:pointer;color:var(--pink-d);transition:.18s;background:#fff;}
+.mdz.filled{border-style:solid;background:#fce7f3;}
+.mdz.correct{border-color:#16a34a;background:#dcfce7;color:#166534;}
+.mdz.wrong{border-color:#dc2626;background:#fee2e2;color:#991b1b;}
+.mdz-label{font-size:.9rem;color:#374151;}
+/* 4択 */
+.choice-list{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0;}
+@media(max-width:480px){.choice-list{grid-template-columns:1fr;}}
+.choice-btn{padding:10px 14px;border:2.5px solid #d1d5db;border-radius:10px;background:#fff;font-size:.93rem;cursor:pointer;text-align:left;transition:.18s;}
+.choice-btn:hover{border-color:var(--pri);background:var(--pri-l);}
+.choice-btn.correct{border-color:#16a34a;background:#dcfce7;color:#166534;font-weight:700;}
+.choice-btn.wrong{border-color:#dc2626;background:#fee2e2;color:#991b1b;}
+.choice-btn:disabled{cursor:default;}
+/* Check / Sample buttons */
+.btn-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;}
+.check-btn{background:var(--pri);color:#fff;border:none;border-radius:22px;padding:8px 22px;font-size:.93rem;font-weight:700;cursor:pointer;transition:.18s;}
+.check-btn:hover{background:var(--pri-d);}
+.sample-btn{background:#fff;color:var(--gray);border:2px solid #d1d5db;border-radius:22px;padding:8px 22px;font-size:.93rem;font-weight:700;cursor:pointer;transition:.18s;}
+.sample-btn:hover{background:#f3f4f6;}
+.msample{display:none;background:#fef9c3;border:1.5px solid #fbbf24;border-radius:8px;padding:8px 14px;font-size:.9rem;margin-top:8px;}
+.msample.show{display:block;}
+.fb-msg{font-size:.9rem;margin-top:6px;font-weight:600;}
+/* Score pips */
+.mini-score-row{display:flex;gap:6px;align-items:center;margin-bottom:10px;}
+.mini-score-pip{width:14px;height:14px;border-radius:50%;background:#e5e7eb;border:2px solid #d1d5db;transition:.3s;}
+.mini-score-pip.pass{background:#16a34a;border-color:#166534;}
+/* Pass banner */
+.pass-banner{display:none;background:linear-gradient(90deg,#166534,#16a34a);color:#fff;text-align:center;padding:16px;border-radius:10px;margin-top:16px;font-size:1.1rem;font-weight:900;}
+.pass-banner.show{display:block;}
+canvas#confetti-canvas{position:fixed;top:0;left:0;pointer-events:none;width:100%;height:100%;z-index:9999;}
+
+header{position:relative;}
+.back-link{display:inline-flex;align-items:center;gap:5px;background:rgba(255,255,255,.15);color:#fff;border:1.5px solid rgba(255,255,255,.55);border-radius:20px;padding:5px 14px;font-size:.78rem;font-weight:700;text-decoration:none;margin-bottom:10px;transition:.18s;}
+.back-link:hover{background:rgba(255,255,255,.32);}
+
+.bottom-nav{max-width:860px;margin:28px auto 10px;padding:0 16px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap;}
+.nav-btn{display:inline-flex;align-items:center;gap:6px;border-radius:24px;padding:11px 24px;font-size:.92rem;font-weight:700;text-decoration:none;transition:.18s;border:2px solid var(--pri);}
+.nav-btn.nav-back{background:#fff;color:var(--pri-d);}
+.nav-btn.nav-back:hover{background:var(--pri-l);}
+.nav-btn.nav-next{background:var(--pri);color:#fff;}
+.nav-btn.nav-next:hover{background:var(--pri-d);}
+.nav-btn.nav-disabled{background:#f1f5f9;color:#94a3b8;border-color:#e2e8f0;cursor:default;pointer-events:none;}
+
+
+.q-img{width:100%;max-width:100%;display:block;margin:0 0 12px;border-radius:10px;border:1px solid #e5e7eb;}
+
+</style>
+</head>
+<body>
+<canvas id="confetti-canvas"></canvas>
+<header>
+  <div style="text-align:left;"><a class="back-link" href="geo_index.html">← 単元一覧に戻る</a></div>
+  <h1>🐄 北海道</h1>
+  <p>中学地理　地図で確認・ミニテストで実力チェック</p>
+</header>
+<div class="units">
+
+<div class="unit-card" id="card_chizu">
+  <div class="unit-header">
+    <div class="unit-num">1</div>
+    <h2>北海道の地形と歴史</h2>
+  </div>
+  <div class="unit-body">
+    <div class="exp-img"><img  src="img/hk_chizu1_ans.png" style="width:100%;border-radius:10px;" onerror="this.outerHTML='<div style=&quot;padding:22px;border:2px dashed #86efac;border-radius:10px;text-align:center;color:#166534;font-size:.85rem;&quot;>🖼 図は準備中です（img/hk_chizu1_ans.png）</div>'"><div style="font-size:.8rem;color:var(--gray);text-align:center;margin-top:4px;">北海道の地形と歴史</div></div>
+    <div class="exp-text"><p>北海道は、もと<b>蝦夷地</b>と呼ばれ、独自の文化をもつ<b>アイヌ</b>の人々が住んでいました。明治時代に入ると、明治政府は<b>札幌</b>に<b>開拓使</b>という役所をおき、北海道の警備と開拓をになう<b>屯田兵</b>を派遣して開拓させました。2019年にはアイヌ施策推進法でアイヌが先住民族と明記され、2020年には白老町に「ウポポイ」（民族共生象徴空間）が開業しました。</p><p><b>知床半島</b>には、冬から春にかけて<b>流氷</b>が流れ着きます。流氷には植物プランクトンがふくまれていて、それが魚・鳥・クマへとつながる豊かな生態系を育てるため、2005年に世界自然遺産に登録されました。環境を守りながら観光を楽しむ<b>エコツーリズム</b>が行われています。<b>釧路湿原</b>は、水鳥のすみかとなる湿原を守る<b>ラムサール条約</b>に登録されています。洞爺湖と有珠山は、自然を守りながら学ぶ<b>ジオパーク</b>に指定されています。</p><p><b>石狩平野</b>は、もと<b>泥炭地</b>（寒さのため枯れた草木がくさらず、土の中に積もった土地）で、農業に向きませんでした。そこで、別の土地の土を運び入れる<b>客土</b>と、排水路づくりで土地を改良し、いまは米づくりがさかんな<b>稲作地</b>になっています。<b>十勝平野</b>は、じゃがいも・てんさい・大豆などを順番に変えてつくる<b>輪作</b>で土地がやせるのを防ぎ、酪農と畑作を組み合わせた<b>混合農業</b>もさかんです。</p><p><b>根釧台地</b>は、火山灰土におおわれ、夏でも冷涼で霧が多いため、米づくりも畑作も向きませんでした。そこで1973年から1983年に国の<b>新酪農村</b>建設事業が行われ、いまは日本有数の<b>酪農</b>地帯になっています。北海道は乳牛の頭数が日本一です。</p><p><b>北方領土</b>は、第二次世界大戦後、ソ連が不当に占領し、いまもロシアが占領を続けている日本固有の領土です。<b>国後島</b>・<b>択捉島</b>・<b>歯舞諸島</b>・<b>色丹島</b>の4つです。</p><div class="pt-box"><b>知床半島</b>＝冬から春に<b>流氷</b>、世界自然遺産／<b>釧路湿原</b>＝<b>ラムサール条約</b>／洞爺湖有珠山＝<b>ジオパーク</b><br><b>石狩平野</b>＝<b>泥炭地</b>に<b>客土</b>→稲作／<b>十勝平野</b>＝<b>輪作</b>・混合農業／<b>根釧台地</b>＝火山灰土、<b>新酪農村</b>→酪農<br><b>北方領土</b>＝国後・択捉・歯舞・色丹</div></div>
+    <div class="kw-list"></div>
+    <button class="mini-btn" onclick="toggleMini('chizu')">
+      🧪 ミニテストに挑戦！
+      <span id="mini-badge-chizu" style="background:#fff;color:var(--pink-d);border-radius:12px;padding:2px 10px;font-size:.82rem;margin-left:8px;">0 / 7</span>
+    </button>
+    <div class="mini-section" id="mini_chizu">
+      <div class="mini-score-row" id="pips_chizu"><div class="mini-score-pip" id="pip_chizu_1"></div><div class="mini-score-pip" id="pip_chizu_2"></div><div class="mini-score-pip" id="pip_chizu_3"></div><div class="mini-score-pip" id="pip_chizu_4"></div><div class="mini-score-pip" id="pip_chizu_5"></div><div class="mini-score-pip" id="pip_chizu_6"></div><div class="mini-score-pip" id="pip_chizu_7"></div></div>
+<div class="q-block" id="qblock_chizu_q1">
+  <h4>Q1. 地図の①〜⑦に当てはまる語句を語群から選んで入れましょう。</h4>
+  <img class="q-img" src="img/hk_chizu1_num.png"  onerror="this.outerHTML='<div style=&quot;padding:22px;border:2px dashed #86efac;border-radius:10px;text-align:center;color:#166534;font-size:.85rem;&quot;>🖼 図は準備中です（img/hk_chizu1_num.png）</div>'">
+  <div class="mchips" id="chips_chizu_q1"></div>
+  <div class="mdz-row"><span class="mdz-label">①</span><span class="mdz" id="mdz_chizu_q1_0" onclick="returnChip('chizu',1,0)">&nbsp;</span> <span class="mdz-label">②</span><span class="mdz" id="mdz_chizu_q1_1" onclick="returnChip('chizu',1,1)">&nbsp;</span> <span class="mdz-label">③</span><span class="mdz" id="mdz_chizu_q1_2" onclick="returnChip('chizu',1,2)">&nbsp;</span> <span class="mdz-label">④</span><span class="mdz" id="mdz_chizu_q1_3" onclick="returnChip('chizu',1,3)">&nbsp;</span> <span class="mdz-label">⑤</span><span class="mdz" id="mdz_chizu_q1_4" onclick="returnChip('chizu',1,4)">&nbsp;</span> <span class="mdz-label">⑥</span><span class="mdz" id="mdz_chizu_q1_5" onclick="returnChip('chizu',1,5)">&nbsp;</span> <span class="mdz-label">⑦</span><span class="mdz" id="mdz_chizu_q1_6" onclick="returnChip('chizu',1,6)">&nbsp;</span></div>
+  <div class="btn-row">
+    <button class="check-btn" onclick="checkMiniBank('chizu',1)">✔ 答え合わせ</button>
+    <button class="sample-btn" onclick="showSample('chizu',1)">💡 答えを見る</button>
+  </div>
+  <div class="fb-msg" id="fb_chizu_q1"></div>
+  <div class="msample" id="samp_chizu_q1">答え: ①=知床 / ②=石狩 / ③=十勝 / ④=釧路 / ⑤=根釧 / ⑥=北方領土 / ⑦=ジオパーク</div>
+</div><div class="q-block" id="qblock_chizu_q2">
+  <h4>Q2. 北方領土の島の名を、地図のア〜エに入れましょう。</h4>
+  <img class="q-img" src="img/hk_chizu1_num.png"  onerror="this.outerHTML='<div style=&quot;padding:22px;border:2px dashed #86efac;border-radius:10px;text-align:center;color:#166534;font-size:.85rem;&quot;>🖼 図は準備中です（img/hk_chizu1_num.png）</div>'">
+  <div class="mchips" id="chips_chizu_q2"></div>
+  <div class="mdz-row"><span class="mdz-label">ア</span><span class="mdz" id="mdz_chizu_q2_0" onclick="returnChip('chizu',2,0)">&nbsp;</span> <span class="mdz-label">イ</span><span class="mdz" id="mdz_chizu_q2_1" onclick="returnChip('chizu',2,1)">&nbsp;</span> <span class="mdz-label">ウ</span><span class="mdz" id="mdz_chizu_q2_2" onclick="returnChip('chizu',2,2)">&nbsp;</span> <span class="mdz-label">エ</span><span class="mdz" id="mdz_chizu_q2_3" onclick="returnChip('chizu',2,3)">&nbsp;</span></div>
+  <div class="btn-row">
+    <button class="check-btn" onclick="checkMiniBank('chizu',2)">✔ 答え合わせ</button>
+    <button class="sample-btn" onclick="showSample('chizu',2)">💡 答えを見る</button>
+  </div>
+  <div class="fb-msg" id="fb_chizu_q2"></div>
+  <div class="msample" id="samp_chizu_q2">答え: ア=国後 / イ=択捉 / ウ=歯舞 / エ=色丹</div>
+</div><div class="q-block" id="qblock_chizu_q3">
+  <h4>Q3. 石狩平野は、もと[①]地で、別の土地の土[②]を入れて稲作地になった。十勝平野では、作物を順番に変えてつくる[③]がさかん。</h4>
+  <div class="mchips" id="chips_chizu_q3"></div>
+  <div class="mdz-row"><span class="mdz-label">①</span><span class="mdz" id="mdz_chizu_q3_0" onclick="returnChip('chizu',3,0)">&nbsp;</span> <span class="mdz-label">②</span><span class="mdz" id="mdz_chizu_q3_1" onclick="returnChip('chizu',3,1)">&nbsp;</span> <span class="mdz-label">③</span><span class="mdz" id="mdz_chizu_q3_2" onclick="returnChip('chizu',3,2)">&nbsp;</span></div>
+  <div class="btn-row">
+    <button class="check-btn" onclick="checkMiniBank('chizu',3)">✔ 答え合わせ</button>
+    <button class="sample-btn" onclick="showSample('chizu',3)">💡 答えを見る</button>
+  </div>
+  <div class="fb-msg" id="fb_chizu_q3"></div>
+  <div class="msample" id="samp_chizu_q3">答え: ①=泥炭 / ②=客土 / ③=輪作</div>
+</div><div class="q-block" id="qblock_chizu_q4">
+  <h4>Q4. 知床半島に流氷が流れ着くのは、いつごろですか。</h4>
+  <div class="choice-list" id="choices_chizu_q4"><button class="choice-btn" id="ch_chizu_q4_0" onclick="pick4('chizu',4,0,2,'chizu_q4')">秋だけ</button><button class="choice-btn" id="ch_chizu_q4_1" onclick="pick4('chizu',4,1,2,'chizu_q4')">春から夏</button><button class="choice-btn" id="ch_chizu_q4_2" onclick="pick4('chizu',4,2,2,'chizu_q4')">冬から春</button><button class="choice-btn" id="ch_chizu_q4_3" onclick="pick4('chizu',4,3,2,'chizu_q4')">夏から秋</button></div>
+  <div class="fb-msg" id="fb_chizu_q4"></div>
+  <div class="msample" id="samp_chizu_q4">正解: 冬から春　流氷は冬から春にかけて流れ着きます。夏には来ません。</div>
+</div><div class="q-block" id="qblock_chizu_q5">
+  <h4>Q5. 水鳥のすみかとなる湿原を守る条約で、釧路湿原が登録されているものは？</h4>
+  <div class="choice-list" id="choices_chizu_q5"><button class="choice-btn" id="ch_chizu_q5_0" onclick="pick4('chizu',5,0,3,'chizu_q5')">ワシントン条約</button><button class="choice-btn" id="ch_chizu_q5_1" onclick="pick4('chizu',5,1,3,'chizu_q5')">南極条約</button><button class="choice-btn" id="ch_chizu_q5_2" onclick="pick4('chizu',5,2,3,'chizu_q5')">気候変動枠組条約</button><button class="choice-btn" id="ch_chizu_q5_3" onclick="pick4('chizu',5,3,3,'chizu_q5')">ラムサール条約</button></div>
+  <div class="fb-msg" id="fb_chizu_q5"></div>
+  <div class="msample" id="samp_chizu_q5">正解: ラムサール条約　釧路湿原は、ラムサール条約に登録されています。</div>
+</div><div class="q-block" id="qblock_chizu_q6">
+  <h4>Q6. 北方領土にふくまれない島は、どれですか。</h4>
+  <div class="choice-list" id="choices_chizu_q6"><button class="choice-btn" id="ch_chizu_q6_0" onclick="pick4('chizu',6,0,1,'chizu_q6')">国後島</button><button class="choice-btn" id="ch_chizu_q6_1" onclick="pick4('chizu',6,1,1,'chizu_q6')">礼文島</button><button class="choice-btn" id="ch_chizu_q6_2" onclick="pick4('chizu',6,2,1,'chizu_q6')">色丹島</button><button class="choice-btn" id="ch_chizu_q6_3" onclick="pick4('chizu',6,3,1,'chizu_q6')">択捉島</button></div>
+  <div class="fb-msg" id="fb_chizu_q6"></div>
+  <div class="msample" id="samp_chizu_q6">正解: 礼文島　礼文島は北海道北部の島で、北方領土ではありません。北方領土は国後島・択捉島・歯舞諸島・色丹島です。</div>
+</div><div class="q-block" id="qblock_chizu_q7">
+  <h4>Q7. 根釧台地で1973年から行われ、日本有数の酪農地帯をつくった国の事業は？</h4>
+  <div class="choice-list" id="choices_chizu_q7"><button class="choice-btn" id="ch_chizu_q7_0" onclick="pick4('chizu',7,0,2,'chizu_q7')">ジオパークの指定</button><button class="choice-btn" id="ch_chizu_q7_1" onclick="pick4('chizu',7,1,2,'chizu_q7')">開拓使の設置</button><button class="choice-btn" id="ch_chizu_q7_2" onclick="pick4('chizu',7,2,2,'chizu_q7')">新酪農村建設事業</button><button class="choice-btn" id="ch_chizu_q7_3" onclick="pick4('chizu',7,3,2,'chizu_q7')">屯田兵の派遣</button></div>
+  <div class="fb-msg" id="fb_chizu_q7"></div>
+  <div class="msample" id="samp_chizu_q7">正解: 新酪農村建設事業　新酪農村建設事業（1973〜1983年）です。</div>
+</div>
+      <div class="pass-banner" id="pass_chizu">🎉 この単元クリア！すばらしい！ 🎉</div>
+    </div>
+  </div>
+</div>
+
+<div class="unit-card" id="card_nogyo">
+  <div class="unit-header">
+    <div class="unit-num">2</div>
+    <h2>北海道の農業と漁業</h2>
+  </div>
+  <div class="unit-body">
+    <div class="exp-img"><img  src="img/hk_nogyo_ans.png" style="width:100%;border-radius:10px;" onerror="this.outerHTML='<div style=&quot;padding:22px;border:2px dashed #86efac;border-radius:10px;text-align:center;color:#166534;font-size:.85rem;&quot;>🖼 図は準備中です（img/hk_nogyo_ans.png）</div>'"><div style="font-size:.8rem;color:var(--gray);text-align:center;margin-top:4px;">北海道の農業と漁業</div></div>
+    <div class="exp-text"><p><b>上川盆地</b>は、寒さに強い米の<b>品種改良</b>が進み、いまは北海道有数の米作地帯です。稲作の北限にあたります。石狩平野も、先に学んだ客土で米づくりができるようになりました。</p><p><b>十勝平野</b>は、寒流の<b>千島海流</b>の影響で夏に<b>濃霧</b>が発生し、日照時間が少ないので、米づくりには向きません。そのかわり、<b>じゃがいも</b>・<b>てんさい</b>・<b>小麦</b>・豆などの<b>畑作</b>がさかんです。</p><p>北海道は、これらの農作物の生産量が全国でとびぬけて多く、じゃがいもは全国の約8割（2024年）、小麦は約65%（2025年）、てんさいはほぼ100%（2025年）を占めます。<b>てんさい</b>は砂糖の原料になります。</p><img src="img/hk_graph_ans.png" style="width:100%;border-radius:10px;margin:4px 0 8px;" onerror="this.style.display='none'"><p><b>釧路</b>市は、北海道一の漁業の拠点です。オホーツク海やベーリング海でサケ・マス・タラ・カニなどをとる<b>北洋漁業</b>がさかんでしたが、アメリカ・カナダ・ロシアなどが<b>200海里</b>の<b>経済水域</b>を設けたため、入漁料の支払いや漁獲量の制限で水揚げが減りました。このため、稚魚を放流するさけの<b>栽培漁業</b>や、ほたての<b>養殖</b>など、魚を<b>育てる漁業</b>に変わってきています。</p><div class="pt-box"><b>上川盆地</b>＝<b>品種改良</b>で稲作／<b>十勝平野</b>＝<b>千島海流</b>の<b>濃霧</b>、<b>畑作</b>／<b>てんさい</b>＝ほぼ100%北海道<br><b>釧路</b>＝漁業拠点、<b>北洋漁業</b>→<b>200海里</b>で減る→<b>育てる漁業</b>（栽培・養殖）</div></div>
+    <div class="kw-list"></div>
+    <button class="mini-btn" onclick="toggleMini('nogyo')">
+      🧪 ミニテストに挑戦！
+      <span id="mini-badge-nogyo" style="background:#fff;color:var(--pink-d);border-radius:12px;padding:2px 10px;font-size:.82rem;margin-left:8px;">0 / 8</span>
+    </button>
+    <div class="mini-section" id="mini_nogyo">
+      <div class="mini-score-row" id="pips_nogyo"><div class="mini-score-pip" id="pip_nogyo_1"></div><div class="mini-score-pip" id="pip_nogyo_2"></div><div class="mini-score-pip" id="pip_nogyo_3"></div><div class="mini-score-pip" id="pip_nogyo_4"></div><div class="mini-score-pip" id="pip_nogyo_5"></div><div class="mini-score-pip" id="pip_nogyo_6"></div><div class="mini-score-pip" id="pip_nogyo_7"></div><div class="mini-score-pip" id="pip_nogyo_8"></div></div>
+<div class="q-block" id="qblock_nogyo_q1">
+  <h4>Q1. 地図の①〜⑥に当てはまる語句を語群から選んで入れましょう。</h4>
+  <img class="q-img" src="img/hk_nogyo_num.png"  onerror="this.outerHTML='<div style=&quot;padding:22px;border:2px dashed #86efac;border-radius:10px;text-align:center;color:#166534;font-size:.85rem;&quot;>🖼 図は準備中です（img/hk_nogyo_num.png）</div>'">
+  <div class="mchips" id="chips_nogyo_q1"></div>
+  <div class="mdz-row"><span class="mdz-label">①</span><span class="mdz" id="mdz_nogyo_q1_0" onclick="returnChip('nogyo',1,0)">&nbsp;</span> <span class="mdz-label">②</span><span class="mdz" id="mdz_nogyo_q1_1" onclick="returnChip('nogyo',1,1)">&nbsp;</span> <span class="mdz-label">③</span><span class="mdz" id="mdz_nogyo_q1_2" onclick="returnChip('nogyo',1,2)">&nbsp;</span> <span class="mdz-label">④</span><span class="mdz" id="mdz_nogyo_q1_3" onclick="returnChip('nogyo',1,3)">&nbsp;</span> <span class="mdz-label">⑤</span><span class="mdz" id="mdz_nogyo_q1_4" onclick="returnChip('nogyo',1,4)">&nbsp;</span> <span class="mdz-label">⑥</span><span class="mdz" id="mdz_nogyo_q1_5" onclick="returnChip('nogyo',1,5)">&nbsp;</span></div>
+  <div class="btn-row">
+    <button class="check-btn" onclick="checkMiniBank('nogyo',1)">✔ 答え合わせ</button>
+    <button class="sample-btn" onclick="showSample('nogyo',1)">💡 答えを見る</button>
+  </div>
+  <div class="fb-msg" id="fb_nogyo_q1"></div>
+  <div class="msample" id="samp_nogyo_q1">答え: ①=根釧 / ②=釧路 / ③=十勝 / ④=石狩 / ⑤=上川 / ⑥=千島</div>
+</div><div class="q-block" id="qblock_nogyo_q2">
+  <h4>Q2. 十勝平野は、千島海流の影響で[①]が発生し日照時間が少ないので、じゃがいもなどの[②]作がさかん。石狩平野は[③]を入れて稲作地になった。</h4>
+  <div class="mchips" id="chips_nogyo_q2"></div>
+  <div class="mdz-row"><span class="mdz-label">①</span><span class="mdz" id="mdz_nogyo_q2_0" onclick="returnChip('nogyo',2,0)">&nbsp;</span> <span class="mdz-label">②</span><span class="mdz" id="mdz_nogyo_q2_1" onclick="returnChip('nogyo',2,1)">&nbsp;</span> <span class="mdz-label">③</span><span class="mdz" id="mdz_nogyo_q2_2" onclick="returnChip('nogyo',2,2)">&nbsp;</span></div>
+  <div class="btn-row">
+    <button class="check-btn" onclick="checkMiniBank('nogyo',2)">✔ 答え合わせ</button>
+    <button class="sample-btn" onclick="showSample('nogyo',2)">💡 答えを見る</button>
+  </div>
+  <div class="fb-msg" id="fb_nogyo_q2"></div>
+  <div class="msample" id="samp_nogyo_q2">答え: ①=濃霧 / ②=畑 / ③=客土</div>
+</div><div class="q-block" id="qblock_nogyo_q3">
+  <h4>Q3. 釧路市は北海道一の漁業の拠点で、サケ・マス・タラなどをとる[①]漁業がさかん。200海里の[②]水域の設定で水揚げが減り、「とる漁業」から[③]てる漁業へ変わってきた。</h4>
+  <div class="mchips" id="chips_nogyo_q3"></div>
+  <div class="mdz-row"><span class="mdz-label">①</span><span class="mdz" id="mdz_nogyo_q3_0" onclick="returnChip('nogyo',3,0)">&nbsp;</span> <span class="mdz-label">②</span><span class="mdz" id="mdz_nogyo_q3_1" onclick="returnChip('nogyo',3,1)">&nbsp;</span> <span class="mdz-label">③</span><span class="mdz" id="mdz_nogyo_q3_2" onclick="returnChip('nogyo',3,2)">&nbsp;</span></div>
+  <div class="btn-row">
+    <button class="check-btn" onclick="checkMiniBank('nogyo',3)">✔ 答え合わせ</button>
+    <button class="sample-btn" onclick="showSample('nogyo',3)">💡 答えを見る</button>
+  </div>
+  <div class="fb-msg" id="fb_nogyo_q3"></div>
+  <div class="msample" id="samp_nogyo_q3">答え: ①=北洋 / ②=経済 / ③=育</div>
+</div><div class="q-block" id="qblock_nogyo_q4">
+  <h4>Q4. このグラフの左の見出しに当てはまる農作物は？（北海道の割合が約65%）</h4>
+  <img class="q-img" src="img/hk_graph_q.png"  onerror="this.outerHTML='<div style=&quot;padding:22px;border:2px dashed #86efac;border-radius:10px;text-align:center;color:#166534;font-size:.85rem;&quot;>🖼 図は準備中です（img/hk_graph_q.png）</div>'">
+  <div class="choice-list" id="choices_nogyo_q4"><button class="choice-btn" id="ch_nogyo_q4_0" onclick="pick4('nogyo',4,0,1,'nogyo_q4')">ぶどう</button><button class="choice-btn" id="ch_nogyo_q4_1" onclick="pick4('nogyo',4,1,1,'nogyo_q4')">小麦</button><button class="choice-btn" id="ch_nogyo_q4_2" onclick="pick4('nogyo',4,2,1,'nogyo_q4')">みかん</button><button class="choice-btn" id="ch_nogyo_q4_3" onclick="pick4('nogyo',4,3,1,'nogyo_q4')">米</button></div>
+  <div class="fb-msg" id="fb_nogyo_q4"></div>
+  <div class="msample" id="samp_nogyo_q4">正解: 小麦　左のグラフは小麦です。北海道が約65%を占めます。福岡や佐賀でも、米の裏作として小麦をつくっています。</div>
+</div><div class="q-block" id="qblock_nogyo_q5">
+  <h4>Q5. このグラフの右の見出しに当てはまる農作物は？（北海道の割合が約8割）</h4>
+  <img class="q-img" src="img/hk_graph_q.png"  onerror="this.outerHTML='<div style=&quot;padding:22px;border:2px dashed #86efac;border-radius:10px;text-align:center;color:#166534;font-size:.85rem;&quot;>🖼 図は準備中です（img/hk_graph_q.png）</div>'">
+  <div class="choice-list" id="choices_nogyo_q5"><button class="choice-btn" id="ch_nogyo_q5_0" onclick="pick4('nogyo',5,0,2,'nogyo_q5')">みかん</button><button class="choice-btn" id="ch_nogyo_q5_1" onclick="pick4('nogyo',5,1,2,'nogyo_q5')">米</button><button class="choice-btn" id="ch_nogyo_q5_2" onclick="pick4('nogyo',5,2,2,'nogyo_q5')">じゃがいも</button><button class="choice-btn" id="ch_nogyo_q5_3" onclick="pick4('nogyo',5,3,2,'nogyo_q5')">てんさい</button></div>
+  <div class="fb-msg" id="fb_nogyo_q5"></div>
+  <div class="msample" id="samp_nogyo_q5">正解: じゃがいも　右のグラフはじゃがいもです。北海道が約8割を占めます。</div>
+</div><div class="q-block" id="qblock_nogyo_q6">
+  <h4>Q6. 砂糖の原料になり、ほぼ100%が北海道でつくられる作物は？</h4>
+  <div class="choice-list" id="choices_nogyo_q6"><button class="choice-btn" id="ch_nogyo_q6_0" onclick="pick4('nogyo',6,0,3,'nogyo_q6')">さとうきび</button><button class="choice-btn" id="ch_nogyo_q6_1" onclick="pick4('nogyo',6,1,3,'nogyo_q6')">小麦</button><button class="choice-btn" id="ch_nogyo_q6_2" onclick="pick4('nogyo',6,2,3,'nogyo_q6')">じゃがいも</button><button class="choice-btn" id="ch_nogyo_q6_3" onclick="pick4('nogyo',6,3,3,'nogyo_q6')">てんさい</button></div>
+  <div class="fb-msg" id="fb_nogyo_q6"></div>
+  <div class="msample" id="samp_nogyo_q6">正解: てんさい　てんさいです。なお、さとうきびは沖縄などの暖かい地域でつくられます。</div>
+</div><div class="q-block" id="qblock_nogyo_q7">
+  <h4>Q7. 上川盆地で、寒い気候でも米づくりができるようになった理由は？</h4>
+  <div class="choice-list" id="choices_nogyo_q7"><button class="choice-btn" id="ch_nogyo_q7_0" onclick="pick4('nogyo',7,0,1,'nogyo_q7')">海流が暖かいから</button><button class="choice-btn" id="ch_nogyo_q7_1" onclick="pick4('nogyo',7,1,1,'nogyo_q7')">寒さに強い米の品種改良が進んだから</button><button class="choice-btn" id="ch_nogyo_q7_2" onclick="pick4('nogyo',7,2,1,'nogyo_q7')">濃霧が発生するから</button><button class="choice-btn" id="ch_nogyo_q7_3" onclick="pick4('nogyo',7,3,1,'nogyo_q7')">火山灰土が多いから</button></div>
+  <div class="fb-msg" id="fb_nogyo_q7"></div>
+  <div class="msample" id="samp_nogyo_q7">正解: 寒さに強い米の品種改良が進んだから　寒さに強い品種に改良したからです。稲作の北限にあたります。</div>
+</div><div class="q-block" id="qblock_nogyo_q8">
+  <h4>Q8. 北洋漁業の水揚げが減り、「育てる漁業」が進んだ理由は？</h4>
+  <div class="choice-list" id="choices_nogyo_q8"><button class="choice-btn" id="ch_nogyo_q8_0" onclick="pick4('nogyo',8,0,2,'nogyo_q8')">流氷が来なくなったから</button><button class="choice-btn" id="ch_nogyo_q8_1" onclick="pick4('nogyo',8,1,2,'nogyo_q8')">釧路湿原がなくなったから</button><button class="choice-btn" id="ch_nogyo_q8_2" onclick="pick4('nogyo',8,2,2,'nogyo_q8')">200海里の経済水域が設けられ、入漁料や漁獲制限で水揚げが減ったから</button><button class="choice-btn" id="ch_nogyo_q8_3" onclick="pick4('nogyo',8,3,2,'nogyo_q8')">石炭が見つかったから</button></div>
+  <div class="fb-msg" id="fb_nogyo_q8"></div>
+  <div class="msample" id="samp_nogyo_q8">正解: 200海里の経済水域が設けられ、入漁料や漁獲制限で水揚げが減ったから　アメリカ・カナダ・ロシアなどの200海里の経済水域の中では、入漁料の支払いや漁獲量の制限があり、水揚げが減ったためです。</div>
+</div>
+      <div class="pass-banner" id="pass_nogyo">🎉 この単元クリア！すばらしい！ 🎉</div>
+    </div>
+  </div>
+</div>
+
+<div class="unit-card" id="card_kogyo">
+  <div class="unit-header">
+    <div class="unit-num">3</div>
+    <h2>北海道の工業と都市</h2>
+  </div>
+  <div class="unit-body">
+    <div class="exp-img"><img  src="img/hk_kogyo_ans.png" style="width:100%;border-radius:10px;" onerror="this.outerHTML='<div style=&quot;padding:22px;border:2px dashed #86efac;border-radius:10px;text-align:center;color:#166534;font-size:.85rem;&quot;>🖼 図は準備中です（img/hk_kogyo_ans.png）</div>'"><div style="font-size:.8rem;color:var(--gray);text-align:center;margin-top:4px;">北海道の工業と都市</div></div>
+    <div class="exp-text"><p><b>札幌</b>市は人口約196万人（2025年国勢調査の速報値）で、北海道の全人口の約<b>4割</b>が集まっています。福岡・広島・仙台と並ぶ地方の中心都市で、<b>政令指定都市</b>です。道内でとれる牛乳や麦などを原料に、乳製品やビールなどの<b>食品工業</b>がさかんです。</p><p><b>千歳</b>市には、北海道の空の玄関、<b>新千歳空港</b>があります。空港の近くには<b>千歳臨空工業団地</b>があり、IC（半導体）や電気製品の工場が集まっています。小さくて軽く、飛行機で運びやすい製品の工場が空港の近くに多いからです。次世代半導体をつくるラピダスの工場もつくられています。</p><p><b>苫小牧</b>市には、日本で初めて砂浜をほって大型のタンカーが着岸できるようにした<b>掘込み</b>式の港があり、<b>製紙・パルプ</b>工業がさかんです。<b>室蘭</b>市には<b>日本製鉄</b>の大工場があり、<b>製鉄</b>（鉄鋼業）がさかんです。<b>旭川</b>市は<b>上川</b>盆地の中心都市で、豊富な木材を使った製紙・パルプ工業がさかんです。</p><p>津軽海峡の海底には、<b>青函</b>トンネル（全長53.85km）があります。海底トンネルとして世界最長です。2016年には北海道新幹線が新青森〜新函館北斗で開業し、札幌までの延伸は2038年度末ごろの見込みです。<b>函館</b>市は、津軽海峡に面する北海道南部の中心都市です。</p><div class="pt-box"><b>札幌</b>＝人口約196万人・全道の約4割、<b>政令指定都市</b>、食品工業／<b>千歳</b>＝<b>新千歳空港</b>、IC・電気製品<br><b>苫小牧</b>＝<b>掘込み</b>式の港・製紙パルプ／<b>室蘭</b>＝<b>製鉄</b>／<b>旭川</b>＝上川盆地・製紙パルプ／<b>青函</b>トンネル＝津軽海峡の海底</div></div>
+    <div class="kw-list"></div>
+    <button class="mini-btn" onclick="toggleMini('kogyo')">
+      🧪 ミニテストに挑戦！
+      <span id="mini-badge-kogyo" style="background:#fff;color:var(--pink-d);border-radius:12px;padding:2px 10px;font-size:.82rem;margin-left:8px;">0 / 8</span>
+    </button>
+    <div class="mini-section" id="mini_kogyo">
+      <div class="mini-score-row" id="pips_kogyo"><div class="mini-score-pip" id="pip_kogyo_1"></div><div class="mini-score-pip" id="pip_kogyo_2"></div><div class="mini-score-pip" id="pip_kogyo_3"></div><div class="mini-score-pip" id="pip_kogyo_4"></div><div class="mini-score-pip" id="pip_kogyo_5"></div><div class="mini-score-pip" id="pip_kogyo_6"></div><div class="mini-score-pip" id="pip_kogyo_7"></div><div class="mini-score-pip" id="pip_kogyo_8"></div></div>
+<div class="q-block" id="qblock_kogyo_q1">
+  <h4>Q1. 地図の①〜⑦に当てはまる語句を語群から選んで入れましょう。</h4>
+  <img class="q-img" src="img/hk_kogyo_num.png"  onerror="this.outerHTML='<div style=&quot;padding:22px;border:2px dashed #86efac;border-radius:10px;text-align:center;color:#166534;font-size:.85rem;&quot;>🖼 図は準備中です（img/hk_kogyo_num.png）</div>'">
+  <div class="mchips" id="chips_kogyo_q1"></div>
+  <div class="mdz-row"><span class="mdz-label">①</span><span class="mdz" id="mdz_kogyo_q1_0" onclick="returnChip('kogyo',1,0)">&nbsp;</span> <span class="mdz-label">②</span><span class="mdz" id="mdz_kogyo_q1_1" onclick="returnChip('kogyo',1,1)">&nbsp;</span> <span class="mdz-label">③</span><span class="mdz" id="mdz_kogyo_q1_2" onclick="returnChip('kogyo',1,2)">&nbsp;</span> <span class="mdz-label">④</span><span class="mdz" id="mdz_kogyo_q1_3" onclick="returnChip('kogyo',1,3)">&nbsp;</span> <span class="mdz-label">⑤</span><span class="mdz" id="mdz_kogyo_q1_4" onclick="returnChip('kogyo',1,4)">&nbsp;</span> <span class="mdz-label">⑥</span><span class="mdz" id="mdz_kogyo_q1_5" onclick="returnChip('kogyo',1,5)">&nbsp;</span> <span class="mdz-label">⑦</span><span class="mdz" id="mdz_kogyo_q1_6" onclick="returnChip('kogyo',1,6)">&nbsp;</span></div>
+  <div class="btn-row">
+    <button class="check-btn" onclick="checkMiniBank('kogyo',1)">✔ 答え合わせ</button>
+    <button class="sample-btn" onclick="showSample('kogyo',1)">💡 答えを見る</button>
+  </div>
+  <div class="fb-msg" id="fb_kogyo_q1"></div>
+  <div class="msample" id="samp_kogyo_q1">答え: ①=札幌 / ②=千歳 / ③=上川 / ④=旭川 / ⑤=苫小牧 / ⑥=室蘭 / ⑦=青函</div>
+</div><div class="q-block" id="qblock_kogyo_q2">
+  <h4>Q2. 札幌市は地方の中心となる[①]都市。千歳市には北海道の空の玄関の[②]空港がある。苫小牧市には、砂浜をほってつくった[③]式の港がある。</h4>
+  <div class="mchips" id="chips_kogyo_q2"></div>
+  <div class="mdz-row"><span class="mdz-label">①</span><span class="mdz" id="mdz_kogyo_q2_0" onclick="returnChip('kogyo',2,0)">&nbsp;</span> <span class="mdz-label">②</span><span class="mdz" id="mdz_kogyo_q2_1" onclick="returnChip('kogyo',2,1)">&nbsp;</span> <span class="mdz-label">③</span><span class="mdz" id="mdz_kogyo_q2_2" onclick="returnChip('kogyo',2,2)">&nbsp;</span></div>
+  <div class="btn-row">
+    <button class="check-btn" onclick="checkMiniBank('kogyo',2)">✔ 答え合わせ</button>
+    <button class="sample-btn" onclick="showSample('kogyo',2)">💡 答えを見る</button>
+  </div>
+  <div class="fb-msg" id="fb_kogyo_q2"></div>
+  <div class="msample" id="samp_kogyo_q2">答え: ①=政令指定 / ②=新千歳 / ③=掘込み</div>
+</div><div class="q-block" id="qblock_kogyo_q3">
+  <h4>Q3. 旭川市では木材を使った[①]・パルプ工業、室蘭市では[②]がさかん。青函トンネルは津軽海峡の[③]にあるトンネル。</h4>
+  <div class="mchips" id="chips_kogyo_q3"></div>
+  <div class="mdz-row"><span class="mdz-label">①</span><span class="mdz" id="mdz_kogyo_q3_0" onclick="returnChip('kogyo',3,0)">&nbsp;</span> <span class="mdz-label">②</span><span class="mdz" id="mdz_kogyo_q3_1" onclick="returnChip('kogyo',3,1)">&nbsp;</span> <span class="mdz-label">③</span><span class="mdz" id="mdz_kogyo_q3_2" onclick="returnChip('kogyo',3,2)">&nbsp;</span></div>
+  <div class="btn-row">
+    <button class="check-btn" onclick="checkMiniBank('kogyo',3)">✔ 答え合わせ</button>
+    <button class="sample-btn" onclick="showSample('kogyo',3)">💡 答えを見る</button>
+  </div>
+  <div class="fb-msg" id="fb_kogyo_q3"></div>
+  <div class="msample" id="samp_kogyo_q3">答え: ①=製紙 / ②=製鉄 / ③=海底</div>
+</div><div class="q-block" id="qblock_kogyo_q4">
+  <h4>Q4. 札幌市には、北海道の全人口の約何割が集まっていますか。</h4>
+  <div class="choice-list" id="choices_kogyo_q4"><button class="choice-btn" id="ch_kogyo_q4_0" onclick="pick4('kogyo',4,0,3,'kogyo_q4')">約1割</button><button class="choice-btn" id="ch_kogyo_q4_1" onclick="pick4('kogyo',4,1,3,'kogyo_q4')">約7割</button><button class="choice-btn" id="ch_kogyo_q4_2" onclick="pick4('kogyo',4,2,3,'kogyo_q4')">約2割</button><button class="choice-btn" id="ch_kogyo_q4_3" onclick="pick4('kogyo',4,3,3,'kogyo_q4')">約4割</button></div>
+  <div class="fb-msg" id="fb_kogyo_q4"></div>
+  <div class="msample" id="samp_kogyo_q4">正解: 約4割　札幌市は約196万人で、北海道の人口（約499万人）の約4割です。</div>
+</div><div class="q-block" id="qblock_kogyo_q5">
+  <h4>Q5. 千歳臨空工業団地に集まっている工場は？</h4>
+  <div class="choice-list" id="choices_kogyo_q5"><button class="choice-btn" id="ch_kogyo_q5_0" onclick="pick4('kogyo',5,0,1,'kogyo_q5')">石油化学コンビナート</button><button class="choice-btn" id="ch_kogyo_q5_1" onclick="pick4('kogyo',5,1,1,'kogyo_q5')">IC（半導体）や電気製品の工場</button><button class="choice-btn" id="ch_kogyo_q5_2" onclick="pick4('kogyo',5,2,1,'kogyo_q5')">自動車の組み立て工場</button><button class="choice-btn" id="ch_kogyo_q5_3" onclick="pick4('kogyo',5,3,1,'kogyo_q5')">造船所</button></div>
+  <div class="fb-msg" id="fb_kogyo_q5"></div>
+  <div class="msample" id="samp_kogyo_q5">正解: IC（半導体）や電気製品の工場　小さくて軽く、飛行機で運びやすいICや電気製品の工場です。</div>
+</div><div class="q-block" id="qblock_kogyo_q6">
+  <h4>Q6. 日本で初めて砂浜をほってつくった掘込み式の港がある都市は？</h4>
+  <div class="choice-list" id="choices_kogyo_q6"><button class="choice-btn" id="ch_kogyo_q6_0" onclick="pick4('kogyo',6,0,3,'kogyo_q6')">函館市</button><button class="choice-btn" id="ch_kogyo_q6_1" onclick="pick4('kogyo',6,1,3,'kogyo_q6')">室蘭市</button><button class="choice-btn" id="ch_kogyo_q6_2" onclick="pick4('kogyo',6,2,3,'kogyo_q6')">旭川市</button><button class="choice-btn" id="ch_kogyo_q6_3" onclick="pick4('kogyo',6,3,3,'kogyo_q6')">苫小牧市</button></div>
+  <div class="fb-msg" id="fb_kogyo_q6"></div>
+  <div class="msample" id="samp_kogyo_q6">正解: 苫小牧市　苫小牧市です。製紙・パルプ工業がさかんです。</div>
+</div><div class="q-block" id="qblock_kogyo_q7">
+  <h4>Q7. 日本製鉄の大工場があり、鉄鋼業がさかんな都市は？</h4>
+  <div class="choice-list" id="choices_kogyo_q7"><button class="choice-btn" id="ch_kogyo_q7_0" onclick="pick4('kogyo',7,0,2,'kogyo_q7')">千歳市</button><button class="choice-btn" id="ch_kogyo_q7_1" onclick="pick4('kogyo',7,1,2,'kogyo_q7')">釧路市</button><button class="choice-btn" id="ch_kogyo_q7_2" onclick="pick4('kogyo',7,2,2,'kogyo_q7')">室蘭市</button><button class="choice-btn" id="ch_kogyo_q7_3" onclick="pick4('kogyo',7,3,2,'kogyo_q7')">札幌市</button></div>
+  <div class="fb-msg" id="fb_kogyo_q7"></div>
+  <div class="msample" id="samp_kogyo_q7">正解: 室蘭市　室蘭市です。</div>
+</div><div class="q-block" id="qblock_kogyo_q8">
+  <h4>Q8. 青函トンネルについて、正しい説明は？</h4>
+  <div class="choice-list" id="choices_kogyo_q8"><button class="choice-btn" id="ch_kogyo_q8_0" onclick="pick4('kogyo',8,0,2,'kogyo_q8')">瀬戸内海の海底にある</button><button class="choice-btn" id="ch_kogyo_q8_1" onclick="pick4('kogyo',8,1,2,'kogyo_q8')">北海道の中を通っている</button><button class="choice-btn" id="ch_kogyo_q8_2" onclick="pick4('kogyo',8,2,2,'kogyo_q8')">津軽海峡の海底にあり、海底トンネルとして世界最長</button><button class="choice-btn" id="ch_kogyo_q8_3" onclick="pick4('kogyo',8,3,2,'kogyo_q8')">全長は約5kmである</button></div>
+  <div class="fb-msg" id="fb_kogyo_q8"></div>
+  <div class="msample" id="samp_kogyo_q8">正解: 津軽海峡の海底にあり、海底トンネルとして世界最長　津軽海峡の海底にあり、全長53.85kmの、海底トンネルとして世界最長のトンネルです。</div>
+</div>
+      <div class="pass-banner" id="pass_kogyo">🎉 この単元クリア！すばらしい！ 🎉</div>
+    </div>
+  </div>
+</div>
+
+<div class="unit-card" id="card_samusa">
+  <div class="unit-header">
+    <div class="unit-num">4</div>
+    <h2>寒さへの対策とくらし</h2>
+  </div>
+  <div class="unit-body">
+    <div class="exp-text"><p>北海道は、冬の寒さがきびしく、雪も多い地域です。そのため、家には<b>二重窓</b>や壁の<b>断熱材</b>を使って、室内の熱がにげないようにしています。また、道路に電熱線を敷設して雪をとかす<b>ロードヒーティング</b>などの工夫もあります。</p><p>一方で、冬の寒さや雪は観光にも生かされています。札幌の雪まつりのほか、氷まつり、オホーツク海沿岸の<b>流氷</b>まつり（地図のE）などが開かれています。</p><div class="pt-box">寒さ対策＝<b>二重窓</b>・壁の<b>断熱材</b>・<b>ロードヒーティング</b>（電熱線で雪をとかす）<br>冬の観光＝雪まつり・氷まつり・<b>流氷</b>まつり（オホーツク海側）</div></div>
+    <div class="kw-list"></div>
+    <button class="mini-btn" onclick="toggleMini('samusa')">
+      🧪 ミニテストに挑戦！
+      <span id="mini-badge-samusa" style="background:#fff;color:var(--pink-d);border-radius:12px;padding:2px 10px;font-size:.82rem;margin-left:8px;">0 / 5</span>
+    </button>
+    <div class="mini-section" id="mini_samusa">
+      <div class="mini-score-row" id="pips_samusa"><div class="mini-score-pip" id="pip_samusa_1"></div><div class="mini-score-pip" id="pip_samusa_2"></div><div class="mini-score-pip" id="pip_samusa_3"></div><div class="mini-score-pip" id="pip_samusa_4"></div><div class="mini-score-pip" id="pip_samusa_5"></div></div>
+<div class="q-block" id="qblock_samusa_q1">
+  <h4>Q1. 家には二重窓や壁の[①]材を使い、道路には電熱線を敷設して雪をとかす[②]を取り入れている。</h4>
+  <div class="mchips" id="chips_samusa_q1"></div>
+  <div class="mdz-row"><span class="mdz-label">①</span><span class="mdz" id="mdz_samusa_q1_0" onclick="returnChip('samusa',1,0)">&nbsp;</span> <span class="mdz-label">②</span><span class="mdz" id="mdz_samusa_q1_1" onclick="returnChip('samusa',1,1)">&nbsp;</span></div>
+  <div class="btn-row">
+    <button class="check-btn" onclick="checkMiniBank('samusa',1)">✔ 答え合わせ</button>
+    <button class="sample-btn" onclick="showSample('samusa',1)">💡 答えを見る</button>
+  </div>
+  <div class="fb-msg" id="fb_samusa_q1"></div>
+  <div class="msample" id="samp_samusa_q1">答え: ①=断熱 / ②=ロードヒーティング</div>
+</div><div class="q-block" id="qblock_samusa_q2">
+  <h4>Q2. 流氷まつりが開かれるのは、地図のA〜Fのどの沿岸ですか。</h4>
+  <img class="q-img" src="img/hk_renshu4_map.png"  onerror="this.outerHTML='<div style=&quot;padding:22px;border:2px dashed #86efac;border-radius:10px;text-align:center;color:#166534;font-size:.85rem;&quot;>🖼 図は準備中です（img/hk_renshu4_map.png）</div>'">
+  <div class="choice-list" id="choices_samusa_q2"><button class="choice-btn" id="ch_samusa_q2_0" onclick="pick4('samusa',2,0,3,'samusa_q2')">D</button><button class="choice-btn" id="ch_samusa_q2_1" onclick="pick4('samusa',2,1,3,'samusa_q2')">C</button><button class="choice-btn" id="ch_samusa_q2_2" onclick="pick4('samusa',2,2,3,'samusa_q2')">F</button><button class="choice-btn" id="ch_samusa_q2_3" onclick="pick4('samusa',2,3,3,'samusa_q2')">E</button></div>
+  <div class="fb-msg" id="fb_samusa_q2"></div>
+  <div class="msample" id="samp_samusa_q2">正解: E　流氷が流れ着くオホーツク海側のEです。</div>
+</div><div class="q-block" id="qblock_samusa_q3">
+  <h4>Q3. 地図のCの都市は、北洋漁業の根拠地です。この都市は？</h4>
+  <img class="q-img" src="img/hk_renshu4_map.png"  onerror="this.outerHTML='<div style=&quot;padding:22px;border:2px dashed #86efac;border-radius:10px;text-align:center;color:#166534;font-size:.85rem;&quot;>🖼 図は準備中です（img/hk_renshu4_map.png）</div>'">
+  <div class="choice-list" id="choices_samusa_q3"><button class="choice-btn" id="ch_samusa_q3_0" onclick="pick4('samusa',3,0,0,'samusa_q3')">釧路市</button><button class="choice-btn" id="ch_samusa_q3_1" onclick="pick4('samusa',3,1,0,'samusa_q3')">札幌市</button><button class="choice-btn" id="ch_samusa_q3_2" onclick="pick4('samusa',3,2,0,'samusa_q3')">苫小牧市</button><button class="choice-btn" id="ch_samusa_q3_3" onclick="pick4('samusa',3,3,0,'samusa_q3')">函館市</button></div>
+  <div class="fb-msg" id="fb_samusa_q3"></div>
+  <div class="msample" id="samp_samusa_q3">正解: 釧路市　釧路市です。北海道一の漁業の拠点です。</div>
+</div><div class="q-block" id="qblock_samusa_q4">
+  <h4>Q4. 北海道の寒さ対策として、正しいものは？</h4>
+  <div class="choice-list" id="choices_samusa_q4"><button class="choice-btn" id="ch_samusa_q4_0" onclick="pick4('samusa',4,0,0,'samusa_q4')">二重窓と壁の断熱材</button><button class="choice-btn" id="ch_samusa_q4_1" onclick="pick4('samusa',4,1,0,'samusa_q4')">かやぶき屋根にする</button><button class="choice-btn" id="ch_samusa_q4_2" onclick="pick4('samusa',4,2,0,'samusa_q4')">床下に風を通す</button><button class="choice-btn" id="ch_samusa_q4_3" onclick="pick4('samusa',4,3,0,'samusa_q4')">大きな窓で風通しをよくする</button></div>
+  <div class="fb-msg" id="fb_samusa_q4"></div>
+  <div class="msample" id="samp_samusa_q4">正解: 二重窓と壁の断熱材　熱がにげないように、二重窓や断熱材を使います。</div>
+</div><div class="q-block" id="qblock_samusa_q5">
+  <h4>Q5. 冬の寒さや雪を、観光に生かしている例は？</h4>
+  <div class="choice-list" id="choices_samusa_q5"><button class="choice-btn" id="ch_samusa_q5_0" onclick="pick4('samusa',5,0,1,'samusa_q5')">祇園祭</button><button class="choice-btn" id="ch_samusa_q5_1" onclick="pick4('samusa',5,1,1,'samusa_q5')">雪まつり・氷まつり・流氷まつり</button><button class="choice-btn" id="ch_samusa_q5_2" onclick="pick4('samusa',5,2,1,'samusa_q5')">ねぶた祭</button><button class="choice-btn" id="ch_samusa_q5_3" onclick="pick4('samusa',5,3,1,'samusa_q5')">阿波おどり</button></div>
+  <div class="fb-msg" id="fb_samusa_q5"></div>
+  <div class="msample" id="samp_samusa_q5">正解: 雪まつり・氷まつり・流氷まつり　北海道では、雪まつり・氷まつり・流氷まつりなどが開かれます。</div>
+</div>
+      <div class="pass-banner" id="pass_samusa">🎉 この単元クリア！すばらしい！ 🎉</div>
+    </div>
+  </div>
+</div>
+
+</div><!-- /units -->
+
+<div class="bottom-nav">
+  <a class="nav-btn nav-back" href="geo_index.html">← 単元一覧に戻る</a>
+  <span class="nav-btn nav-disabled">次の単元へ（準備中）→</span>
+</div>
+<script>
+
+const miniState = {};
+const miniScore = {};
+const miniTotal = {};
+const miniDone = {};
+
+
+miniScore['chizu'] = 0; miniTotal['chizu'] = 7; miniDone['chizu'] = [false, false, false, false, false, false, false];
+miniScore['nogyo'] = 0; miniTotal['nogyo'] = 8; miniDone['nogyo'] = [false, false, false, false, false, false, false, false];
+miniScore['kogyo'] = 0; miniTotal['kogyo'] = 8; miniDone['kogyo'] = [false, false, false, false, false, false, false, false];
+miniScore['samusa'] = 0; miniTotal['samusa'] = 5; miniDone['samusa'] = [false, false, false, false, false];
+
+// ============================================================
+// Toggle mini section
+// ============================================================
+function toggleMini(secId) {
+  const el = document.getElementById('mini_' + secId);
+  el.classList.toggle('open');
+}
+
+// ============================================================
+// Word bank: initialize
+// ============================================================
+function initMiniBank(secId, qNum, words, answers, freeGroups) {
+  const key = secId + '_q' + qNum;
+  miniState[key] = {
+    words: [...words],
+    answers: [...answers],
+    filled: new Array(answers.length).fill(null),
+    chipUsed: new Array(words.length).fill(false),
+    freeGroups: freeGroups || []
+  };
+  // Build chips in shuffled order
+  const container = document.getElementById('chips_' + key);
+  if (!container) return;
+  container.innerHTML = '';
+  const order = [...Array(words.length).keys()];
+  for (let i = order.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [order[i], order[j]] = [order[j], order[i]];
+  }
+  order.forEach(i => {
+    const btn = document.createElement('button');
+    btn.className = 'mchip';
+    btn.id = 'chip_' + key + '_' + i;
+    btn.textContent = words[i];
+    btn.onclick = () => fillMDZ(secId, qNum, i);
+    container.appendChild(btn);
+  });
+}
+
+// ============================================================
+// Fill blank
+// ============================================================
+function fillMDZ(secId, qNum, chipIdx) {
+  const key = secId + '_q' + qNum;
+  const st = miniState[key];
+  if (!st || st.chipUsed[chipIdx]) return;
+  // Find first empty blank
+  const emptyIdx = st.filled.findIndex(v => v === null);
+  if (emptyIdx < 0) return;
+  st.filled[emptyIdx] = chipIdx;
+  st.chipUsed[chipIdx] = true;
+  document.getElementById('chip_' + key + '_' + chipIdx).classList.add('used');
+  const mdz = document.getElementById('mdz_' + key + '_' + emptyIdx);
+  if (mdz) { mdz.textContent = st.words[chipIdx]; mdz.classList.add('filled'); }
+}
+
+// ============================================================
+// Return chip (click on filled blank)
+// ============================================================
+function returnChip(secId, qNum, blankIdx) {
+  const key = secId + '_q' + qNum;
+  const st = miniState[key];
+  if (!st || st.filled[blankIdx] === null) return;
+  const chipIdx = st.filled[blankIdx];
+  st.filled[blankIdx] = null;
+  st.chipUsed[chipIdx] = false;
+  document.getElementById('chip_' + key + '_' + chipIdx).classList.remove('used');
+  const mdz = document.getElementById('mdz_' + key + '_' + blankIdx);
+  if (mdz) { mdz.textContent = '\u00a0'; mdz.className = 'mdz'; }
+}
+
+// ============================================================
+// Check word bank answer
+// ============================================================
+function checkMiniBank(secId, qNum) {
+  const key = secId + '_q' + qNum;
+  const st = miniState[key];
+  if (!st) return;
+  // Pre-compute which blank indices belong to freeGroups and whether each group is satisfied
+  const freeBlankSet = new Set();
+  const freeBlankCorrect = {};
+  (st.freeGroups || []).forEach(group => {
+    const filledVals = group.map(bi => st.filled[bi] !== null ? st.words[st.filled[bi]].replace(/（.*?）/,'') : null);
+    const correctVals = group.map(bi => st.answers[bi].replace(/（.*?）/,'')).slice().sort();
+    const filledSorted = [...filledVals].sort();
+    const groupOK = filledVals.every(v => v !== null) && filledSorted.every((v,i) => v === correctVals[i]);
+    group.forEach(bi => { freeBlankSet.add(bi); freeBlankCorrect[bi] = groupOK; });
+  });
+
+  let allCorrect = true;
+  st.filled.forEach((chipIdx, bi) => {
+    const mdz = document.getElementById('mdz_' + key + '_' + bi);
+    if (!mdz) return;
+    if (chipIdx === null) { allCorrect = false; return; }
+    let isCorrect;
+    if (freeBlankSet.has(bi)) {
+      isCorrect = freeBlankCorrect[bi];
+    } else {
+      const word = st.words[chipIdx];
+      const correct = st.answers[bi];
+      isCorrect = (word === correct || word.replace(/（.*?）/,'') === correct.replace(/（.*?）/,''));
+    }
+    if (isCorrect) {
+      mdz.classList.remove('wrong'); mdz.classList.add('correct');
+    } else {
+      mdz.classList.remove('correct'); mdz.classList.add('wrong');
+      allCorrect = false;
+    }
+  });
+  const fb = document.getElementById('fb_' + key);
+  if (allCorrect) {
+    if (fb) fb.textContent = '✅ 正解！すばらしい！';
+    markPass(secId, qNum - 1);
+    flowerPetals();
+  } else {
+    if (fb) fb.textContent = '❌ もう一度確認しよう！';
+  }
+}
+
+// ============================================================
+// Show sample answer
+// ============================================================
+function showSample(secId, qNum) {
+  const key = secId + '_q' + qNum;
+  const el = document.getElementById('samp_' + key);
+  if (el) el.classList.toggle('show');
+}
+
+// ============================================================
+// 4-choice picker
+// ============================================================
+function pick4(secId, qNum, chosen, correct, qid) {
+  const btns = document.querySelectorAll('#choices_' + qid + ' .choice-btn');
+  btns.forEach(b => b.disabled = true);
+  const fb = document.getElementById('fb_' + qid);
+  if (chosen === correct) {
+    btns[chosen].classList.add('correct');
+    if (fb) fb.textContent = '✅ 正解！';
+    markPass(secId, qNum - 1);
+    flowerPetals();
+  } else {
+    btns[chosen].classList.add('wrong');
+    btns[correct].classList.add('correct');
+    if (fb) fb.textContent = '❌ 残念！正解は上の緑のボタンです。';
+    document.getElementById('samp_' + qid).classList.add('show');
+  }
+}
+
+// ============================================================
+// Mark pass & check unit completion
+// ============================================================
+function markPass(secId, qIdx) {
+  if (miniDone[secId][qIdx]) return;
+  miniDone[secId][qIdx] = true;
+  miniScore[secId]++;
+  const pip = document.getElementById('pip_' + secId + '_' + (qIdx + 1));
+  if (pip) pip.classList.add('pass');
+  const badge = document.getElementById('mini-badge-' + secId);
+  if (badge) badge.textContent = miniScore[secId] + ' / ' + miniTotal[secId];
+  if (miniScore[secId] >= miniTotal[secId]) {
+    const banner = document.getElementById('pass_' + secId);
+    if (banner) banner.classList.add('show');
+    fireConfetti();
+  }
+}
+
+// ============================================================
+// Flower petals animation (single question correct)
+// ============================================================
+function flowerPetals() {
+  const canvas = document.getElementById('confetti-canvas');
+  const ctx = canvas.getContext('2d');
+  canvas.width = window.innerWidth; canvas.height = window.innerHeight;
+  const petals = [];
+  const colors = ['#f472b6','#fb7185','#fbbf24','#34d399','#60a5fa','#a78bfa'];
+  for (let i = 0; i < 60; i++) {
+    petals.push({
+      x: Math.random() * canvas.width,
+      y: -20 - Math.random() * 200,
+      r: 4 + Math.random() * 6,
+      color: colors[Math.floor(Math.random() * colors.length)],
+      vx: (Math.random() - 0.5) * 3,
+      vy: 2 + Math.random() * 3,
+      rot: Math.random() * Math.PI * 2,
+      rotV: (Math.random() - 0.5) * 0.15
+    });
+  }
+  let frame = 0;
+  function draw() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    petals.forEach(p => {
+      ctx.save();
+      ctx.translate(p.x, p.y);
+      ctx.rotate(p.rot);
+      ctx.fillStyle = p.color;
+      ctx.beginPath();
+      ctx.ellipse(0, 0, p.r, p.r * 0.55, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+      p.x += p.vx; p.y += p.vy; p.rot += p.rotV;
+    });
+    frame++;
+    if (frame < 80) requestAnimationFrame(draw);
+    else ctx.clearRect(0, 0, canvas.width, canvas.height);
+  }
+  draw();
+}
+
+// ============================================================
+// Confetti (unit complete)
+// ============================================================
+function fireConfetti() {
+  const canvas = document.getElementById('confetti-canvas');
+  const ctx = canvas.getContext('2d');
+  canvas.width = window.innerWidth; canvas.height = window.innerHeight;
+  const pieces = [];
+  const colors = ['#f472b6','#fbbf24','#34d399','#60a5fa','#a78bfa','#fb7185','#fff'];
+  for (let i = 0; i < 150; i++) {
+    pieces.push({
+      x: Math.random() * canvas.width,
+      y: -20 - Math.random() * 300,
+      w: 8 + Math.random() * 10,
+      h: 4 + Math.random() * 6,
+      color: colors[Math.floor(Math.random() * colors.length)],
+      vx: (Math.random() - 0.5) * 5,
+      vy: 3 + Math.random() * 4,
+      rot: Math.random() * Math.PI * 2,
+      rotV: (Math.random() - 0.5) * 0.2
+    });
+  }
+  let frame2 = 0;
+  function draw2() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    pieces.forEach(p => {
+      ctx.save();
+      ctx.translate(p.x, p.y);
+      ctx.rotate(p.rot);
+      ctx.fillStyle = p.color;
+      ctx.fillRect(-p.w/2, -p.h/2, p.w, p.h);
+      ctx.restore();
+      p.x += p.vx; p.y += p.vy; p.rot += p.rotV;
+    });
+    frame2++;
+    if (frame2 < 140) requestAnimationFrame(draw2);
+    else ctx.clearRect(0, 0, canvas.width, canvas.height);
+  }
+  draw2();
+}
+
+
+
+// Initialize all word banks
+initMiniBank('chizu',1,["知床", "石狩", "十勝", "釧路", "根釧", "北方領土", "ジオパーク"],["知床", "石狩", "十勝", "釧路", "根釧", "北方領土", "ジオパーク"],[]);
+initMiniBank('chizu',2,["国後", "択捉", "歯舞", "色丹"],["国後", "択捉", "歯舞", "色丹"],[]);
+initMiniBank('chizu',3,["泥炭", "客土", "輪作"],["泥炭", "客土", "輪作"],[]);
+initMiniBank('nogyo',1,["根釧", "釧路", "十勝", "石狩", "上川", "千島"],["根釧", "釧路", "十勝", "石狩", "上川", "千島"],[]);
+initMiniBank('nogyo',2,["濃霧", "畑", "客土"],["濃霧", "畑", "客土"],[]);
+initMiniBank('nogyo',3,["北洋", "経済", "育"],["北洋", "経済", "育"],[]);
+initMiniBank('kogyo',1,["札幌", "千歳", "上川", "旭川", "苫小牧", "室蘭", "青函"],["札幌", "千歳", "上川", "旭川", "苫小牧", "室蘭", "青函"],[]);
+initMiniBank('kogyo',2,["政令指定", "新千歳", "掘込み"],["政令指定", "新千歳", "掘込み"],[]);
+initMiniBank('kogyo',3,["製紙", "製鉄", "海底"],["製紙", "製鉄", "海底"],[]);
+initMiniBank('samusa',1,["断熱", "ロードヒーティング"],["断熱", "ロードヒーティング"],[]);
+</script>
+</body></html>
