@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>中学地理　日本の工業</title>
+<style>
+:root{
+  --pri:#16a34a;--pri-d:#14532d;--pri-l:#bbf7d0;
+  --pink:#db2777;--pink-d:#9d174d;--pink-bg:#fce7f3;
+  --gray:#6b7280;--light:#f0fdf4;--card:#fff;
+  --radius:14px;--shadow:0 4px 18px rgba(0,0,0,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{background:#f0fdf4;font-family:'Helvetica Neue',Arial,'Hiragino Sans',sans-serif;color:#1e293b;}
+header{background:linear-gradient(135deg,var(--pri-d),var(--pri));color:#fff;text-align:center;padding:28px 20px 22px;}
+header h1{font-size:clamp(1.3rem,4vw,2rem);font-weight:900;letter-spacing:.04em;}
+header p{margin-top:6px;font-size:.93rem;opacity:.88;}
+.units{max-width:860px;margin:30px auto;padding:0 16px;}
+.unit-card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);margin-bottom:32px;overflow:hidden;}
+.unit-header{background:linear-gradient(90deg,var(--pri-d),var(--pri));color:#fff;padding:14px 22px;display:flex;align-items:center;gap:12px;}
+.unit-num{background:#fff;color:var(--pri-d);font-weight:900;font-size:1.1rem;border-radius:50%;width:36px;height:36px;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.unit-header h2{font-size:1.1rem;font-weight:800;}
+.unit-body{padding:22px;}
+.exp-img{margin:14px 0;}
+.exp-text{line-height:1.95;font-size:.97rem;margin:10px 0;}
+.exp-text p{margin-bottom:.85em;}
+.exp-text h3{font-size:.97rem;color:var(--pri-d);margin:1em 0 .5em;border-left:3px solid var(--pri);padding-left:8px;font-weight:800;}
+.pt-box{background:#dcfce7;border-left:4px solid #16a34a;border-radius:0 8px 8px 0;padding:11px 15px;margin:10px 0;font-size:.91rem;line-height:1.8;}
+.warn-box{background:#fee2e2;border-left:4px solid #dc2626;border-radius:0 8px 8px 0;padding:11px 15px;margin:10px 0;font-size:.91rem;line-height:1.8;}
+.memo-box{background:#f0fdf4;border-left:4px solid #16a34a;border-radius:0 8px 8px 0;padding:11px 15px;margin:10px 0;font-size:.88rem;line-height:1.8;}
+.amber-box{background:#fef3c7;border-left:4px solid #b45309;border-radius:0 8px 8px 0;padding:11px 15px;margin:10px 0;font-size:.91rem;line-height:1.8;}
+.info-box{background:#f0fdff;border-left:4px solid #0e7490;border-radius:0 8px 8px 0;padding:11px 15px;margin:10px 0;font-size:.91rem;line-height:1.8;}
+.eq-box{background:#f8fafc;border:1.5px solid #e2e8f0;border-radius:10px;padding:14px;margin:10px 0;text-align:center;}
+.eq-box .eq{font-size:1rem;font-weight:800;color:var(--pri-d);letter-spacing:.03em;}
+.exp-tbl{width:100%;border-collapse:collapse;font-size:.85rem;margin:10px 0;}
+.exp-tbl th{background:var(--pri);color:#fff;padding:8px 10px;text-align:left;}
+.exp-tbl td{padding:8px 10px;border-bottom:1px solid #e5e7eb;vertical-align:top;line-height:1.65;}
+.exp-tbl tr:nth-child(even) td{background:#f9fafb;}
+.exp-tbl .nc{font-weight:700;white-space:nowrap;}
+.badge-p{background:#dcfce7;color:#14532d;border:1px solid #bbf7d0;font-size:.68rem;font-weight:700;padding:1px 7px;border-radius:10px;display:inline-block;margin-left:4px;}
+.kw-list{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 16px;}
+.kw{background:var(--pri-l);color:var(--pri-d);border-radius:20px;padding:4px 14px;font-size:.88rem;font-weight:700;}
+/* mini-test toggle */
+.mini-btn{display:flex;align-items:center;gap:8px;cursor:pointer;user-select:none;background:var(--pink-bg);border:2.5px solid var(--pink);color:var(--pink-d);font-size:.97rem;font-weight:800;padding:10px 22px;border-radius:40px;margin:14px 0 0;transition:.2s;}
+.mini-btn:hover{background:var(--pink);color:#fff;}
+.mini-section{display:none;margin-top:16px;background:#fdf2f8;border:2px solid #f9a8d4;border-radius:12px;padding:18px;}
+.mini-section.open{display:block;}
+.q-block{margin-bottom:22px;}
+.q-block h4{font-size:.98rem;font-weight:800;color:var(--pri-d);margin-bottom:10px;}
+/* Word bank chips */
+.mchips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0;}
+.mchip{background:#fff;border:2.5px solid var(--pink);color:var(--pink-d);border-radius:20px;padding:5px 16px;font-size:.93rem;font-weight:700;cursor:pointer;transition:.18s;}
+.mchip:hover{background:var(--pink);color:#fff;}
+.mchip.used{opacity:.35;pointer-events:none;}
+/* Blanks */
+.mdz-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:8px 0;}
+.mdz{display:inline-flex;align-items:center;justify-content:center;min-width:80px;height:36px;border:2.5px dashed var(--pink);border-radius:8px;padding:0 10px;font-size:.93rem;font-weight:700;cursor:pointer;color:var(--pink-d);transition:.18s;background:#fff;}
+.mdz.filled{border-style:solid;background:#fce7f3;}
+.mdz.correct{border-color:#16a34a;background:#dcfce7;color:#166534;}
+.mdz.wrong{border-color:#dc2626;background:#fee2e2;color:#991b1b;}
+.mdz-label{font-size:.9rem;color:#374151;}
+/* 4択 */
+.choice-list{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0;}
+@media(max-width:480px){.choice-list{grid-template-columns:1fr;}}
+.choice-btn{padding:10px 14px;border:2.5px solid #d1d5db;border-radius:10px;background:#fff;font-size:.93rem;cursor:pointer;text-align:left;transition:.18s;}
+.choice-btn:hover{border-color:var(--pri);background:var(--pri-l);}
+.choice-btn.correct{border-color:#16a34a;background:#dcfce7;color:#166534;font-weight:700;}
+.choice-btn.wrong{border-color:#dc2626;background:#fee2e2;color:#991b1b;}
+.choice-btn:disabled{cursor:default;}
+/* Check / Sample buttons */
+.btn-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;}
+.check-btn{background:var(--pri);color:#fff;border:none;border-radius:22px;padding:8px 22px;font-size:.93rem;font-weight:700;cursor:pointer;transition:.18s;}
+.check-btn:hover{background:var(--pri-d);}
+.sample-btn{background:#fff;color:var(--gray);border:2px solid #d1d5db;border-radius:22px;padding:8px 22px;font-size:.93rem;font-weight:700;cursor:pointer;transition:.18s;}
+.sample-btn:hover{background:#f3f4f6;}
+.msample{display:none;background:#fef9c3;border:1.5px solid #fbbf24;border-radius:8px;padding:8px 14px;font-size:.9rem;margin-top:8px;}
+.msample.show{display:block;}
+.fb-msg{font-size:.9rem;margin-top:6px;font-weight:600;}
+/* Score pips */
+.mini-score-row{display:flex;gap:6px;align-items:center;margin-bottom:10px;}
+.mini-score-pip{width:14px;height:14px;border-radius:50%;background:#e5e7eb;border:2px solid #d1d5db;transition:.3s;}
+.mini-score-pip.pass{background:#16a34a;border-color:#166534;}
+/* Pass banner */
+.pass-banner{display:none;background:linear-gradient(90deg,#166534,#16a34a);color:#fff;text-align:center;padding:16px;border-radius:10px;margin-top:16px;font-size:1.1rem;font-weight:900;}
+.pass-banner.show{display:block;}
+canvas#confetti-canvas{position:fixed;top:0;left:0;pointer-events:none;width:100%;height:100%;z-index:9999;}
+
+header{position:relative;}
+.back-link{display:inline-flex;align-items:center;gap:5px;background:rgba(255,255,255,.15);color:#fff;border:1.5px solid rgba(255,255,255,.55);border-radius:20px;padding:5px 14px;font-size:.78rem;font-weight:700;text-decoration:none;margin-bottom:10px;transition:.18s;}
+.back-link:hover{background:rgba(255,255,255,.32);}
+
+.bottom-nav{max-width:860px;margin:28px auto 10px;padding:0 16px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap;}
+.nav-btn{display:inline-flex;align-items:center;gap:6px;border-radius:24px;padding:11px 24px;font-size:.92rem;font-weight:700;text-decoration:none;transition:.18s;border:2px solid var(--pri);}
+.nav-btn.nav-back{background:#fff;color:var(--pri-d);}
+.nav-btn.nav-back:hover{background:var(--pri-l);}
+.nav-btn.nav-next{background:var(--pri);color:#fff;}
+.nav-btn.nav-next:hover{background:var(--pri-d);}
+.nav-btn.nav-disabled{background:#f1f5f9;color:#94a3b8;border-color:#e2e8f0;cursor:default;pointer-events:none;}
+
+
+.q-img{width:100%;max-width:100%;display:block;margin:0 0 12px;border-radius:10px;border:1px solid #e5e7eb;}
+
+</style>
+</head>
+<body>
+<canvas id="confetti-canvas"></canvas>
+<header>
+  <div style="text-align:left;"><a class="back-link" href="geo_index.html">← 単元一覧に戻る</a></div>
+  <h1>日本の工業</h1>
+  <p>中学地理　地図で確認・ミニテストで実力チェック</p>
+</header>
+<div class="units">
+
+<div class="unit-card" id="card_kg1">
+  <div class="unit-header">
+    <div class="unit-num">1</div>
+    <h2>加工貿易と産業の変化</h2>
+  </div>
+  <div class="unit-body">
+    <div class="exp-text"><p>日本は、原料を輸入し、製品にして輸出する<b>加工貿易</b>で発展してきました。</p><p>日本の工業の中心は、はじめは<b>せんい工業</b>でしたが、やがて<b>鉄鋼・石油化学</b>へ、さらに<b>自動車・IC（集積回路）</b>などへと移りました。</p><p>近年は、人件費の安い外国に工場がつくられ、部品を輸入して国内で組み立てるようになり、日本国内の工場が減りました。これを産業の<b>空洞化</b>といいます。貿易相手国は、輸入が<b>中国</b>、輸出が<b>アメリカ</b>で1位です。</p><div class="pt-box"><b>加工貿易</b>＝原料を輸入し製品を輸出／せんい→鉄鋼・石油化学→自動車・IC<br><b>産業の空洞化</b>＝工場が外国へ移り国内の工場が減る／輸入1位＝中国、輸出1位＝アメリカ</div></div>
+    <div class="kw-list"></div>
+    <button class="mini-btn" onclick="toggleMini('kg1')">
+      🧪 ミニテストに挑戦！
+      <span id="mini-badge-kg1" style="background:#fff;color:var(--pink-d);border-radius:12px;padding:2px 10px;font-size:.82rem;margin-left:8px;">0 / 8</span>
+    </button>
+    <div class="mini-section" id="mini_kg1">
+      <div class="mini-score-row" id="pips_kg1"><div class="mini-score-pip" id="pip_kg1_1"></div><div class="mini-score-pip" id="pip_kg1_2"></div><div class="mini-score-pip" id="pip_kg1_3"></div><div class="mini-score-pip" id="pip_kg1_4"></div><div class="mini-score-pip" id="pip_kg1_5"></div><div class="mini-score-pip" id="pip_kg1_6"></div><div class="mini-score-pip" id="pip_kg1_7"></div><div class="mini-score-pip" id="pip_kg1_8"></div></div>
+<div class="q-block" id="qblock_kg1_q1">
+  <h4>Q1. 原料を輸入して製品を輸出する貿易を[①]といい、工場が外国に移って国内の工場が減ることを産業の[②]という。</h4>
+  <div class="mchips" id="chips_kg1_q1"></div>
+  <div class="mdz-row"><span class="mdz-label">①</span><span class="mdz" id="mdz_kg1_q1_0" onclick="returnChip('kg1',1,0)">&nbsp;</span> <span class="mdz-label">②</span><span class="mdz" id="mdz_kg1_q1_1" onclick="returnChip('kg1',1,1)">&nbsp;</span></div>
+  <div class="btn-row">
+    <button class="check-btn" onclick="checkMiniBank('kg1',1)">✔ 答え合わせ</button>
+    <button class="sample-btn" onclick="showSample('kg1',1)">💡 答えを見る</button>
+  </div>
+  <div class="fb-msg" id="fb_kg1_q1"></div>
+  <div class="msample" id="samp_kg1_q1">答え: ①=加工貿易 / ②=空洞化</div>
+</div><div class="q-block" id="qblock_kg1_q2">
+  <h4>Q2. 日本の工業の中心は、[①]工業から鉄鋼・石油化学を経て、[②]やICへ移った。</h4>
+  <div class="mchips" id="chips_kg1_q2"></div>
+  <div class="mdz-row"><span class="mdz-label">①</span><span class="mdz" id="mdz_kg1_q2_0" onclick="returnChip('kg1',2,0)">&nbsp;</span> <span class="mdz-label">②</span><span class="mdz" id="mdz_kg1_q2_1" onclick="returnChip('kg1',2,1)">&nbsp;</span></div>
+  <div class="btn-row">
+    <button class="check-btn" onclick="checkMiniBank('kg1',2)">✔ 答え合わせ</button>
+    <button class="sample-btn" onclick="showSample('kg1',2)">💡 答えを見る</button>
+  </div>
+  <div class="fb-msg" id="fb_kg1_q2"></div>
+  <div class="msample" id="samp_kg1_q2">答え: ①=せんい / ②=自動車</div>
+</div><div class="q-block" id="qblock_kg1_q3">
+  <h4>Q3. 日本の貿易の特色を何といいますか。</h4>
+  <div class="choice-list" id="choices_kg1_q3"><button class="choice-btn" id="ch_kg1_q3_0" onclick="pick4('kg1',3,0,2,'kg1_q3')">物々交換</button><button class="choice-btn" id="ch_kg1_q3_1" onclick="pick4('kg1',3,1,2,'kg1_q3')">自給自足</button><button class="choice-btn" id="ch_kg1_q3_2" onclick="pick4('kg1',3,2,2,'kg1_q3')">加工貿易</button><button class="choice-btn" id="ch_kg1_q3_3" onclick="pick4('kg1',3,3,2,'kg1_q3')">中継貿易</button></div>
+  <div class="fb-msg" id="fb_kg1_q3"></div>
+  <div class="msample" id="samp_kg1_q3">正解: 加工貿易　原料を輸入し、製品にして輸出する加工貿易です。</div>
+</div><div class="q-block" id="qblock_kg1_q4">
+  <h4>Q4. 産業の空洞化がおこる理由として、正しいものは？</h4>
+  <div class="choice-list" id="choices_kg1_q4"><button class="choice-btn" id="ch_kg1_q4_0" onclick="pick4('kg1',4,0,3,'kg1_q4')">日本の人件費が安いから</button><button class="choice-btn" id="ch_kg1_q4_1" onclick="pick4('kg1',4,1,3,'kg1_q4')">外国が輸入を禁止したから</button><button class="choice-btn" id="ch_kg1_q4_2" onclick="pick4('kg1',4,2,3,'kg1_q4')">資源が国内で得られるから</button><button class="choice-btn" id="ch_kg1_q4_3" onclick="pick4('kg1',4,3,3,'kg1_q4')">人件費の安い外国に工場がつくられるから</button></div>
+  <div class="fb-msg" id="fb_kg1_q4"></div>
+  <div class="msample" id="samp_kg1_q4">正解: 人件費の安い外国に工場がつくられるから　人件費の安い外国に工場が移るためです。</div>
+</div><div class="q-block" id="qblock_kg1_q5">
+  <h4>Q5. 日本の輸入相手国で、1位の国は？</h4>
+  <div class="choice-list" id="choices_kg1_q5"><button class="choice-btn" id="ch_kg1_q5_0" onclick="pick4('kg1',5,0,1,'kg1_q5')">アメリカ</button><button class="choice-btn" id="ch_kg1_q5_1" onclick="pick4('kg1',5,1,1,'kg1_q5')">中国</button><button class="choice-btn" id="ch_kg1_q5_2" onclick="pick4('kg1',5,2,1,'kg1_q5')">サウジアラビア</button><button class="choice-btn" id="ch_kg1_q5_3" onclick="pick4('kg1',5,3,1,'kg1_q5')">オーストラリア</button></div>
+  <div class="fb-msg" id="fb_kg1_q5"></div>
+  <div class="msample" id="samp_kg1_q5">正解: 中国　輸入は中国が1位です。</div>
+</div><div class="q-block" id="qblock_kg1_q6">
+  <h4>Q6. 日本の輸出相手国で、1位の国は？</h4>
+  <div class="choice-list" id="choices_kg1_q6"><button class="choice-btn" id="ch_kg1_q6_0" onclick="pick4('kg1',6,0,2,'kg1_q6')">ブラジル</button><button class="choice-btn" id="ch_kg1_q6_1" onclick="pick4('kg1',6,1,2,'kg1_q6')">韓国</button><button class="choice-btn" id="ch_kg1_q6_2" onclick="pick4('kg1',6,2,2,'kg1_q6')">アメリカ</button><button class="choice-btn" id="ch_kg1_q6_3" onclick="pick4('kg1',6,3,2,'kg1_q6')">中国</button></div>
+  <div class="fb-msg" id="fb_kg1_q6"></div>
+  <div class="msample" id="samp_kg1_q6">正解: アメリカ　輸出はアメリカが1位です。</div>
+</div><div class="q-block" id="qblock_kg1_q7">
+  <h4>Q7. 日本で最初に発達した工業は？</h4>
+  <div class="choice-list" id="choices_kg1_q7"><button class="choice-btn" id="ch_kg1_q7_0" onclick="pick4('kg1',7,0,1,'kg1_q7')">IC工業</button><button class="choice-btn" id="ch_kg1_q7_1" onclick="pick4('kg1',7,1,1,'kg1_q7')">せんい工業</button><button class="choice-btn" id="ch_kg1_q7_2" onclick="pick4('kg1',7,2,1,'kg1_q7')">自動車工業</button><button class="choice-btn" id="ch_kg1_q7_3" onclick="pick4('kg1',7,3,1,'kg1_q7')">石油化学工業</button></div>
+  <div class="fb-msg" id="fb_kg1_q7"></div>
+  <div class="msample" id="samp_kg1_q7">正解: せんい工業　せんい工業が中心でした。</div>
+</div><div class="q-block" id="qblock_kg1_q8">
+  <h4>Q8. 部品を外国でつくり、日本で組み立てる形がふえたとき、国内の工場がへる現象を何というか。</h4>
+  <div class="choice-list" id="choices_kg1_q8"><button class="choice-btn" id="ch_kg1_q8_0" onclick="pick4('kg1',8,0,2,'kg1_q8')">過疎</button><button class="choice-btn" id="ch_kg1_q8_1" onclick="pick4('kg1',8,1,2,'kg1_q8')">ドーナツ化</button><button class="choice-btn" id="ch_kg1_q8_2" onclick="pick4('kg1',8,2,2,'kg1_q8')">産業の空洞化</button><button class="choice-btn" id="ch_kg1_q8_3" onclick="pick4('kg1',8,3,2,'kg1_q8')">少子化</button></div>
+  <div class="fb-msg" id="fb_kg1_q8"></div>
+  <div class="msample" id="samp_kg1_q8">正解: 産業の空洞化　産業の空洞化です。</div>
+</div>
+      <div class="pass-banner" id="pass_kg1">🎉 この単元クリア！すばらしい！ 🎉</div>
+    </div>
+  </div>
+</div>
+
+<div class="unit-card" id="card_kg2">
+  <div class="unit-header">
+    <div class="unit-num">2</div>
+    <h2>工業地帯・工業地域とIC工場</h2>
+  </div>
+  <div class="unit-body">
+    <div class="exp-img"><img  src="img/kg_map_ans.png" style="width:100%;border-radius:10px;" onerror="this.outerHTML='<div style=&quot;padding:22px;border:2px dashed #86efac;border-radius:10px;text-align:center;color:#166534;font-size:.85rem;&quot;>🖼 図は準備中です（img/kg_map_ans.png）</div>'"><div style="font-size:.8rem;color:var(--gray);text-align:center;margin-top:4px;">日本の主な工業地帯・工業地域</div></div>
+    <div class="exp-text"><p>関東から九州北部にかけて、<b>京浜・中京・阪神・瀬戸内・北九州</b>などの工業地帯・地域が帯のようにつらなっています。これを<b>太平洋ベルト</b>といいます。</p><p><b>中京工業地帯</b>は愛知県の<b>豊田</b>市を中心に<b>自動車</b>工業がさかんです。<b>瀬戸内</b>では広島の自動車、倉敷（水島）の石油化学・鉄鋼が有名です。<b>東海</b>工業地域の浜松市は、楽器やオートバイが有名です。</p><p><b>IC（集積回路）</b>は、軽くて高価なため、輸送費が高くなっても採算がとれます。そのため、空港や高速道路の近くに工場が立地します。九州は<b>シリコンアイランド</b>、東北自動車道沿いは<b>シリコンロード</b>とよばれます。</p><div class="pt-box"><b>太平洋ベルト</b>＝京浜〜北九州の工業地帯の帯／<b>豊田</b>＝自動車（中京）／<b>浜松</b>＝楽器・オートバイ（東海）<br><b>シリコンアイランド</b>＝九州／<b>シリコンロード</b>＝東北自動車道沿い（IC工場は空港・高速道路の近く）</div></div>
+    <div class="kw-list"></div>
+    <button class="mini-btn" onclick="toggleMini('kg2')">
+      🧪 ミニテストに挑戦！
+      <span id="mini-badge-kg2" style="background:#fff;color:var(--pink-d);border-radius:12px;padding:2px 10px;font-size:.82rem;margin-left:8px;">0 / 8</span>
+    </button>
+    <div class="mini-section" id="mini_kg2">
+      <div class="mini-score-row" id="pips_kg2"><div class="mini-score-pip" id="pip_kg2_1"></div><div class="mini-score-pip" id="pip_kg2_2"></div><div class="mini-score-pip" id="pip_kg2_3"></div><div class="mini-score-pip" id="pip_kg2_4"></div><div class="mini-score-pip" id="pip_kg2_5"></div><div class="mini-score-pip" id="pip_kg2_6"></div><div class="mini-score-pip" id="pip_kg2_7"></div><div class="mini-score-pip" id="pip_kg2_8"></div></div>
+<div class="q-block" id="qblock_kg2_q1">
+  <h4>Q1. 九州はIC工場が多いので[①]、東北自動車道沿いは[②]とよばれる。</h4>
+  <div class="mchips" id="chips_kg2_q1"></div>
+  <div class="mdz-row"><span class="mdz-label">①</span><span class="mdz" id="mdz_kg2_q1_0" onclick="returnChip('kg2',1,0)">&nbsp;</span> <span class="mdz-label">②</span><span class="mdz" id="mdz_kg2_q1_1" onclick="returnChip('kg2',1,1)">&nbsp;</span></div>
+  <div class="btn-row">
+    <button class="check-btn" onclick="checkMiniBank('kg2',1)">✔ 答え合わせ</button>
+    <button class="sample-btn" onclick="showSample('kg2',1)">💡 答えを見る</button>
+  </div>
+  <div class="fb-msg" id="fb_kg2_q1"></div>
+  <div class="msample" id="samp_kg2_q1">答え: ①=シリコンアイランド / ②=シリコンロード</div>
+</div><div class="q-block" id="qblock_kg2_q2">
+  <h4>Q2. 愛知県の豊田市は[①]工業、静岡県の浜松市は楽器と[②]が有名である。</h4>
+  <div class="mchips" id="chips_kg2_q2"></div>
+  <div class="mdz-row"><span class="mdz-label">①</span><span class="mdz" id="mdz_kg2_q2_0" onclick="returnChip('kg2',2,0)">&nbsp;</span> <span class="mdz-label">②</span><span class="mdz" id="mdz_kg2_q2_1" onclick="returnChip('kg2',2,1)">&nbsp;</span></div>
+  <div class="btn-row">
+    <button class="check-btn" onclick="checkMiniBank('kg2',2)">✔ 答え合わせ</button>
+    <button class="sample-btn" onclick="showSample('kg2',2)">💡 答えを見る</button>
+  </div>
+  <div class="fb-msg" id="fb_kg2_q2"></div>
+  <div class="msample" id="samp_kg2_q2">答え: ①=自動車 / ②=オートバイ</div>
+</div><div class="q-block" id="qblock_kg2_q3">
+  <h4>Q3. 関東から九州北部にかけて工業地帯・地域がつらなる帯を何といいますか。</h4>
+  <div class="choice-list" id="choices_kg2_q3"><button class="choice-btn" id="ch_kg2_q3_0" onclick="pick4('kg2',3,0,3,'kg2_q3')">京葉</button><button class="choice-btn" id="ch_kg2_q3_1" onclick="pick4('kg2',3,1,3,'kg2_q3')">北陸</button><button class="choice-btn" id="ch_kg2_q3_2" onclick="pick4('kg2',3,2,3,'kg2_q3')">シリコンロード</button><button class="choice-btn" id="ch_kg2_q3_3" onclick="pick4('kg2',3,3,3,'kg2_q3')">太平洋ベルト</button></div>
+  <div class="fb-msg" id="fb_kg2_q3"></div>
+  <div class="msample" id="samp_kg2_q3">正解: 太平洋ベルト　太平洋ベルトです。</div>
+</div><div class="q-block" id="qblock_kg2_q4">
+  <h4>Q4. 自動車工業で有名な豊田市があるのは、どの工業地帯ですか。</h4>
+  <div class="choice-list" id="choices_kg2_q4"><button class="choice-btn" id="ch_kg2_q4_0" onclick="pick4('kg2',4,0,1,'kg2_q4')">北九州工業地帯</button><button class="choice-btn" id="ch_kg2_q4_1" onclick="pick4('kg2',4,1,1,'kg2_q4')">中京工業地帯</button><button class="choice-btn" id="ch_kg2_q4_2" onclick="pick4('kg2',4,2,1,'kg2_q4')">京浜工業地帯</button><button class="choice-btn" id="ch_kg2_q4_3" onclick="pick4('kg2',4,3,1,'kg2_q4')">阪神工業地帯</button></div>
+  <div class="fb-msg" id="fb_kg2_q4"></div>
+  <div class="msample" id="samp_kg2_q4">正解: 中京工業地帯　愛知県の豊田市は、中京工業地帯にあります。</div>
+</div><div class="q-block" id="qblock_kg2_q5">
+  <h4>Q5. IC工場が空港や高速道路の近くに立地する理由として、正しいものは？</h4>
+  <div class="choice-list" id="choices_kg2_q5"><button class="choice-btn" id="ch_kg2_q5_0" onclick="pick4('kg2',5,0,2,'kg2_q5')">重くて安いから</button><button class="choice-btn" id="ch_kg2_q5_1" onclick="pick4('kg2',5,1,2,'kg2_q5')">原料の石炭が必要だから</button><button class="choice-btn" id="ch_kg2_q5_2" onclick="pick4('kg2',5,2,2,'kg2_q5')">軽くて高価なため、航空機やトラックで輸送しやすいから</button><button class="choice-btn" id="ch_kg2_q5_3" onclick="pick4('kg2',5,3,2,'kg2_q5')">海岸に港が必要だから</button></div>
+  <div class="fb-msg" id="fb_kg2_q5"></div>
+  <div class="msample" id="samp_kg2_q5">正解: 軽くて高価なため、航空機やトラックで輸送しやすいから　ICは軽くて高価で、輸送費が高くても採算がとれます。</div>
+</div><div class="q-block" id="qblock_kg2_q6">
+  <h4>Q6. 倉敷（水島）がある瀬戸内工業地域で、さかんな工業は？</h4>
+  <div class="choice-list" id="choices_kg2_q6"><button class="choice-btn" id="ch_kg2_q6_0" onclick="pick4('kg2',6,0,3,'kg2_q6')">せんい</button><button class="choice-btn" id="ch_kg2_q6_1" onclick="pick4('kg2',6,1,3,'kg2_q6')">半導体だけ</button><button class="choice-btn" id="ch_kg2_q6_2" onclick="pick4('kg2',6,2,3,'kg2_q6')">自動車だけ</button><button class="choice-btn" id="ch_kg2_q6_3" onclick="pick4('kg2',6,3,3,'kg2_q6')">石油化学・鉄鋼</button></div>
+  <div class="fb-msg" id="fb_kg2_q6"></div>
+  <div class="msample" id="samp_kg2_q6">正解: 石油化学・鉄鋼　倉敷（水島）では石油化学・鉄鋼がさかんです。</div>
+</div><div class="q-block" id="qblock_kg2_q7">
+  <h4>Q7. 浜松市で有名な工業製品の組み合わせは？</h4>
+  <div class="choice-list" id="choices_kg2_q7"><button class="choice-btn" id="ch_kg2_q7_0" onclick="pick4('kg2',7,0,1,'kg2_q7')">鉄鋼と船</button><button class="choice-btn" id="ch_kg2_q7_1" onclick="pick4('kg2',7,1,1,'kg2_q7')">楽器とオートバイ</button><button class="choice-btn" id="ch_kg2_q7_2" onclick="pick4('kg2',7,2,1,'kg2_q7')">せんいと紙</button><button class="choice-btn" id="ch_kg2_q7_3" onclick="pick4('kg2',7,3,1,'kg2_q7')">自動車とIC</button></div>
+  <div class="fb-msg" id="fb_kg2_q7"></div>
+  <div class="msample" id="samp_kg2_q7">正解: 楽器とオートバイ　東海工業地域の浜松市は、楽器とオートバイが有名です。</div>
+</div><div class="q-block" id="qblock_kg2_q8">
+  <h4>Q8. 太平洋ベルトにふくまれないものは？</h4>
+  <div class="choice-list" id="choices_kg2_q8"><button class="choice-btn" id="ch_kg2_q8_0" onclick="pick4('kg2',8,0,3,'kg2_q8')">瀬戸内工業地域</button><button class="choice-btn" id="ch_kg2_q8_1" onclick="pick4('kg2',8,1,3,'kg2_q8')">京浜工業地帯</button><button class="choice-btn" id="ch_kg2_q8_2" onclick="pick4('kg2',8,2,3,'kg2_q8')">阪神工業地帯</button><button class="choice-btn" id="ch_kg2_q8_3" onclick="pick4('kg2',8,3,3,'kg2_q8')">北陸工業地域</button></div>
+  <div class="fb-msg" id="fb_kg2_q8"></div>
+  <div class="msample" id="samp_kg2_q8">正解: 北陸工業地域　北陸は日本海側にあり、太平洋ベルトにふくまれません。</div>
+</div>
+      <div class="pass-banner" id="pass_kg2">🎉 この単元クリア！すばらしい！ 🎉</div>
+    </div>
+  </div>
+</div>
+
+</div><!-- /units -->
+
+<div class="bottom-nav">
+  <a class="nav-btn nav-back" href="geo_index.html">← 単元一覧に戻る</a>
+  <span class="nav-btn nav-disabled">次の単元へ（準備中）→</span>
+</div>
+<script>
+
+const miniState = {};
+const miniScore = {};
+const miniTotal = {};
+const miniDone = {};
+
+
+miniScore['kg1'] = 0; miniTotal['kg1'] = 8; miniDone['kg1'] = [false, false, false, false, false, false, false, false];
+miniScore['kg2'] = 0; miniTotal['kg2'] = 8; miniDone['kg2'] = [false, false, false, false, false, false, false, false];
+
+// ============================================================
+// Toggle mini section
+// ============================================================
+function toggleMini(secId) {
+  const el = document.getElementById('mini_' + secId);
+  el.classList.toggle('open');
+}
+
+// ============================================================
+// Word bank: initialize
+// ============================================================
+function initMiniBank(secId, qNum, words, answers, freeGroups) {
+  const key = secId + '_q' + qNum;
+  miniState[key] = {
+    words: [...words],
+    answers: [...answers],
+    filled: new Array(answers.length).fill(null),
+    chipUsed: new Array(words.length).fill(false),
+    freeGroups: freeGroups || []
+  };
+  // Build chips in shuffled order
+  const container = document.getElementById('chips_' + key);
+  if (!container) return;
+  container.innerHTML = '';
+  const order = [...Array(words.length).keys()];
+  for (let i = order.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [order[i], order[j]] = [order[j], order[i]];
+  }
+  order.forEach(i => {
+    const btn = document.createElement('button');
+    btn.className = 'mchip';
+    btn.id = 'chip_' + key + '_' + i;
+    btn.textContent = words[i];
+    btn.onclick = () => fillMDZ(secId, qNum, i);
+    container.appendChild(btn);
+  });
+}
+
+// ============================================================
+// Fill blank
+// ============================================================
+function fillMDZ(secId, qNum, chipIdx) {
+  const key = secId + '_q' + qNum;
+  const st = miniState[key];
+  if (!st || st.chipUsed[chipIdx]) return;
+  // Find first empty blank
+  const emptyIdx = st.filled.findIndex(v => v === null);
+  if (emptyIdx < 0) return;
+  st.filled[emptyIdx] = chipIdx;
+  st.chipUsed[chipIdx] = true;
+  document.getElementById('chip_' + key + '_' + chipIdx).classList.add('used');
+  const mdz = document.getElementById('mdz_' + key + '_' + emptyIdx);
+  if (mdz) { mdz.textContent = st.words[chipIdx]; mdz.classList.add('filled'); }
+}
+
+// ============================================================
+// Return chip (click on filled blank)
+// ============================================================
+function returnChip(secId, qNum, blankIdx) {
+  const key = secId + '_q' + qNum;
+  const st = miniState[key];
+  if (!st || st.filled[blankIdx] === null) return;
+  const chipIdx = st.filled[blankIdx];
+  st.filled[blankIdx] = null;
+  st.chipUsed[chipIdx] = false;
+  document.getElementById('chip_' + key + '_' + chipIdx).classList.remove('used');
+  const mdz = document.getElementById('mdz_' + key + '_' + blankIdx);
+  if (mdz) { mdz.textContent = '\u00a0'; mdz.className = 'mdz'; }
+}
+
+// ============================================================
+// Check word bank answer
+// ============================================================
+function checkMiniBank(secId, qNum) {
+  const key = secId + '_q' + qNum;
+  const st = miniState[key];
+  if (!st) return;
+  // Pre-compute which blank indices belong to freeGroups and whether each group is satisfied
+  const freeBlankSet = new Set();
+  const freeBlankCorrect = {};
+  (st.freeGroups || []).forEach(group => {
+    const filledVals = group.map(bi => st.filled[bi] !== null ? st.words[st.filled[bi]].replace(/（.*?）/,'') : null);
+    const correctVals = group.map(bi => st.answers[bi].replace(/（.*?）/,'')).slice().sort();
+    const filledSorted = [...filledVals].sort();
+    const groupOK = filledVals.every(v => v !== null) && filledSorted.every((v,i) => v === correctVals[i]);
+    group.forEach(bi => { freeBlankSet.add(bi); freeBlankCorrect[bi] = groupOK; });
+  });
+
+  let allCorrect = true;
+  st.filled.forEach((chipIdx, bi) => {
+    const mdz = document.getElementById('mdz_' + key + '_' + bi);
+    if (!mdz) return;
+    if (chipIdx === null) { allCorrect = false; return; }
+    let isCorrect;
+    if (freeBlankSet.has(bi)) {
+      isCorrect = freeBlankCorrect[bi];
+    } else {
+      const word = st.words[chipIdx];
+      const correct = st.answers[bi];
+      isCorrect = (word === correct || word.replace(/（.*?）/,'') === correct.replace(/（.*?）/,''));
+    }
+    if (isCorrect) {
+      mdz.classList.remove('wrong'); mdz.classList.add('correct');
+    } else {
+      mdz.classList.remove('correct'); mdz.classList.add('wrong');
+      allCorrect = false;
+    }
+  });
+  const fb = document.getElementById('fb_' + key);
+  if (allCorrect) {
+    if (fb) fb.textContent = '✅ 正解！すばらしい！';
+    markPass(secId, qNum - 1);
+    flowerPetals();
+  } else {
+    if (fb) fb.textContent = '❌ もう一度確認しよう！';
+  }
+}
+
+// ============================================================
+// Show sample answer
+// ============================================================
+function showSample(secId, qNum) {
+  const key = secId + '_q' + qNum;
+  const el = document.getElementById('samp_' + key);
+  if (el) el.classList.toggle('show');
+}
+
+// ============================================================
+// 4-choice picker
+// ============================================================
+function pick4(secId, qNum, chosen, correct, qid) {
+  const btns = document.querySelectorAll('#choices_' + qid + ' .choice-btn');
+  btns.forEach(b => b.disabled = true);
+  const fb = document.getElementById('fb_' + qid);
+  if (chosen === correct) {
+    btns[chosen].classList.add('correct');
+    if (fb) fb.textContent = '✅ 正解！';
+    markPass(secId, qNum - 1);
+    flowerPetals();
+  } else {
+    btns[chosen].classList.add('wrong');
+    btns[correct].classList.add('correct');
+    if (fb) fb.textContent = '❌ 残念！正解は上の緑のボタンです。';
+    document.getElementById('samp_' + qid).classList.add('show');
+  }
+}
+
+// ============================================================
+// Mark pass & check unit completion
+// ============================================================
+function markPass(secId, qIdx) {
+  if (miniDone[secId][qIdx]) return;
+  miniDone[secId][qIdx] = true;
+  miniScore[secId]++;
+  const pip = document.getElementById('pip_' + secId + '_' + (qIdx + 1));
+  if (pip) pip.classList.add('pass');
+  const badge = document.getElementById('mini-badge-' + secId);
+  if (badge) badge.textContent = miniScore[secId] + ' / ' + miniTotal[secId];
+  if (miniScore[secId] >= miniTotal[secId]) {
+    const banner = document.getElementById('pass_' + secId);
+    if (banner) banner.classList.add('show');
+    fireConfetti();
+  }
+}
+
+// ============================================================
+// Flower petals animation (single question correct)
+// ============================================================
+function flowerPetals() {
+  const canvas = document.getElementById('confetti-canvas');
+  const ctx = canvas.getContext('2d');
+  canvas.width = window.innerWidth; canvas.height = window.innerHeight;
+  const petals = [];
+  const colors = ['#f472b6','#fb7185','#fbbf24','#34d399','#60a5fa','#a78bfa'];
+  for (let i = 0; i < 60; i++) {
+    petals.push({
+      x: Math.random() * canvas.width,
+      y: -20 - Math.random() * 200,
+      r: 4 + Math.random() * 6,
+      color: colors[Math.floor(Math.random() * colors.length)],
+      vx: (Math.random() - 0.5) * 3,
+      vy: 2 + Math.random() * 3,
+      rot: Math.random() * Math.PI * 2,
+      rotV: (Math.random() - 0.5) * 0.15
+    });
+  }
+  let frame = 0;
+  function draw() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    petals.forEach(p => {
+      ctx.save();
+      ctx.translate(p.x, p.y);
+      ctx.rotate(p.rot);
+      ctx.fillStyle = p.color;
+      ctx.beginPath();
+      ctx.ellipse(0, 0, p.r, p.r * 0.55, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+      p.x += p.vx; p.y += p.vy; p.rot += p.rotV;
+    });
+    frame++;
+    if (frame < 80) requestAnimationFrame(draw);
+    else ctx.clearRect(0, 0, canvas.width, canvas.height);
+  }
+  draw();
+}
+
+// ============================================================
+// Confetti (unit complete)
+// ============================================================
+function fireConfetti() {
+  const canvas = document.getElementById('confetti-canvas');
+  const ctx = canvas.getContext('2d');
+  canvas.width = window.innerWidth; canvas.height = window.innerHeight;
+  const pieces = [];
+  const colors = ['#f472b6','#fbbf24','#34d399','#60a5fa','#a78bfa','#fb7185','#fff'];
+  for (let i = 0; i < 150; i++) {
+    pieces.push({
+      x: Math.random() * canvas.width,
+      y: -20 - Math.random() * 300,
+      w: 8 + Math.random() * 10,
+      h: 4 + Math.random() * 6,
+      color: colors[Math.floor(Math.random() * colors.length)],
+      vx: (Math.random() - 0.5) * 5,
+      vy: 3 + Math.random() * 4,
+      rot: Math.random() * Math.PI * 2,
+      rotV: (Math.random() - 0.5) * 0.2
+    });
+  }
+  let frame2 = 0;
+  function draw2() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    pieces.forEach(p => {
+      ctx.save();
+      ctx.translate(p.x, p.y);
+      ctx.rotate(p.rot);
+      ctx.fillStyle = p.color;
+      ctx.fillRect(-p.w/2, -p.h/2, p.w, p.h);
+      ctx.restore();
+      p.x += p.vx; p.y += p.vy; p.rot += p.rotV;
+    });
+    frame2++;
+    if (frame2 < 140) requestAnimationFrame(draw2);
+    else ctx.clearRect(0, 0, canvas.width, canvas.height);
+  }
+  draw2();
+}
+
+
+
+// Initialize all word banks
+initMiniBank('kg1',1,["加工貿易", "空洞化"],["加工貿易", "空洞化"],[]);
+initMiniBank('kg1',2,["せんい", "自動車"],["せんい", "自動車"],[]);
+initMiniBank('kg2',1,["シリコンアイランド", "シリコンロード"],["シリコンアイランド", "シリコンロード"],[]);
+initMiniBank('kg2',2,["自動車", "オートバイ"],["自動車", "オートバイ"],[]);
+</script>
+</body></html>
