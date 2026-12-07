@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>中学地理　世界の人口と日本の人口</title>
+<style>
+:root{
+  --pri:#16a34a;--pri-d:#14532d;--pri-l:#bbf7d0;
+  --pink:#db2777;--pink-d:#9d174d;--pink-bg:#fce7f3;
+  --gray:#6b7280;--light:#f0fdf4;--card:#fff;
+  --radius:14px;--shadow:0 4px 18px rgba(0,0,0,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{background:#f0fdf4;font-family:'Helvetica Neue',Arial,'Hiragino Sans',sans-serif;color:#1e293b;}
+header{background:linear-gradient(135deg,var(--pri-d),var(--pri));color:#fff;text-align:center;padding:28px 20px 22px;}
+header h1{font-size:clamp(1.3rem,4vw,2rem);font-weight:900;letter-spacing:.04em;}
+header p{margin-top:6px;font-size:.93rem;opacity:.88;}
+.units{max-width:860px;margin:30px auto;padding:0 16px;}
+.unit-card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);margin-bottom:32px;overflow:hidden;}
+.unit-header{background:linear-gradient(90deg,var(--pri-d),var(--pri));color:#fff;padding:14px 22px;display:flex;align-items:center;gap:12px;}
+.unit-num{background:#fff;color:var(--pri-d);font-weight:900;font-size:1.1rem;border-radius:50%;width:36px;height:36px;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.unit-header h2{font-size:1.1rem;font-weight:800;}
+.unit-body{padding:22px;}
+.exp-img{margin:14px 0;}
+.exp-text{line-height:1.95;font-size:.97rem;margin:10px 0;}
+.exp-text p{margin-bottom:.85em;}
+.exp-text h3{font-size:.97rem;color:var(--pri-d);margin:1em 0 .5em;border-left:3px solid var(--pri);padding-left:8px;font-weight:800;}
+.pt-box{background:#dcfce7;border-left:4px solid #16a34a;border-radius:0 8px 8px 0;padding:11px 15px;margin:10px 0;font-size:.91rem;line-height:1.8;}
+.warn-box{background:#fee2e2;border-left:4px solid #dc2626;border-radius:0 8px 8px 0;padding:11px 15px;margin:10px 0;font-size:.91rem;line-height:1.8;}
+.memo-box{background:#f0fdf4;border-left:4px solid #16a34a;border-radius:0 8px 8px 0;padding:11px 15px;margin:10px 0;font-size:.88rem;line-height:1.8;}
+.amber-box{background:#fef3c7;border-left:4px solid #b45309;border-radius:0 8px 8px 0;padding:11px 15px;margin:10px 0;font-size:.91rem;line-height:1.8;}
+.info-box{background:#f0fdff;border-left:4px solid #0e7490;border-radius:0 8px 8px 0;padding:11px 15px;margin:10px 0;font-size:.91rem;line-height:1.8;}
+.eq-box{background:#f8fafc;border:1.5px solid #e2e8f0;border-radius:10px;padding:14px;margin:10px 0;text-align:center;}
+.eq-box .eq{font-size:1rem;font-weight:800;color:var(--pri-d);letter-spacing:.03em;}
+.exp-tbl{width:100%;border-collapse:collapse;font-size:.85rem;margin:10px 0;}
+.exp-tbl th{background:var(--pri);color:#fff;padding:8px 10px;text-align:left;}
+.exp-tbl td{padding:8px 10px;border-bottom:1px solid #e5e7eb;vertical-align:top;line-height:1.65;}
+.exp-tbl tr:nth-child(even) td{background:#f9fafb;}
+.exp-tbl .nc{font-weight:700;white-space:nowrap;}
+.badge-p{background:#dcfce7;color:#14532d;border:1px solid #bbf7d0;font-size:.68rem;font-weight:700;padding:1px 7px;border-radius:10px;display:inline-block;margin-left:4px;}
+.kw-list{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 16px;}
+.kw{background:var(--pri-l);color:var(--pri-d);border-radius:20px;padding:4px 14px;font-size:.88rem;font-weight:700;}
+/* mini-test toggle */
+.mini-btn{display:flex;align-items:center;gap:8px;cursor:pointer;user-select:none;background:var(--pink-bg);border:2.5px solid var(--pink);color:var(--pink-d);font-size:.97rem;font-weight:800;padding:10px 22px;border-radius:40px;margin:14px 0 0;transition:.2s;}
+.mini-btn:hover{background:var(--pink);color:#fff;}
+.mini-section{display:none;margin-top:16px;background:#fdf2f8;border:2px solid #f9a8d4;border-radius:12px;padding:18px;}
+.mini-section.open{display:block;}
+.q-block{margin-bottom:22px;}
+.q-block h4{font-size:.98rem;font-weight:800;color:var(--pri-d);margin-bottom:10px;}
+/* Word bank chips */
+.mchips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0;}
+.mchip{background:#fff;border:2.5px solid var(--pink);color:var(--pink-d);border-radius:20px;padding:5px 16px;font-size:.93rem;font-weight:700;cursor:pointer;transition:.18s;}
+.mchip:hover{background:var(--pink);color:#fff;}
+.mchip.used{opacity:.35;pointer-events:none;}
+/* Blanks */
+.mdz-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:8px 0;}
+.mdz{display:inline-flex;align-items:center;justify-content:center;min-width:80px;height:36px;border:2.5px dashed var(--pink);border-radius:8px;padding:0 10px;font-size:.93rem;font-weight:700;cursor:pointer;color:var(--pink-d);transition:.18s;background:#fff;}
+.mdz.filled{border-style:solid;background:#fce7f3;}
+.mdz.correct{border-color:#16a34a;background:#dcfce7;color:#166534;}
+.mdz.wrong{border-color:#dc2626;background:#fee2e2;color:#991b1b;}
+.mdz-label{font-size:.9rem;color:#374151;}
+/* 4択 */
+.choice-list{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0;}
+@media(max-width:480px){.choice-list{grid-template-columns:1fr;}}
+.choice-btn{padding:10px 14px;border:2.5px solid #d1d5db;border-radius:10px;background:#fff;font-size:.93rem;cursor:pointer;text-align:left;transition:.18s;}
+.choice-btn:hover{border-color:var(--pri);background:var(--pri-l);}
+.choice-btn.correct{border-color:#16a34a;background:#dcfce7;color:#166534;font-weight:700;}
+.choice-btn.wrong{border-color:#dc2626;background:#fee2e2;color:#991b1b;}
+.choice-btn:disabled{cursor:default;}
+/* Check / Sample buttons */
+.btn-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;}
+.check-btn{background:var(--pri);color:#fff;border:none;border-radius:22px;padding:8px 22px;font-size:.93rem;font-weight:700;cursor:pointer;transition:.18s;}
+.check-btn:hover{background:var(--pri-d);}
+.sample-btn{background:#fff;color:var(--gray);border:2px solid #d1d5db;border-radius:22px;padding:8px 22px;font-size:.93rem;font-weight:700;cursor:pointer;transition:.18s;}
+.sample-btn:hover{background:#f3f4f6;}
+.msample{display:none;background:#fef9c3;border:1.5px solid #fbbf24;border-radius:8px;padding:8px 14px;font-size:.9rem;margin-top:8px;}
+.msample.show{display:block;}
+.fb-msg{font-size:.9rem;margin-top:6px;font-weight:600;}
+/* Score pips */
+.mini-score-row{display:flex;gap:6px;align-items:center;margin-bottom:10px;}
+.mini-score-pip{width:14px;height:14px;border-radius:50%;background:#e5e7eb;border:2px solid #d1d5db;transition:.3s;}
+.mini-score-pip.pass{background:#16a34a;border-color:#166534;}
+/* Pass banner */
+.pass-banner{display:none;background:linear-gradient(90deg,#166534,#16a34a);color:#fff;text-align:center;padding:16px;border-radius:10px;margin-top:16px;font-size:1.1rem;font-weight:900;}
+.pass-banner.show{display:block;}
+canvas#confetti-canvas{position:fixed;top:0;left:0;pointer-events:none;width:100%;height:100%;z-index:9999;}
+
+header{position:relative;}
+.back-link{display:inline-flex;align-items:center;gap:5px;background:rgba(255,255,255,.15);color:#fff;border:1.5px solid rgba(255,255,255,.55);border-radius:20px;padding:5px 14px;font-size:.78rem;font-weight:700;text-decoration:none;margin-bottom:10px;transition:.18s;}
+.back-link:hover{background:rgba(255,255,255,.32);}
+
+.bottom-nav{max-width:860px;margin:28px auto 10px;padding:0 16px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap;}
+.nav-btn{display:inline-flex;align-items:center;gap:6px;border-radius:24px;padding:11px 24px;font-size:.92rem;font-weight:700;text-decoration:none;transition:.18s;border:2px solid var(--pri);}
+.nav-btn.nav-back{background:#fff;color:var(--pri-d);}
+.nav-btn.nav-back:hover{background:var(--pri-l);}
+.nav-btn.nav-next{background:var(--pri);color:#fff;}
+.nav-btn.nav-next:hover{background:var(--pri-d);}
+.nav-btn.nav-disabled{background:#f1f5f9;color:#94a3b8;border-color:#e2e8f0;cursor:default;pointer-events:none;}
+
+
+.q-img{width:100%;max-width:100%;display:block;margin:0 0 12px;border-radius:10px;border:1px solid #e5e7eb;}
+
+</style>
+</head>
+<body>
+<canvas id="confetti-canvas"></canvas>
+<header>
+  <div style="text-align:left;"><a class="back-link" href="geo_index.html">← 単元一覧に戻る</a></div>
+  <h1>👥 世界の人口と日本の人口</h1>
+  <p>中学地理　地図で確認・ミニテストで実力チェック</p>
+</header>
+<div class="units">
+
+<div class="unit-card" id="card_jinko1">
+  <div class="unit-header">
+    <div class="unit-num">1</div>
+    <h2>世界の人口と人口ピラミッド</h2>
+  </div>
+  <div class="unit-body">
+    <div class="exp-img"><img  src="img/jk_pyr_ans.png" style="width:100%;border-radius:10px;" onerror="this.outerHTML='<div style=&quot;padding:22px;border:2px dashed #86efac;border-radius:10px;text-align:center;color:#166534;font-size:.85rem;&quot;>🖼 図は準備中です（img/jk_pyr_ans.png）</div>'"><div style="font-size:.8rem;color:var(--gray);text-align:center;margin-top:4px;">人口ピラミッド（エチオピア・アメリカ・日本）</div></div>
+    <div class="exp-text"><p>世界の人口は、20世紀に入って急速に増えました。これを<b>人口爆発</b>といいます。いま、世界の人口は約<b>82</b>億人（2025年）です。</p><img src="img/jk_world.png" style="width:100%;border-radius:10px;margin:4px 0 8px;" onerror="this.style.display='none'"><p>国や地方の人口を、年齢別にあらわしたグラフを<b>人口ピラミッド</b>といいます。形から3つの型に分けられます。出生率も死亡率も高い<b>富士山型</b>（多産多死・エチオピアなど）、生まれる子どもが減り、若者が多い<b>つりがね型</b>（多産少死・日本の1960年代、アメリカなど）、少子化が進んだ<b>つぼ型</b>（少産少死・日本、イタリアなど）です。</p><p>エチオピアが富士山型なのは、医療設備や技術が十分でないことや、貧しい家庭では子どもが家計を支える働き手と考えられているためです。アメリカが日本より年少人口が減っていないのは、中南米やアジアなどからの移民が増え続けているためと考えられています。</p><p>日本の総人口は、2010年ごろから減りはじめ、いまは約<b>1億2300万人</b>（2025年国勢調査）です。</p><div class="pt-box"><b>人口爆発</b>＝20世紀に急増、世界人口は約82億人／<b>人口ピラミッド</b>＝年齢別のグラフ<br><b>富士山型</b>＝多産多死／<b>つりがね型</b>＝多産少死／<b>つぼ型</b>＝少産少死（日本2005年）</div></div>
+    <div class="kw-list"></div>
+    <button class="mini-btn" onclick="toggleMini('jinko1')">
+      🧪 ミニテストに挑戦！
+      <span id="mini-badge-jinko1" style="background:#fff;color:var(--pink-d);border-radius:12px;padding:2px 10px;font-size:.82rem;margin-left:8px;">0 / 8</span>
+    </button>
+    <div class="mini-section" id="mini_jinko1">
+      <div class="mini-score-row" id="pips_jinko1"><div class="mini-score-pip" id="pip_jinko1_1"></div><div class="mini-score-pip" id="pip_jinko1_2"></div><div class="mini-score-pip" id="pip_jinko1_3"></div><div class="mini-score-pip" id="pip_jinko1_4"></div><div class="mini-score-pip" id="pip_jinko1_5"></div><div class="mini-score-pip" id="pip_jinko1_6"></div><div class="mini-score-pip" id="pip_jinko1_7"></div><div class="mini-score-pip" id="pip_jinko1_8"></div></div>
+<div class="q-block" id="qblock_jinko1_q1">
+  <h4>Q1. 図のA〜Cの型名を語群から選びましょう。</h4>
+  <img class="q-img" src="img/jk_pyr_q.png"  onerror="this.outerHTML='<div style=&quot;padding:22px;border:2px dashed #86efac;border-radius:10px;text-align:center;color:#166534;font-size:.85rem;&quot;>🖼 図は準備中です（img/jk_pyr_q.png）</div>'">
+  <div class="mchips" id="chips_jinko1_q1"></div>
+  <div class="mdz-row"><span class="mdz-label">A</span><span class="mdz" id="mdz_jinko1_q1_0" onclick="returnChip('jinko1',1,0)">&nbsp;</span> <span class="mdz-label">B</span><span class="mdz" id="mdz_jinko1_q1_1" onclick="returnChip('jinko1',1,1)">&nbsp;</span> <span class="mdz-label">C</span><span class="mdz" id="mdz_jinko1_q1_2" onclick="returnChip('jinko1',1,2)">&nbsp;</span></div>
+  <div class="btn-row">
+    <button class="check-btn" onclick="checkMiniBank('jinko1',1)">✔ 答え合わせ</button>
+    <button class="sample-btn" onclick="showSample('jinko1',1)">💡 答えを見る</button>
+  </div>
+  <div class="fb-msg" id="fb_jinko1_q1"></div>
+  <div class="msample" id="samp_jinko1_q1">答え: A=富士山 / B=つりがね / C=つぼ</div>
+</div><div class="q-block" id="qblock_jinko1_q2">
+  <h4>Q2. 世界の人口が20世紀に急に増えたことを[①]といい、国の人口を年齢別に示したグラフを[②]という。</h4>
+  <div class="mchips" id="chips_jinko1_q2"></div>
+  <div class="mdz-row"><span class="mdz-label">①</span><span class="mdz" id="mdz_jinko1_q2_0" onclick="returnChip('jinko1',2,0)">&nbsp;</span> <span class="mdz-label">②</span><span class="mdz" id="mdz_jinko1_q2_1" onclick="returnChip('jinko1',2,1)">&nbsp;</span></div>
+  <div class="btn-row">
+    <button class="check-btn" onclick="checkMiniBank('jinko1',2)">✔ 答え合わせ</button>
+    <button class="sample-btn" onclick="showSample('jinko1',2)">💡 答えを見る</button>
+  </div>
+  <div class="fb-msg" id="fb_jinko1_q2"></div>
+  <div class="msample" id="samp_jinko1_q2">答え: ①=人口爆発 / ②=人口ピラミッド</div>
+</div><div class="q-block" id="qblock_jinko1_q3">
+  <h4>Q3. 現在の世界の人口は、約何億人ですか。</h4>
+  <div class="choice-list" id="choices_jinko1_q3"><button class="choice-btn" id="ch_jinko1_q3_0" onclick="pick4('jinko1',3,0,2,'jinko1_q3')">約100億人</button><button class="choice-btn" id="ch_jinko1_q3_1" onclick="pick4('jinko1',3,1,2,'jinko1_q3')">約45億人</button><button class="choice-btn" id="ch_jinko1_q3_2" onclick="pick4('jinko1',3,2,2,'jinko1_q3')">約82億人</button><button class="choice-btn" id="ch_jinko1_q3_3" onclick="pick4('jinko1',3,3,2,'jinko1_q3')">約60億人</button></div>
+  <div class="fb-msg" id="fb_jinko1_q3"></div>
+  <div class="msample" id="samp_jinko1_q3">正解: 約82億人　約82億人です（2025年）。</div>
+</div><div class="q-block" id="qblock_jinko1_q4">
+  <h4>Q4. 多産多死型の「富士山型」にあてはまる国は？</h4>
+  <div class="choice-list" id="choices_jinko1_q4"><button class="choice-btn" id="ch_jinko1_q4_0" onclick="pick4('jinko1',4,0,3,'jinko1_q4')">日本</button><button class="choice-btn" id="ch_jinko1_q4_1" onclick="pick4('jinko1',4,1,3,'jinko1_q4')">イタリア</button><button class="choice-btn" id="ch_jinko1_q4_2" onclick="pick4('jinko1',4,2,3,'jinko1_q4')">ドイツ</button><button class="choice-btn" id="ch_jinko1_q4_3" onclick="pick4('jinko1',4,3,3,'jinko1_q4')">エチオピア</button></div>
+  <div class="fb-msg" id="fb_jinko1_q4"></div>
+  <div class="msample" id="samp_jinko1_q4">正解: エチオピア　エチオピアの人口ピラミッド（2002年）は富士山型です。</div>
+</div><div class="q-block" id="qblock_jinko1_q5">
+  <h4>Q5. エチオピアの出生率が高く、死亡率も高かった理由として、正しいものは？</h4>
+  <div class="choice-list" id="choices_jinko1_q5"><button class="choice-btn" id="ch_jinko1_q5_0" onclick="pick4('jinko1',5,0,1,'jinko1_q5')">少子化が進んでいるから</button><button class="choice-btn" id="ch_jinko1_q5_1" onclick="pick4('jinko1',5,1,1,'jinko1_q5')">医療が十分でなく、子どもを働き手と考えるから</button><button class="choice-btn" id="ch_jinko1_q5_2" onclick="pick4('jinko1',5,2,1,'jinko1_q5')">高齢者が多いから</button><button class="choice-btn" id="ch_jinko1_q5_3" onclick="pick4('jinko1',5,3,1,'jinko1_q5')">移民が減っているから</button></div>
+  <div class="fb-msg" id="fb_jinko1_q5"></div>
+  <div class="msample" id="samp_jinko1_q5">正解: 医療が十分でなく、子どもを働き手と考えるから　医療設備や技術が整っていないことと、子どもを働き手と考えることが理由です。</div>
+</div><div class="q-block" id="qblock_jinko1_q6">
+  <h4>Q6. 日本の2005年の人口ピラミッドは何型ですか。</h4>
+  <div class="choice-list" id="choices_jinko1_q6"><button class="choice-btn" id="ch_jinko1_q6_0" onclick="pick4('jinko1',6,0,2,'jinko1_q6')">星型</button><button class="choice-btn" id="ch_jinko1_q6_1" onclick="pick4('jinko1',6,1,2,'jinko1_q6')">つりがね型</button><button class="choice-btn" id="ch_jinko1_q6_2" onclick="pick4('jinko1',6,2,2,'jinko1_q6')">つぼ型</button><button class="choice-btn" id="ch_jinko1_q6_3" onclick="pick4('jinko1',6,3,2,'jinko1_q6')">富士山型</button></div>
+  <div class="fb-msg" id="fb_jinko1_q6"></div>
+  <div class="msample" id="samp_jinko1_q6">正解: つぼ型　少産少死で少子化が進んだ「つぼ型」です。</div>
+</div><div class="q-block" id="qblock_jinko1_q7">
+  <h4>Q7. 日本の1960年代の人口ピラミッドは、何型ですか。</h4>
+  <div class="choice-list" id="choices_jinko1_q7"><button class="choice-btn" id="ch_jinko1_q7_0" onclick="pick4('jinko1',7,0,1,'jinko1_q7')">つぼ型</button><button class="choice-btn" id="ch_jinko1_q7_1" onclick="pick4('jinko1',7,1,1,'jinko1_q7')">つりがね型</button><button class="choice-btn" id="ch_jinko1_q7_2" onclick="pick4('jinko1',7,2,1,'jinko1_q7')">富士山型</button><button class="choice-btn" id="ch_jinko1_q7_3" onclick="pick4('jinko1',7,3,1,'jinko1_q7')">ひし形</button></div>
+  <div class="fb-msg" id="fb_jinko1_q7"></div>
+  <div class="msample" id="samp_jinko1_q7">正解: つりがね型　出生数が減り、若者が増えた「つりがね型」です。</div>
+</div><div class="q-block" id="qblock_jinko1_q8">
+  <h4>Q8. 日本の総人口が減りはじめたのは、いつごろですか。</h4>
+  <div class="choice-list" id="choices_jinko1_q8"><button class="choice-btn" id="ch_jinko1_q8_0" onclick="pick4('jinko1',8,0,2,'jinko1_q8')">1980年ごろ</button><button class="choice-btn" id="ch_jinko1_q8_1" onclick="pick4('jinko1',8,1,2,'jinko1_q8')">2020年ごろ</button><button class="choice-btn" id="ch_jinko1_q8_2" onclick="pick4('jinko1',8,2,2,'jinko1_q8')">2010年ごろ</button><button class="choice-btn" id="ch_jinko1_q8_3" onclick="pick4('jinko1',8,3,2,'jinko1_q8')">1950年ごろ</button></div>
+  <div class="fb-msg" id="fb_jinko1_q8"></div>
+  <div class="msample" id="samp_jinko1_q8">正解: 2010年ごろ　2010年ごろをピークに、総人口は減りはじめました。</div>
+</div>
+      <div class="pass-banner" id="pass_jinko1">🎉 この単元クリア！すばらしい！ 🎉</div>
+    </div>
+  </div>
+</div>
+
+<div class="unit-card" id="card_jinko2">
+  <div class="unit-header">
+    <div class="unit-num">2</div>
+    <h2>少子高齢化と過密・過疎</h2>
+  </div>
+  <div class="unit-body">
+    <div class="exp-img"><img  src="img/jk_yoshida.png" style="width:100%;border-radius:10px;" onerror="this.outerHTML='<div style=&quot;padding:22px;border:2px dashed #86efac;border-radius:10px;text-align:center;color:#166534;font-size:.85rem;&quot;>🖼 図は準備中です（img/jk_yoshida.png）</div>'"><div style="font-size:.8rem;color:var(--gray);text-align:center;margin-top:4px;">島根県旧吉田村の人口の移り変わり</div></div>
+    <div class="exp-text"><p>日本は、世界有数の長寿国です。一方で、出生率（1人の女性が一生に産む子どもの数）は1.15（2024年）で、人口を一定に保つのに必要な約2.1を大きく下回っています。<b>高齢者</b>（<b>65</b>歳以上）の割合が高く、子どもの割合が低い<b>少子高齢化</b>が進んでいて、日本は世界でもっとも高齢化が進んだ国です。65歳以上の人口は約29.4%です（2025年）。</p><p>日本の人口は、東京・大阪・名古屋・福岡などの大都市をむすぶ<b>太平洋ベルト</b>に集中しています。人口が集中する<b>過密</b>地域では、交通渋滞・住宅難・ごみ処理・大気汚染・騒音などの問題がおきています。昼間は都市の人口が増え、夜は郊外の人口が増える<b>ドーナツ化現象</b>も見られます。</p><p>若者が仕事や教育を求めて都市に移り、人口が減って高齢者の割合が高くなる地域を<b>過疎</b>地域といいます。鳥取県や島根県などで、問題がおきています。人口の50%以上が65歳以上になり、冠婚葬祭などの共同生活がむずかしくなった集落を<b>限界集落</b>といいます。</p><div class="pt-box"><b>少子高齢化</b>＝出生率1.15（2024年）、65歳以上が約29.4%／<b>太平洋ベルト</b>＝人口集中（<b>過密</b>）<br><b>ドーナツ化現象</b>＝昼は都心、夜は郊外／<b>過疎</b>＝人口流出／<b>限界集落</b>＝65歳以上が50%以上</div></div>
+    <div class="kw-list"></div>
+    <button class="mini-btn" onclick="toggleMini('jinko2')">
+      🧪 ミニテストに挑戦！
+      <span id="mini-badge-jinko2" style="background:#fff;color:var(--pink-d);border-radius:12px;padding:2px 10px;font-size:.82rem;margin-left:8px;">0 / 8</span>
+    </button>
+    <div class="mini-section" id="mini_jinko2">
+      <div class="mini-score-row" id="pips_jinko2"><div class="mini-score-pip" id="pip_jinko2_1"></div><div class="mini-score-pip" id="pip_jinko2_2"></div><div class="mini-score-pip" id="pip_jinko2_3"></div><div class="mini-score-pip" id="pip_jinko2_4"></div><div class="mini-score-pip" id="pip_jinko2_5"></div><div class="mini-score-pip" id="pip_jinko2_6"></div><div class="mini-score-pip" id="pip_jinko2_7"></div><div class="mini-score-pip" id="pip_jinko2_8"></div></div>
+<div class="q-block" id="qblock_jinko2_q1">
+  <h4>Q1. 大都市に人口が集中する地域を[①]、人口がへって高齢者の割合が増える地域を[②]という。</h4>
+  <div class="mchips" id="chips_jinko2_q1"></div>
+  <div class="mdz-row"><span class="mdz-label">①</span><span class="mdz" id="mdz_jinko2_q1_0" onclick="returnChip('jinko2',1,0)">&nbsp;</span> <span class="mdz-label">②</span><span class="mdz" id="mdz_jinko2_q1_1" onclick="returnChip('jinko2',1,1)">&nbsp;</span></div>
+  <div class="btn-row">
+    <button class="check-btn" onclick="checkMiniBank('jinko2',1)">✔ 答え合わせ</button>
+    <button class="sample-btn" onclick="showSample('jinko2',1)">💡 答えを見る</button>
+  </div>
+  <div class="fb-msg" id="fb_jinko2_q1"></div>
+  <div class="msample" id="samp_jinko2_q1">答え: ①=過密 / ②=過疎</div>
+</div><div class="q-block" id="qblock_jinko2_q2">
+  <h4>Q2. 日本は出生率が低く高齢者の割合が高い[①]が進んでいる。人口が集中する帯状の地域を[②]ベルトという。</h4>
+  <div class="mchips" id="chips_jinko2_q2"></div>
+  <div class="mdz-row"><span class="mdz-label">①</span><span class="mdz" id="mdz_jinko2_q2_0" onclick="returnChip('jinko2',2,0)">&nbsp;</span> <span class="mdz-label">②</span><span class="mdz" id="mdz_jinko2_q2_1" onclick="returnChip('jinko2',2,1)">&nbsp;</span></div>
+  <div class="btn-row">
+    <button class="check-btn" onclick="checkMiniBank('jinko2',2)">✔ 答え合わせ</button>
+    <button class="sample-btn" onclick="showSample('jinko2',2)">💡 答えを見る</button>
+  </div>
+  <div class="fb-msg" id="fb_jinko2_q2"></div>
+  <div class="msample" id="samp_jinko2_q2">答え: ①=少子高齢化 / ②=太平洋</div>
+</div><div class="q-block" id="qblock_jinko2_q3">
+  <h4>Q3. 高齢者とは、何歳以上の人をいいますか。</h4>
+  <div class="choice-list" id="choices_jinko2_q3"><button class="choice-btn" id="ch_jinko2_q3_0" onclick="pick4('jinko2',3,0,3,'jinko2_q3')">50歳以上</button><button class="choice-btn" id="ch_jinko2_q3_1" onclick="pick4('jinko2',3,1,3,'jinko2_q3')">70歳以上</button><button class="choice-btn" id="ch_jinko2_q3_2" onclick="pick4('jinko2',3,2,3,'jinko2_q3')">60歳以上</button><button class="choice-btn" id="ch_jinko2_q3_3" onclick="pick4('jinko2',3,3,3,'jinko2_q3')">65歳以上</button></div>
+  <div class="fb-msg" id="fb_jinko2_q3"></div>
+  <div class="msample" id="samp_jinko2_q3">正解: 65歳以上　65歳以上です。</div>
+</div><div class="q-block" id="qblock_jinko2_q4">
+  <h4>Q4. 日本の2024年の出生率（合計特殊出生率）は、およそいくつですか。</h4>
+  <div class="choice-list" id="choices_jinko2_q4"><button class="choice-btn" id="ch_jinko2_q4_0" onclick="pick4('jinko2',4,0,1,'jinko2_q4')">0.5</button><button class="choice-btn" id="ch_jinko2_q4_1" onclick="pick4('jinko2',4,1,1,'jinko2_q4')">1.15</button><button class="choice-btn" id="ch_jinko2_q4_2" onclick="pick4('jinko2',4,2,1,'jinko2_q4')">1.43</button><button class="choice-btn" id="ch_jinko2_q4_3" onclick="pick4('jinko2',4,3,1,'jinko2_q4')">2.08</button></div>
+  <div class="fb-msg" id="fb_jinko2_q4"></div>
+  <div class="msample" id="samp_jinko2_q4">正解: 1.15　1.15で、過去最低でした。人口を保つには約2.1が必要です。</div>
+</div><div class="q-block" id="qblock_jinko2_q5">
+  <h4>Q5. 昼は都市の人口が増え、夜は都市の人口がへって郊外が増える現象は？</h4>
+  <div class="choice-list" id="choices_jinko2_q5"><button class="choice-btn" id="ch_jinko2_q5_0" onclick="pick4('jinko2',5,0,2,'jinko2_q5')">過疎</button><button class="choice-btn" id="ch_jinko2_q5_1" onclick="pick4('jinko2',5,1,2,'jinko2_q5')">少子化</button><button class="choice-btn" id="ch_jinko2_q5_2" onclick="pick4('jinko2',5,2,2,'jinko2_q5')">ドーナツ化現象</button><button class="choice-btn" id="ch_jinko2_q5_3" onclick="pick4('jinko2',5,3,2,'jinko2_q5')">人口爆発</button></div>
+  <div class="fb-msg" id="fb_jinko2_q5"></div>
+  <div class="msample" id="samp_jinko2_q5">正解: ドーナツ化現象　ドーナツ化現象です。</div>
+</div><div class="q-block" id="qblock_jinko2_q6">
+  <h4>Q6. 人口の50%以上が65歳以上で、共同生活がむずかしくなった集落は？</h4>
+  <div class="choice-list" id="choices_jinko2_q6"><button class="choice-btn" id="ch_jinko2_q6_0" onclick="pick4('jinko2',6,0,3,'jinko2_q6')">ニュータウン</button><button class="choice-btn" id="ch_jinko2_q6_1" onclick="pick4('jinko2',6,1,3,'jinko2_q6')">政令指定都市</button><button class="choice-btn" id="ch_jinko2_q6_2" onclick="pick4('jinko2',6,2,3,'jinko2_q6')">過密地域</button><button class="choice-btn" id="ch_jinko2_q6_3" onclick="pick4('jinko2',6,3,3,'jinko2_q6')">限界集落</button></div>
+  <div class="fb-msg" id="fb_jinko2_q6"></div>
+  <div class="msample" id="samp_jinko2_q6">正解: 限界集落　限界集落です。</div>
+</div><div class="q-block" id="qblock_jinko2_q7">
+  <h4>Q7. 島根県旧吉田村のグラフのように、人口が流出して高齢者の割合が高くなる地域は？</h4>
+  <img class="q-img" src="img/jk_yoshida.png"  onerror="this.outerHTML='<div style=&quot;padding:22px;border:2px dashed #86efac;border-radius:10px;text-align:center;color:#166534;font-size:.85rem;&quot;>🖼 図は準備中です（img/jk_yoshida.png）</div>'">
+  <div class="choice-list" id="choices_jinko2_q7"><button class="choice-btn" id="ch_jinko2_q7_0" onclick="pick4('jinko2',7,0,1,'jinko2_q7')">臨海工業地域</button><button class="choice-btn" id="ch_jinko2_q7_1" onclick="pick4('jinko2',7,1,1,'jinko2_q7')">過疎地域</button><button class="choice-btn" id="ch_jinko2_q7_2" onclick="pick4('jinko2',7,2,1,'jinko2_q7')">過密地域</button><button class="choice-btn" id="ch_jinko2_q7_3" onclick="pick4('jinko2',7,3,1,'jinko2_q7')">ニュータウン</button></div>
+  <div class="fb-msg" id="fb_jinko2_q7"></div>
+  <div class="msample" id="samp_jinko2_q7">正解: 過疎地域　過疎地域です。内陸の山間地や離島に多く見られます。</div>
+</div><div class="q-block" id="qblock_jinko2_q8">
+  <h4>Q8. 過密地域でおこる問題として、あてはまらないものは？</h4>
+  <div class="choice-list" id="choices_jinko2_q8"><button class="choice-btn" id="ch_jinko2_q8_0" onclick="pick4('jinko2',8,0,3,'jinko2_q8')">大気汚染</button><button class="choice-btn" id="ch_jinko2_q8_1" onclick="pick4('jinko2',8,1,3,'jinko2_q8')">交通渋滞</button><button class="choice-btn" id="ch_jinko2_q8_2" onclick="pick4('jinko2',8,2,3,'jinko2_q8')">住宅難</button><button class="choice-btn" id="ch_jinko2_q8_3" onclick="pick4('jinko2',8,3,3,'jinko2_q8')">人口の流出が止まらない</button></div>
+  <div class="fb-msg" id="fb_jinko2_q8"></div>
+  <div class="msample" id="samp_jinko2_q8">正解: 人口の流出が止まらない　人口の流出が止まらないのは過疎地域の問題です。</div>
+</div>
+      <div class="pass-banner" id="pass_jinko2">🎉 この単元クリア！すばらしい！ 🎉</div>
+    </div>
+  </div>
+</div>
+
+</div><!-- /units -->
+
+<div class="bottom-nav">
+  <a class="nav-btn nav-back" href="geo_index.html">← 単元一覧に戻る</a>
+  <span class="nav-btn nav-disabled">次の単元へ（準備中）→</span>
+</div>
+<script>
+
+const miniState = {};
+const miniScore = {};
+const miniTotal = {};
+const miniDone = {};
+
+
+miniScore['jinko1'] = 0; miniTotal['jinko1'] = 8; miniDone['jinko1'] = [false, false, false, false, false, false, false, false];
+miniScore['jinko2'] = 0; miniTotal['jinko2'] = 8; miniDone['jinko2'] = [false, false, false, false, false, false, false, false];
+
+// ============================================================
+// Toggle mini section
+// ============================================================
+function toggleMini(secId) {
+  const el = document.getElementById('mini_' + secId);
+  el.classList.toggle('open');
+}
+
+// ============================================================
+// Word bank: initialize
+// ============================================================
+function initMiniBank(secId, qNum, words, answers, freeGroups) {
+  const key = secId + '_q' + qNum;
+  miniState[key] = {
+    words: [...words],
+    answers: [...answers],
+    filled: new Array(answers.length).fill(null),
+    chipUsed: new Array(words.length).fill(false),
+    freeGroups: freeGroups || []
+  };
+  // Build chips in shuffled order
+  const container = document.getElementById('chips_' + key);
+  if (!container) return;
+  container.innerHTML = '';
+  const order = [...Array(words.length).keys()];
+  for (let i = order.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [order[i], order[j]] = [order[j], order[i]];
+  }
+  order.forEach(i => {
+    const btn = document.createElement('button');
+    btn.className = 'mchip';
+    btn.id = 'chip_' + key + '_' + i;
+    btn.textContent = words[i];
+    btn.onclick = () => fillMDZ(secId, qNum, i);
+    container.appendChild(btn);
+  });
+}
+
+// ============================================================
+// Fill blank
+// ============================================================
+function fillMDZ(secId, qNum, chipIdx) {
+  const key = secId + '_q' + qNum;
+  const st = miniState[key];
+  if (!st || st.chipUsed[chipIdx]) return;
+  // Find first empty blank
+  const emptyIdx = st.filled.findIndex(v => v === null);
+  if (emptyIdx < 0) return;
+  st.filled[emptyIdx] = chipIdx;
+  st.chipUsed[chipIdx] = true;
+  document.getElementById('chip_' + key + '_' + chipIdx).classList.add('used');
+  const mdz = document.getElementById('mdz_' + key + '_' + emptyIdx);
+  if (mdz) { mdz.textContent = st.words[chipIdx]; mdz.classList.add('filled'); }
+}
+
+// ============================================================
+// Return chip (click on filled blank)
+// ============================================================
+function returnChip(secId, qNum, blankIdx) {
+  const key = secId + '_q' + qNum;
+  const st = miniState[key];
+  if (!st || st.filled[blankIdx] === null) return;
+  const chipIdx = st.filled[blankIdx];
+  st.filled[blankIdx] = null;
+  st.chipUsed[chipIdx] = false;
+  document.getElementById('chip_' + key + '_' + chipIdx).classList.remove('used');
+  const mdz = document.getElementById('mdz_' + key + '_' + blankIdx);
+  if (mdz) { mdz.textContent = '\u00a0'; mdz.className = 'mdz'; }
+}
+
+// ============================================================
+// Check word bank answer
+// ============================================================
+function checkMiniBank(secId, qNum) {
+  const key = secId + '_q' + qNum;
+  const st = miniState[key];
+  if (!st) return;
+  // Pre-compute which blank indices belong to freeGroups and whether each group is satisfied
+  const freeBlankSet = new Set();
+  const freeBlankCorrect = {};
+  (st.freeGroups || []).forEach(group => {
+    const filledVals = group.map(bi => st.filled[bi] !== null ? st.words[st.filled[bi]].replace(/（.*?）/,'') : null);
+    const correctVals = group.map(bi => st.answers[bi].replace(/（.*?）/,'')).slice().sort();
+    const filledSorted = [...filledVals].sort();
+    const groupOK = filledVals.every(v => v !== null) && filledSorted.every((v,i) => v === correctVals[i]);
+    group.forEach(bi => { freeBlankSet.add(bi); freeBlankCorrect[bi] = groupOK; });
+  });
+
+  let allCorrect = true;
+  st.filled.forEach((chipIdx, bi) => {
+    const mdz = document.getElementById('mdz_' + key + '_' + bi);
+    if (!mdz) return;
+    if (chipIdx === null) { allCorrect = false; return; }
+    let isCorrect;
+    if (freeBlankSet.has(bi)) {
+      isCorrect = freeBlankCorrect[bi];
+    } else {
+      const word = st.words[chipIdx];
+      const correct = st.answers[bi];
+      isCorrect = (word === correct || word.replace(/（.*?）/,'') === correct.replace(/（.*?）/,''));
+    }
+    if (isCorrect) {
+      mdz.classList.remove('wrong'); mdz.classList.add('correct');
+    } else {
+      mdz.classList.remove('correct'); mdz.classList.add('wrong');
+      allCorrect = false;
+    }
+  });
+  const fb = document.getElementById('fb_' + key);
+  if (allCorrect) {
+    if (fb) fb.textContent = '✅ 正解！すばらしい！';
+    markPass(secId, qNum - 1);
+    flowerPetals();
+  } else {
+    if (fb) fb.textContent = '❌ もう一度確認しよう！';
+  }
+}
+
+// ============================================================
+// Show sample answer
+// ============================================================
+function showSample(secId, qNum) {
+  const key = secId + '_q' + qNum;
+  const el = document.getElementById('samp_' + key);
+  if (el) el.classList.toggle('show');
+}
+
+// ============================================================
+// 4-choice picker
+// ============================================================
+function pick4(secId, qNum, chosen, correct, qid) {
+  const btns = document.querySelectorAll('#choices_' + qid + ' .choice-btn');
+  btns.forEach(b => b.disabled = true);
+  const fb = document.getElementById('fb_' + qid);
+  if (chosen === correct) {
+    btns[chosen].classList.add('correct');
+    if (fb) fb.textContent = '✅ 正解！';
+    markPass(secId, qNum - 1);
+    flowerPetals();
+  } else {
+    btns[chosen].classList.add('wrong');
+    btns[correct].classList.add('correct');
+    if (fb) fb.textContent = '❌ 残念！正解は上の緑のボタンです。';
+    document.getElementById('samp_' + qid).classList.add('show');
+  }
+}
+
+// ============================================================
+// Mark pass & check unit completion
+// ============================================================
+function markPass(secId, qIdx) {
+  if (miniDone[secId][qIdx]) return;
+  miniDone[secId][qIdx] = true;
+  miniScore[secId]++;
+  const pip = document.getElementById('pip_' + secId + '_' + (qIdx + 1));
+  if (pip) pip.classList.add('pass');
+  const badge = document.getElementById('mini-badge-' + secId);
+  if (badge) badge.textContent = miniScore[secId] + ' / ' + miniTotal[secId];
+  if (miniScore[secId] >= miniTotal[secId]) {
+    const banner = document.getElementById('pass_' + secId);
+    if (banner) banner.classList.add('show');
+    fireConfetti();
+  }
+}
+
+// ============================================================
+// Flower petals animation (single question correct)
+// ============================================================
+function flowerPetals() {
+  const canvas = document.getElementById('confetti-canvas');
+  const ctx = canvas.getContext('2d');
+  canvas.width = window.innerWidth; canvas.height = window.innerHeight;
+  const petals = [];
+  const colors = ['#f472b6','#fb7185','#fbbf24','#34d399','#60a5fa','#a78bfa'];
+  for (let i = 0; i < 60; i++) {
+    petals.push({
+      x: Math.random() * canvas.width,
+      y: -20 - Math.random() * 200,
+      r: 4 + Math.random() * 6,
+      color: colors[Math.floor(Math.random() * colors.length)],
+      vx: (Math.random() - 0.5) * 3,
+      vy: 2 + Math.random() * 3,
+      rot: Math.random() * Math.PI * 2,
+      rotV: (Math.random() - 0.5) * 0.15
+    });
+  }
+  let frame = 0;
+  function draw() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    petals.forEach(p => {
+      ctx.save();
+      ctx.translate(p.x, p.y);
+      ctx.rotate(p.rot);
+      ctx.fillStyle = p.color;
+      ctx.beginPath();
+      ctx.ellipse(0, 0, p.r, p.r * 0.55, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+      p.x += p.vx; p.y += p.vy; p.rot += p.rotV;
+    });
+    frame++;
+    if (frame < 80) requestAnimationFrame(draw);
+    else ctx.clearRect(0, 0, canvas.width, canvas.height);
+  }
+  draw();
+}
+
+// ============================================================
+// Confetti (unit complete)
+// ============================================================
+function fireConfetti() {
+  const canvas = document.getElementById('confetti-canvas');
+  const ctx = canvas.getContext('2d');
+  canvas.width = window.innerWidth; canvas.height = window.innerHeight;
+  const pieces = [];
+  const colors = ['#f472b6','#fbbf24','#34d399','#60a5fa','#a78bfa','#fb7185','#fff'];
+  for (let i = 0; i < 150; i++) {
+    pieces.push({
+      x: Math.random() * canvas.width,
+      y: -20 - Math.random() * 300,
+      w: 8 + Math.random() * 10,
+      h: 4 + Math.random() * 6,
+      color: colors[Math.floor(Math.random() * colors.length)],
+      vx: (Math.random() - 0.5) * 5,
+      vy: 3 + Math.random() * 4,
+      rot: Math.random() * Math.PI * 2,
+      rotV: (Math.random() - 0.5) * 0.2
+    });
+  }
+  let frame2 = 0;
+  function draw2() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    pieces.forEach(p => {
+      ctx.save();
+      ctx.translate(p.x, p.y);
+      ctx.rotate(p.rot);
+      ctx.fillStyle = p.color;
+      ctx.fillRect(-p.w/2, -p.h/2, p.w, p.h);
+      ctx.restore();
+      p.x += p.vx; p.y += p.vy; p.rot += p.rotV;
+    });
+    frame2++;
+    if (frame2 < 140) requestAnimationFrame(draw2);
+    else ctx.clearRect(0, 0, canvas.width, canvas.height);
+  }
+  draw2();
+}
+
+
+
+// Initialize all word banks
+initMiniBank('jinko1',1,["富士山", "つりがね", "つぼ"],["富士山", "つりがね", "つぼ"],[]);
+initMiniBank('jinko1',2,["人口爆発", "人口ピラミッド"],["人口爆発", "人口ピラミッド"],[]);
+initMiniBank('jinko2',1,["過密", "過疎"],["過密", "過疎"],[]);
+initMiniBank('jinko2',2,["少子高齢化", "太平洋"],["少子高齢化", "太平洋"],[]);
+</script>
+</body></html>

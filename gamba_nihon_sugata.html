@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>中学地理　日本のすがた</title>
+<style>
+:root{
+  --pri:#16a34a;--pri-d:#14532d;--pri-l:#bbf7d0;
+  --pink:#db2777;--pink-d:#9d174d;--pink-bg:#fce7f3;
+  --gray:#6b7280;--light:#f0fdf4;--card:#fff;
+  --radius:14px;--shadow:0 4px 18px rgba(0,0,0,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{background:#f0fdf4;font-family:'Helvetica Neue',Arial,'Hiragino Sans',sans-serif;color:#1e293b;}
+header{background:linear-gradient(135deg,var(--pri-d),var(--pri));color:#fff;text-align:center;padding:28px 20px 22px;}
+header h1{font-size:clamp(1.3rem,4vw,2rem);font-weight:900;letter-spacing:.04em;}
+header p{margin-top:6px;font-size:.93rem;opacity:.88;}
+.units{max-width:860px;margin:30px auto;padding:0 16px;}
+.unit-card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);margin-bottom:32px;overflow:hidden;}
+.unit-header{background:linear-gradient(90deg,var(--pri-d),var(--pri));color:#fff;padding:14px 22px;display:flex;align-items:center;gap:12px;}
+.unit-num{background:#fff;color:var(--pri-d);font-weight:900;font-size:1.1rem;border-radius:50%;width:36px;height:36px;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.unit-header h2{font-size:1.1rem;font-weight:800;}
+.unit-body{padding:22px;}
+.exp-img{margin:14px 0;}
+.exp-text{line-height:1.95;font-size:.97rem;margin:10px 0;}
+.exp-text p{margin-bottom:.85em;}
+.exp-text h3{font-size:.97rem;color:var(--pri-d);margin:1em 0 .5em;border-left:3px solid var(--pri);padding-left:8px;font-weight:800;}
+.pt-box{background:#dcfce7;border-left:4px solid #16a34a;border-radius:0 8px 8px 0;padding:11px 15px;margin:10px 0;font-size:.91rem;line-height:1.8;}
+.warn-box{background:#fee2e2;border-left:4px solid #dc2626;border-radius:0 8px 8px 0;padding:11px 15px;margin:10px 0;font-size:.91rem;line-height:1.8;}
+.memo-box{background:#f0fdf4;border-left:4px solid #16a34a;border-radius:0 8px 8px 0;padding:11px 15px;margin:10px 0;font-size:.88rem;line-height:1.8;}
+.amber-box{background:#fef3c7;border-left:4px solid #b45309;border-radius:0 8px 8px 0;padding:11px 15px;margin:10px 0;font-size:.91rem;line-height:1.8;}
+.info-box{background:#f0fdff;border-left:4px solid #0e7490;border-radius:0 8px 8px 0;padding:11px 15px;margin:10px 0;font-size:.91rem;line-height:1.8;}
+.eq-box{background:#f8fafc;border:1.5px solid #e2e8f0;border-radius:10px;padding:14px;margin:10px 0;text-align:center;}
+.eq-box .eq{font-size:1rem;font-weight:800;color:var(--pri-d);letter-spacing:.03em;}
+.exp-tbl{width:100%;border-collapse:collapse;font-size:.85rem;margin:10px 0;}
+.exp-tbl th{background:var(--pri);color:#fff;padding:8px 10px;text-align:left;}
+.exp-tbl td{padding:8px 10px;border-bottom:1px solid #e5e7eb;vertical-align:top;line-height:1.65;}
+.exp-tbl tr:nth-child(even) td{background:#f9fafb;}
+.exp-tbl .nc{font-weight:700;white-space:nowrap;}
+.badge-p{background:#dcfce7;color:#14532d;border:1px solid #bbf7d0;font-size:.68rem;font-weight:700;padding:1px 7px;border-radius:10px;display:inline-block;margin-left:4px;}
+.kw-list{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 16px;}
+.kw{background:var(--pri-l);color:var(--pri-d);border-radius:20px;padding:4px 14px;font-size:.88rem;font-weight:700;}
+/* mini-test toggle */
+.mini-btn{display:flex;align-items:center;gap:8px;cursor:pointer;user-select:none;background:var(--pink-bg);border:2.5px solid var(--pink);color:var(--pink-d);font-size:.97rem;font-weight:800;padding:10px 22px;border-radius:40px;margin:14px 0 0;transition:.2s;}
+.mini-btn:hover{background:var(--pink);color:#fff;}
+.mini-section{display:none;margin-top:16px;background:#fdf2f8;border:2px solid #f9a8d4;border-radius:12px;padding:18px;}
+.mini-section.open{display:block;}
+.q-block{margin-bottom:22px;}
+.q-block h4{font-size:.98rem;font-weight:800;color:var(--pri-d);margin-bottom:10px;}
+/* Word bank chips */
+.mchips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0;}
+.mchip{background:#fff;border:2.5px solid var(--pink);color:var(--pink-d);border-radius:20px;padding:5px 16px;font-size:.93rem;font-weight:700;cursor:pointer;transition:.18s;}
+.mchip:hover{background:var(--pink);color:#fff;}
+.mchip.used{opacity:.35;pointer-events:none;}
+/* Blanks */
+.mdz-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:8px 0;}
+.mdz{display:inline-flex;align-items:center;justify-content:center;min-width:80px;height:36px;border:2.5px dashed var(--pink);border-radius:8px;padding:0 10px;font-size:.93rem;font-weight:700;cursor:pointer;color:var(--pink-d);transition:.18s;background:#fff;}
+.mdz.filled{border-style:solid;background:#fce7f3;}
+.mdz.correct{border-color:#16a34a;background:#dcfce7;color:#166534;}
+.mdz.wrong{border-color:#dc2626;background:#fee2e2;color:#991b1b;}
+.mdz-label{font-size:.9rem;color:#374151;}
+/* 4択 */
+.choice-list{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0;}
+@media(max-width:480px){.choice-list{grid-template-columns:1fr;}}
+.choice-btn{padding:10px 14px;border:2.5px solid #d1d5db;border-radius:10px;background:#fff;font-size:.93rem;cursor:pointer;text-align:left;transition:.18s;}
+.choice-btn:hover{border-color:var(--pri);background:var(--pri-l);}
+.choice-btn.correct{border-color:#16a34a;background:#dcfce7;color:#166534;font-weight:700;}
+.choice-btn.wrong{border-color:#dc2626;background:#fee2e2;color:#991b1b;}
+.choice-btn:disabled{cursor:default;}
+/* Check / Sample buttons */
+.btn-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;}
+.check-btn{background:var(--pri);color:#fff;border:none;border-radius:22px;padding:8px 22px;font-size:.93rem;font-weight:700;cursor:pointer;transition:.18s;}
+.check-btn:hover{background:var(--pri-d);}
+.sample-btn{background:#fff;color:var(--gray);border:2px solid #d1d5db;border-radius:22px;padding:8px 22px;font-size:.93rem;font-weight:700;cursor:pointer;transition:.18s;}
+.sample-btn:hover{background:#f3f4f6;}
+.msample{display:none;background:#fef9c3;border:1.5px solid #fbbf24;border-radius:8px;padding:8px 14px;font-size:.9rem;margin-top:8px;}
+.msample.show{display:block;}
+.fb-msg{font-size:.9rem;margin-top:6px;font-weight:600;}
+/* Score pips */
+.mini-score-row{display:flex;gap:6px;align-items:center;margin-bottom:10px;}
+.mini-score-pip{width:14px;height:14px;border-radius:50%;background:#e5e7eb;border:2px solid #d1d5db;transition:.3s;}
+.mini-score-pip.pass{background:#16a34a;border-color:#166534;}
+/* Pass banner */
+.pass-banner{display:none;background:linear-gradient(90deg,#166534,#16a34a);color:#fff;text-align:center;padding:16px;border-radius:10px;margin-top:16px;font-size:1.1rem;font-weight:900;}
+.pass-banner.show{display:block;}
+canvas#confetti-canvas{position:fixed;top:0;left:0;pointer-events:none;width:100%;height:100%;z-index:9999;}
+
+header{position:relative;}
+.back-link{display:inline-flex;align-items:center;gap:5px;background:rgba(255,255,255,.15);color:#fff;border:1.5px solid rgba(255,255,255,.55);border-radius:20px;padding:5px 14px;font-size:.78rem;font-weight:700;text-decoration:none;margin-bottom:10px;transition:.18s;}
+.back-link:hover{background:rgba(255,255,255,.32);}
+
+.bottom-nav{max-width:860px;margin:28px auto 10px;padding:0 16px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap;}
+.nav-btn{display:inline-flex;align-items:center;gap:6px;border-radius:24px;padding:11px 24px;font-size:.92rem;font-weight:700;text-decoration:none;transition:.18s;border:2px solid var(--pri);}
+.nav-btn.nav-back{background:#fff;color:var(--pri-d);}
+.nav-btn.nav-back:hover{background:var(--pri-l);}
+.nav-btn.nav-next{background:var(--pri);color:#fff;}
+.nav-btn.nav-next:hover{background:var(--pri-d);}
+.nav-btn.nav-disabled{background:#f1f5f9;color:#94a3b8;border-color:#e2e8f0;cursor:default;pointer-events:none;}
+
+
+.q-img{width:100%;max-width:100%;display:block;margin:0 0 12px;border-radius:10px;border:1px solid #e5e7eb;}
+
+</style>
+</head>
+<body>
+<canvas id="confetti-canvas"></canvas>
+<header>
+  <div style="text-align:left;"><a class="back-link" href="geo_index.html">← 単元一覧に戻る</a></div>
+  <h1>🗾 日本のすがた（位置・領土・地形・気候）</h1>
+  <p>中学地理　地図で確認・ミニテストで実力チェック</p>
+</header>
+<div class="units">
+
+<div class="unit-card" id="card_ryoi">
+  <div class="unit-header">
+    <div class="unit-num">1</div>
+    <h2>日本の位置と領域</h2>
+  </div>
+  <div class="unit-body">
+    <div class="exp-img"><img  src="img/sg_ryoi_ans.png" style="width:100%;border-radius:10px;" onerror="this.outerHTML='<div style=&quot;padding:22px;border:2px dashed #86efac;border-radius:10px;text-align:center;color:#166534;font-size:.85rem;&quot;>🖼 図は準備中です（img/sg_ryoi_ans.png）</div>'"><div style="font-size:.8rem;color:var(--gray);text-align:center;margin-top:4px;">領土・領海・領空・排他的経済水域</div></div>
+    <div class="exp-text"><p>日本は、ユーラシア大陸の東にある島国で、南北に約<b>3000</b>km、陸地面積は約<b>38</b>万km²、人口は約1億2300万人（2025年）です。</p><p>メルカトル図法の地図で見ると、日本の真南にはオーストラリアがあり、東にはアメリカがあります。中心からの距離と方位が正しい正距方位図法では、日本の真東にアルゼンチン、真西にケニアがあります。</p><img src="img/sg_mercator.png" style="width:100%;border-radius:10px;margin:4px 0 8px;" onerror="this.style.display='none'"><img src="img/sg_azimuth.png" style="width:100%;border-radius:10px;margin:4px 0 8px;" onerror="this.style.display='none'"><p>国の領域は<b>領土</b>・<b>領海</b>・<b>領空</b>です。領土は陸地（島をふくむ）、領海は干潮時の海岸線から<b>12</b>海里（1海里＝1852m）以内の海、領空は領土と領海の上空です。他国の飛行機が領空に入るには、日本政府の許可が必要です。</p><p>海岸から<b>200</b>海里（約370km）以内の海を<b>排他的経済水域</b>といい、水産資源や鉱産資源は、その国のものになります。日本の南端の<b>沖ノ鳥島</b>は、水没して排他的経済水域をうしなわないように、護岸工事がされています。</p><div class="pt-box"><b>領土</b>＝陸地／<b>領海</b>＝12海里／<b>領空</b>＝上空／<b>排他的経済水域</b>＝200海里（約370km）<br><b>沖ノ鳥島</b>の護岸工事＝排他的経済水域を守るため</div></div>
+    <div class="kw-list"></div>
+    <button class="mini-btn" onclick="toggleMini('ryoi')">
+      🧪 ミニテストに挑戦！
+      <span id="mini-badge-ryoi" style="background:#fff;color:var(--pink-d);border-radius:12px;padding:2px 10px;font-size:.82rem;margin-left:8px;">0 / 8</span>
+    </button>
+    <div class="mini-section" id="mini_ryoi">
+      <div class="mini-score-row" id="pips_ryoi"><div class="mini-score-pip" id="pip_ryoi_1"></div><div class="mini-score-pip" id="pip_ryoi_2"></div><div class="mini-score-pip" id="pip_ryoi_3"></div><div class="mini-score-pip" id="pip_ryoi_4"></div><div class="mini-score-pip" id="pip_ryoi_5"></div><div class="mini-score-pip" id="pip_ryoi_6"></div><div class="mini-score-pip" id="pip_ryoi_7"></div><div class="mini-score-pip" id="pip_ryoi_8"></div></div>
+<div class="q-block" id="qblock_ryoi_q1">
+  <h4>Q1. 図の①〜④に当てはまる語句を語群から選んで入れましょう。</h4>
+  <img class="q-img" src="img/sg_ryoi_num.png"  onerror="this.outerHTML='<div style=&quot;padding:22px;border:2px dashed #86efac;border-radius:10px;text-align:center;color:#166534;font-size:.85rem;&quot;>🖼 図は準備中です（img/sg_ryoi_num.png）</div>'">
+  <div class="mchips" id="chips_ryoi_q1"></div>
+  <div class="mdz-row"><span class="mdz-label">①</span><span class="mdz" id="mdz_ryoi_q1_0" onclick="returnChip('ryoi',1,0)">&nbsp;</span> <span class="mdz-label">②</span><span class="mdz" id="mdz_ryoi_q1_1" onclick="returnChip('ryoi',1,1)">&nbsp;</span> <span class="mdz-label">③</span><span class="mdz" id="mdz_ryoi_q1_2" onclick="returnChip('ryoi',1,2)">&nbsp;</span> <span class="mdz-label">④</span><span class="mdz" id="mdz_ryoi_q1_3" onclick="returnChip('ryoi',1,3)">&nbsp;</span></div>
+  <div class="btn-row">
+    <button class="check-btn" onclick="checkMiniBank('ryoi',1)">✔ 答え合わせ</button>
+    <button class="sample-btn" onclick="showSample('ryoi',1)">💡 答えを見る</button>
+  </div>
+  <div class="fb-msg" id="fb_ryoi_q1"></div>
+  <div class="msample" id="samp_ryoi_q1">答え: ①=領土 / ②=領海 / ③=領空 / ④=排他的経済水域</div>
+</div><div class="q-block" id="qblock_ryoi_q2">
+  <h4>Q2. 領海は海岸から[①]海里以内、排他的経済水域は[②]海里以内。沖ノ鳥島は[③]水域を守るため護岸工事をした。</h4>
+  <div class="mchips" id="chips_ryoi_q2"></div>
+  <div class="mdz-row"><span class="mdz-label">①</span><span class="mdz" id="mdz_ryoi_q2_0" onclick="returnChip('ryoi',2,0)">&nbsp;</span> <span class="mdz-label">②</span><span class="mdz" id="mdz_ryoi_q2_1" onclick="returnChip('ryoi',2,1)">&nbsp;</span> <span class="mdz-label">③</span><span class="mdz" id="mdz_ryoi_q2_2" onclick="returnChip('ryoi',2,2)">&nbsp;</span></div>
+  <div class="btn-row">
+    <button class="check-btn" onclick="checkMiniBank('ryoi',2)">✔ 答え合わせ</button>
+    <button class="sample-btn" onclick="showSample('ryoi',2)">💡 答えを見る</button>
+  </div>
+  <div class="fb-msg" id="fb_ryoi_q2"></div>
+  <div class="msample" id="samp_ryoi_q2">答え: ①=12 / ②=200 / ③=排他的経済</div>
+</div><div class="q-block" id="qblock_ryoi_q3">
+  <h4>Q3. 日本の南北の長さは、約何kmですか。</h4>
+  <div class="choice-list" id="choices_ryoi_q3"><button class="choice-btn" id="ch_ryoi_q3_0" onclick="pick4('ryoi',3,0,2,'ryoi_q3')">約5000km</button><button class="choice-btn" id="ch_ryoi_q3_1" onclick="pick4('ryoi',3,1,2,'ryoi_q3')">約1000km</button><button class="choice-btn" id="ch_ryoi_q3_2" onclick="pick4('ryoi',3,2,2,'ryoi_q3')">約3000km</button><button class="choice-btn" id="ch_ryoi_q3_3" onclick="pick4('ryoi',3,3,2,'ryoi_q3')">約2000km</button></div>
+  <div class="fb-msg" id="fb_ryoi_q3"></div>
+  <div class="msample" id="samp_ryoi_q3">正解: 約3000km　日本は南北に約3000kmの細長い島国です。</div>
+</div><div class="q-block" id="qblock_ryoi_q4">
+  <h4>Q4. 日本の陸地面積は、約何万km²ですか。</h4>
+  <div class="choice-list" id="choices_ryoi_q4"><button class="choice-btn" id="ch_ryoi_q4_0" onclick="pick4('ryoi',4,0,3,'ryoi_q4')">約18万km²</button><button class="choice-btn" id="ch_ryoi_q4_1" onclick="pick4('ryoi',4,1,3,'ryoi_q4')">約28万km²</button><button class="choice-btn" id="ch_ryoi_q4_2" onclick="pick4('ryoi',4,2,3,'ryoi_q4')">約48万km²</button><button class="choice-btn" id="ch_ryoi_q4_3" onclick="pick4('ryoi',4,3,3,'ryoi_q4')">約38万km²</button></div>
+  <div class="fb-msg" id="fb_ryoi_q4"></div>
+  <div class="msample" id="samp_ryoi_q4">正解: 約38万km²　約38万km²です。</div>
+</div><div class="q-block" id="qblock_ryoi_q5">
+  <h4>Q5. メルカトル図法の地図で、日本の真南にある国は？</h4>
+  <img class="q-img" src="img/sg_mercator.png"  onerror="this.outerHTML='<div style=&quot;padding:22px;border:2px dashed #86efac;border-radius:10px;text-align:center;color:#166534;font-size:.85rem;&quot;>🖼 図は準備中です（img/sg_mercator.png）</div>'">
+  <div class="choice-list" id="choices_ryoi_q5"><button class="choice-btn" id="ch_ryoi_q5_0" onclick="pick4('ryoi',5,0,1,'ryoi_q5')">アメリカ</button><button class="choice-btn" id="ch_ryoi_q5_1" onclick="pick4('ryoi',5,1,1,'ryoi_q5')">オーストラリア</button><button class="choice-btn" id="ch_ryoi_q5_2" onclick="pick4('ryoi',5,2,1,'ryoi_q5')">中国</button><button class="choice-btn" id="ch_ryoi_q5_3" onclick="pick4('ryoi',5,3,1,'ryoi_q5')">スペイン</button></div>
+  <div class="fb-msg" id="fb_ryoi_q5"></div>
+  <div class="msample" id="samp_ryoi_q5">正解: オーストラリア　真南にはオーストラリアがあります。</div>
+</div><div class="q-block" id="qblock_ryoi_q6">
+  <h4>Q6. 正距方位図法の地図で、日本の真西にある国は？</h4>
+  <img class="q-img" src="img/sg_azimuth.png"  onerror="this.outerHTML='<div style=&quot;padding:22px;border:2px dashed #86efac;border-radius:10px;text-align:center;color:#166534;font-size:.85rem;&quot;>🖼 図は準備中です（img/sg_azimuth.png）</div>'">
+  <div class="choice-list" id="choices_ryoi_q6"><button class="choice-btn" id="ch_ryoi_q6_0" onclick="pick4('ryoi',6,0,2,'ryoi_q6')">オーストラリア</button><button class="choice-btn" id="ch_ryoi_q6_1" onclick="pick4('ryoi',6,1,2,'ryoi_q6')">アメリカ</button><button class="choice-btn" id="ch_ryoi_q6_2" onclick="pick4('ryoi',6,2,2,'ryoi_q6')">ケニア</button><button class="choice-btn" id="ch_ryoi_q6_3" onclick="pick4('ryoi',6,3,2,'ryoi_q6')">アルゼンチン</button></div>
+  <div class="fb-msg" id="fb_ryoi_q6"></div>
+  <div class="msample" id="samp_ryoi_q6">正解: ケニア　真西にはケニアがあります。（真東はアルゼンチンです。）</div>
+</div><div class="q-block" id="qblock_ryoi_q7">
+  <h4>Q7. 沖ノ鳥島で護岸工事を行った理由は？</h4>
+  <div class="choice-list" id="choices_ryoi_q7"><button class="choice-btn" id="ch_ryoi_q7_0" onclick="pick4('ryoi',7,0,1,'ryoi_q7')">領空を広げるため</button><button class="choice-btn" id="ch_ryoi_q7_1" onclick="pick4('ryoi',7,1,1,'ryoi_q7')">排他的経済水域を守るため</button><button class="choice-btn" id="ch_ryoi_q7_2" onclick="pick4('ryoi',7,2,1,'ryoi_q7')">観光客をふやすため</button><button class="choice-btn" id="ch_ryoi_q7_3" onclick="pick4('ryoi',7,3,1,'ryoi_q7')">漁港をつくるため</button></div>
+  <div class="fb-msg" id="fb_ryoi_q7"></div>
+  <div class="msample" id="samp_ryoi_q7">正解: 排他的経済水域を守るため　島が水没すると排他的経済水域がへるため、護岸工事で守っています。</div>
+</div><div class="q-block" id="qblock_ryoi_q8">
+  <h4>Q8. 排他的経済水域は、海岸から何海里以内の海ですか。</h4>
+  <div class="choice-list" id="choices_ryoi_q8"><button class="choice-btn" id="ch_ryoi_q8_0" onclick="pick4('ryoi',8,0,2,'ryoi_q8')">24海里</button><button class="choice-btn" id="ch_ryoi_q8_1" onclick="pick4('ryoi',8,1,2,'ryoi_q8')">500海里</button><button class="choice-btn" id="ch_ryoi_q8_2" onclick="pick4('ryoi',8,2,2,'ryoi_q8')">200海里</button><button class="choice-btn" id="ch_ryoi_q8_3" onclick="pick4('ryoi',8,3,2,'ryoi_q8')">12海里</button></div>
+  <div class="fb-msg" id="fb_ryoi_q8"></div>
+  <div class="msample" id="samp_ryoi_q8">正解: 200海里　200海里（約370km）以内です。</div>
+</div>
+      <div class="pass-banner" id="pass_ryoi">🎉 この単元クリア！すばらしい！ 🎉</div>
+    </div>
+  </div>
+</div>
+
+<div class="unit-card" id="card_ryodo">
+  <div class="unit-header">
+    <div class="unit-num">2</div>
+    <h2>日本の端と領土の問題</h2>
+  </div>
+  <div class="unit-body">
+    <div class="exp-img"><img  src="img/sg_eez_ans.png" style="width:100%;border-radius:10px;" onerror="this.outerHTML='<div style=&quot;padding:22px;border:2px dashed #86efac;border-radius:10px;text-align:center;color:#166534;font-size:.85rem;&quot;>🖼 図は準備中です（img/sg_eez_ans.png）</div>'"><div style="font-size:.8rem;color:var(--gray);text-align:center;margin-top:4px;">日本の東西南北の端</div></div>
+    <div class="exp-text"><p>日本の北端は<b>択捉島</b>、西端は<b>与那国島</b>、東端は<b>南鳥島</b>、南端は<b>沖ノ鳥島</b>です。</p><p><b>北方領土</b>は、択捉島・国後島・色丹島・歯舞群島の4つです。1855年の日魯通好条約で、択捉島とウルップ島の間に国境が決まりました。第二次世界大戦の末の1945年にソ連が占領し、いまもロシアが不法に占拠しています。</p><img src="img/sg_hoppo_ans.png" style="width:100%;border-radius:10px;margin:4px 0 8px;" onerror="this.style.display='none'"><p><b>竹島</b>は、1905年に島根県に編入された日本の領土です。サンフランシスコ平和条約でも日本の領土であることが確認されていますが、<b>韓国</b>が警備隊員をおくなどして不法に占拠しています。</p><p><b>尖閣諸島</b>は、1895年に日本の領土に編入され、沖縄の一部として日本が有効に支配しています。解決すべき領有権の問題は存在しないというのが日本政府の立場ですが、1968年の調査で周辺の海底に石油が埋蔵されている可能性が指摘されると、中国・台湾が領有を主張するようになりました。</p><img src="img/sg_takeshima_ans.png" style="width:100%;border-radius:10px;margin:4px 0 8px;" onerror="this.style.display='none'"><div class="pt-box">北端＝<b>択捉島</b>／西端＝<b>与那国島</b>／東端＝<b>南鳥島</b>／南端＝<b>沖ノ鳥島</b><br><b>北方領土</b>＝択捉・国後・色丹・歯舞（ロシアが占拠）／<b>竹島</b>＝韓国が占拠／<b>尖閣諸島</b>＝日本が有効に支配、周辺に石油の可能性</div></div>
+    <div class="kw-list"></div>
+    <button class="mini-btn" onclick="toggleMini('ryodo')">
+      🧪 ミニテストに挑戦！
+      <span id="mini-badge-ryodo" style="background:#fff;color:var(--pink-d);border-radius:12px;padding:2px 10px;font-size:.82rem;margin-left:8px;">0 / 8</span>
+    </button>
+    <div class="mini-section" id="mini_ryodo">
+      <div class="mini-score-row" id="pips_ryodo"><div class="mini-score-pip" id="pip_ryodo_1"></div><div class="mini-score-pip" id="pip_ryodo_2"></div><div class="mini-score-pip" id="pip_ryodo_3"></div><div class="mini-score-pip" id="pip_ryodo_4"></div><div class="mini-score-pip" id="pip_ryodo_5"></div><div class="mini-score-pip" id="pip_ryodo_6"></div><div class="mini-score-pip" id="pip_ryodo_7"></div><div class="mini-score-pip" id="pip_ryodo_8"></div></div>
+<div class="q-block" id="qblock_ryodo_q1">
+  <h4>Q1. 図の①〜④の島を語群から選びましょう。（①北端 ②西端 ③東端 ④南端）</h4>
+  <img class="q-img" src="img/sg_eez_num.png"  onerror="this.outerHTML='<div style=&quot;padding:22px;border:2px dashed #86efac;border-radius:10px;text-align:center;color:#166534;font-size:.85rem;&quot;>🖼 図は準備中です（img/sg_eez_num.png）</div>'">
+  <div class="mchips" id="chips_ryodo_q1"></div>
+  <div class="mdz-row"><span class="mdz-label">①</span><span class="mdz" id="mdz_ryodo_q1_0" onclick="returnChip('ryodo',1,0)">&nbsp;</span> <span class="mdz-label">②</span><span class="mdz" id="mdz_ryodo_q1_1" onclick="returnChip('ryodo',1,1)">&nbsp;</span> <span class="mdz-label">③</span><span class="mdz" id="mdz_ryodo_q1_2" onclick="returnChip('ryodo',1,2)">&nbsp;</span> <span class="mdz-label">④</span><span class="mdz" id="mdz_ryodo_q1_3" onclick="returnChip('ryodo',1,3)">&nbsp;</span></div>
+  <div class="btn-row">
+    <button class="check-btn" onclick="checkMiniBank('ryodo',1)">✔ 答え合わせ</button>
+    <button class="sample-btn" onclick="showSample('ryodo',1)">💡 答えを見る</button>
+  </div>
+  <div class="fb-msg" id="fb_ryodo_q1"></div>
+  <div class="msample" id="samp_ryodo_q1">答え: ①=択捉 / ②=与那国 / ③=南鳥 / ④=沖ノ鳥</div>
+</div><div class="q-block" id="qblock_ryodo_q2">
+  <h4>Q2. 北方領土の島の名を、図の①〜④に入れましょう。</h4>
+  <img class="q-img" src="img/sg_r_hoppo.png"  onerror="this.outerHTML='<div style=&quot;padding:22px;border:2px dashed #86efac;border-radius:10px;text-align:center;color:#166534;font-size:.85rem;&quot;>🖼 図は準備中です（img/sg_r_hoppo.png）</div>'">
+  <div class="mchips" id="chips_ryodo_q2"></div>
+  <div class="mdz-row"><span class="mdz-label">①</span><span class="mdz" id="mdz_ryodo_q2_0" onclick="returnChip('ryodo',2,0)">&nbsp;</span> <span class="mdz-label">②</span><span class="mdz" id="mdz_ryodo_q2_1" onclick="returnChip('ryodo',2,1)">&nbsp;</span> <span class="mdz-label">③</span><span class="mdz" id="mdz_ryodo_q2_2" onclick="returnChip('ryodo',2,2)">&nbsp;</span> <span class="mdz-label">④</span><span class="mdz" id="mdz_ryodo_q2_3" onclick="returnChip('ryodo',2,3)">&nbsp;</span></div>
+  <div class="btn-row">
+    <button class="check-btn" onclick="checkMiniBank('ryodo',2)">✔ 答え合わせ</button>
+    <button class="sample-btn" onclick="showSample('ryodo',2)">💡 答えを見る</button>
+  </div>
+  <div class="fb-msg" id="fb_ryodo_q2"></div>
+  <div class="msample" id="samp_ryodo_q2">答え: ①=択捉 / ②=国後 / ③=色丹 / ④=歯舞</div>
+</div><div class="q-block" id="qblock_ryodo_q3">
+  <h4>Q3. 領土をめぐる問題がある場所を、図の①〜③に入れましょう。</h4>
+  <img class="q-img" src="img/sg_r_ryodo.png"  onerror="this.outerHTML='<div style=&quot;padding:22px;border:2px dashed #86efac;border-radius:10px;text-align:center;color:#166534;font-size:.85rem;&quot;>🖼 図は準備中です（img/sg_r_ryodo.png）</div>'">
+  <div class="mchips" id="chips_ryodo_q3"></div>
+  <div class="mdz-row"><span class="mdz-label">①</span><span class="mdz" id="mdz_ryodo_q3_0" onclick="returnChip('ryodo',3,0)">&nbsp;</span> <span class="mdz-label">②</span><span class="mdz" id="mdz_ryodo_q3_1" onclick="returnChip('ryodo',3,1)">&nbsp;</span> <span class="mdz-label">③</span><span class="mdz" id="mdz_ryodo_q3_2" onclick="returnChip('ryodo',3,2)">&nbsp;</span></div>
+  <div class="btn-row">
+    <button class="check-btn" onclick="checkMiniBank('ryodo',3)">✔ 答え合わせ</button>
+    <button class="sample-btn" onclick="showSample('ryodo',3)">💡 答えを見る</button>
+  </div>
+  <div class="fb-msg" id="fb_ryodo_q3"></div>
+  <div class="msample" id="samp_ryodo_q3">答え: ①=竹島 / ②=北方領土 / ③=尖閣諸島</div>
+</div><div class="q-block" id="qblock_ryodo_q4">
+  <h4>Q4. 竹島を不法に占拠している国は？</h4>
+  <div class="choice-list" id="choices_ryodo_q4"><button class="choice-btn" id="ch_ryodo_q4_0" onclick="pick4('ryodo',4,0,3,'ryodo_q4')">ロシア</button><button class="choice-btn" id="ch_ryodo_q4_1" onclick="pick4('ryodo',4,1,3,'ryodo_q4')">北朝鮮</button><button class="choice-btn" id="ch_ryodo_q4_2" onclick="pick4('ryodo',4,2,3,'ryodo_q4')">中国</button><button class="choice-btn" id="ch_ryodo_q4_3" onclick="pick4('ryodo',4,3,3,'ryodo_q4')">韓国</button></div>
+  <div class="fb-msg" id="fb_ryodo_q4"></div>
+  <div class="msample" id="samp_ryodo_q4">正解: 韓国　竹島は韓国が不法に占拠しています。</div>
+</div><div class="q-block" id="qblock_ryodo_q5">
+  <h4>Q5. 北方領土を占拠している国は？</h4>
+  <div class="choice-list" id="choices_ryodo_q5"><button class="choice-btn" id="ch_ryodo_q5_0" onclick="pick4('ryodo',5,0,1,'ryodo_q5')">アメリカ</button><button class="choice-btn" id="ch_ryodo_q5_1" onclick="pick4('ryodo',5,1,1,'ryodo_q5')">ロシア</button><button class="choice-btn" id="ch_ryodo_q5_2" onclick="pick4('ryodo',5,2,1,'ryodo_q5')">韓国</button><button class="choice-btn" id="ch_ryodo_q5_3" onclick="pick4('ryodo',5,3,1,'ryodo_q5')">中国</button></div>
+  <div class="fb-msg" id="fb_ryodo_q5"></div>
+  <div class="msample" id="samp_ryodo_q5">正解: ロシア　第二次世界大戦の末にソ連が占領し、いまもロシアが占拠しています。</div>
+</div><div class="q-block" id="qblock_ryodo_q6">
+  <h4>Q6. 尖閣諸島の周辺の海底に、埋蔵の可能性が指摘された資源は？</h4>
+  <div class="choice-list" id="choices_ryodo_q6"><button class="choice-btn" id="ch_ryodo_q6_0" onclick="pick4('ryodo',6,0,2,'ryodo_q6')">金</button><button class="choice-btn" id="ch_ryodo_q6_1" onclick="pick4('ryodo',6,1,2,'ryodo_q6')">石炭</button><button class="choice-btn" id="ch_ryodo_q6_2" onclick="pick4('ryodo',6,2,2,'ryodo_q6')">石油</button><button class="choice-btn" id="ch_ryodo_q6_3" onclick="pick4('ryodo',6,3,2,'ryodo_q6')">ウラン</button></div>
+  <div class="fb-msg" id="fb_ryodo_q6"></div>
+  <div class="msample" id="samp_ryodo_q6">正解: 石油　1968年の調査で、石油が埋蔵されている可能性が指摘されました。</div>
+</div><div class="q-block" id="qblock_ryodo_q7">
+  <h4>Q7. 1905年に島根県に編入された島は？</h4>
+  <div class="choice-list" id="choices_ryodo_q7"><button class="choice-btn" id="ch_ryodo_q7_0" onclick="pick4('ryodo',7,0,3,'ryodo_q7')">尖閣諸島</button><button class="choice-btn" id="ch_ryodo_q7_1" onclick="pick4('ryodo',7,1,3,'ryodo_q7')">沖ノ鳥島</button><button class="choice-btn" id="ch_ryodo_q7_2" onclick="pick4('ryodo',7,2,3,'ryodo_q7')">択捉島</button><button class="choice-btn" id="ch_ryodo_q7_3" onclick="pick4('ryodo',7,3,3,'ryodo_q7')">竹島</button></div>
+  <div class="fb-msg" id="fb_ryodo_q7"></div>
+  <div class="msample" id="samp_ryodo_q7">正解: 竹島　竹島です。</div>
+</div><div class="q-block" id="qblock_ryodo_q8">
+  <h4>Q8. 1855年の日魯通好条約で、択捉島とどの島の間に国境が決まりましたか。</h4>
+  <div class="choice-list" id="choices_ryodo_q8"><button class="choice-btn" id="ch_ryodo_q8_0" onclick="pick4('ryodo',8,0,1,'ryodo_q8')">色丹島</button><button class="choice-btn" id="ch_ryodo_q8_1" onclick="pick4('ryodo',8,1,1,'ryodo_q8')">ウルップ島</button><button class="choice-btn" id="ch_ryodo_q8_2" onclick="pick4('ryodo',8,2,1,'ryodo_q8')">国後島</button><button class="choice-btn" id="ch_ryodo_q8_3" onclick="pick4('ryodo',8,3,1,'ryodo_q8')">樺太</button></div>
+  <div class="fb-msg" id="fb_ryodo_q8"></div>
+  <div class="msample" id="samp_ryodo_q8">正解: ウルップ島　択捉島とウルップ島の間です。</div>
+</div>
+      <div class="pass-banner" id="pass_ryodo">🎉 この単元クリア！すばらしい！ 🎉</div>
+    </div>
+  </div>
+</div>
+
+<div class="unit-card" id="card_chikei">
+  <div class="unit-header">
+    <div class="unit-num">3</div>
+    <h2>日本の地形</h2>
+  </div>
+  <div class="unit-body">
+    <div class="exp-img"><img  src="img/sg_chihou_ans.png" style="width:100%;border-radius:10px;" onerror="this.outerHTML='<div style=&quot;padding:22px;border:2px dashed #86efac;border-radius:10px;text-align:center;color:#166534;font-size:.85rem;&quot;>🖼 図は準備中です（img/sg_chihou_ans.png）</div>'"><div style="font-size:.8rem;color:var(--gray);text-align:center;margin-top:4px;">7地方区分と東日本・西日本</div></div>
+    <div class="exp-text"><p>日本は、<b>北海道</b>・<b>東北</b>・<b>関東</b>・<b>中部</b>・<b>近畿</b>・<b>中国・四国</b>・<b>九州</b>の7つの地方に分けられます。巨大な溝の<b>フォッサマグナ</b>（糸魚川静岡構造線がその西のふち）を境に、東日本と西日本に分けられます。</p><p>山地では、中部地方に<b>飛騨</b>山脈・<b>木曽</b>山脈・<b>赤石</b>山脈が連なり、あわせて<b>日本アルプス</b>とよばれます。ほかに<b>奥羽</b>山脈、<b>中国</b>山地、<b>四国</b>山地、<b>九州</b>山地、<b>紀伊</b>山地があります。<b>信濃川</b>は日本最長の川、<b>利根川</b>は流域面積が日本一の川です。<b>関東平野</b>は日本最大の平野、<b>琵琶湖</b>は日本最大の湖です。</p><img src="img/sg_chikei_ans.png" style="width:100%;border-radius:10px;margin:4px 0 8px;" onerror="this.style.display='none'"><p>日本の川は、世界の川に比べて<b>短</b>く、傾斜が<b>急</b>です。川が山地から平野に出るところには、土砂が積もってできた扇形の<b>扇状地</b>ができ、水はけがよいので果樹の栽培に向いています。河口付近には、細かい土砂がたまってできた<b>三角州</b>ができます。</p><p><b>リアス海岸</b>は、山地が沈んで入り江が多くなった海岸で、良港で好漁場です。若狭湾・三陸海岸・志摩半島などで見られます。</p><img src="img/sg_ria_ans.png" style="width:100%;border-radius:10px;margin:4px 0 8px;" onerror="this.style.display='none'"><div class="pt-box"><b>日本アルプス</b>＝飛騨・木曽・赤石／<b>信濃川</b>＝最長／<b>利根川</b>＝流域面積最大／<b>関東平野</b>＝最大の平野／<b>琵琶湖</b>＝最大の湖<br>川は<b>短く急</b>→<b>扇状地</b>（果樹）・<b>三角州</b>／<b>リアス海岸</b>＝若狭湾・三陸・志摩</div></div>
+    <div class="kw-list"></div>
+    <button class="mini-btn" onclick="toggleMini('chikei')">
+      🧪 ミニテストに挑戦！
+      <span id="mini-badge-chikei" style="background:#fff;color:var(--pink-d);border-radius:12px;padding:2px 10px;font-size:.82rem;margin-left:8px;">0 / 8</span>
+    </button>
+    <div class="mini-section" id="mini_chikei">
+      <div class="mini-score-row" id="pips_chikei"><div class="mini-score-pip" id="pip_chikei_1"></div><div class="mini-score-pip" id="pip_chikei_2"></div><div class="mini-score-pip" id="pip_chikei_3"></div><div class="mini-score-pip" id="pip_chikei_4"></div><div class="mini-score-pip" id="pip_chikei_5"></div><div class="mini-score-pip" id="pip_chikei_6"></div><div class="mini-score-pip" id="pip_chikei_7"></div><div class="mini-score-pip" id="pip_chikei_8"></div></div>
+<div class="q-block" id="qblock_chikei_q1">
+  <h4>Q1. 図の①〜⑦の地方名を語群から選んで入れましょう。</h4>
+  <img class="q-img" src="img/sg_chihou_num.png"  onerror="this.outerHTML='<div style=&quot;padding:22px;border:2px dashed #86efac;border-radius:10px;text-align:center;color:#166534;font-size:.85rem;&quot;>🖼 図は準備中です（img/sg_chihou_num.png）</div>'">
+  <div class="mchips" id="chips_chikei_q1"></div>
+  <div class="mdz-row"><span class="mdz-label">①</span><span class="mdz" id="mdz_chikei_q1_0" onclick="returnChip('chikei',1,0)">&nbsp;</span> <span class="mdz-label">②</span><span class="mdz" id="mdz_chikei_q1_1" onclick="returnChip('chikei',1,1)">&nbsp;</span> <span class="mdz-label">③</span><span class="mdz" id="mdz_chikei_q1_2" onclick="returnChip('chikei',1,2)">&nbsp;</span> <span class="mdz-label">④</span><span class="mdz" id="mdz_chikei_q1_3" onclick="returnChip('chikei',1,3)">&nbsp;</span> <span class="mdz-label">⑤</span><span class="mdz" id="mdz_chikei_q1_4" onclick="returnChip('chikei',1,4)">&nbsp;</span> <span class="mdz-label">⑥</span><span class="mdz" id="mdz_chikei_q1_5" onclick="returnChip('chikei',1,5)">&nbsp;</span> <span class="mdz-label">⑦</span><span class="mdz" id="mdz_chikei_q1_6" onclick="returnChip('chikei',1,6)">&nbsp;</span></div>
+  <div class="btn-row">
+    <button class="check-btn" onclick="checkMiniBank('chikei',1)">✔ 答え合わせ</button>
+    <button class="sample-btn" onclick="showSample('chikei',1)">💡 答えを見る</button>
+  </div>
+  <div class="fb-msg" id="fb_chikei_q1"></div>
+  <div class="msample" id="samp_chikei_q1">答え: ①=北海道 / ②=東北 / ③=関東 / ④=中部 / ⑤=近畿 / ⑥=中国・四国 / ⑦=九州</div>
+</div><div class="q-block" id="qblock_chikei_q2">
+  <h4>Q2. 図の①〜⑧の山地・山脈の名を入れましょう。</h4>
+  <img class="q-img" src="img/sg_r_sanmyaku.png"  onerror="this.outerHTML='<div style=&quot;padding:22px;border:2px dashed #86efac;border-radius:10px;text-align:center;color:#166534;font-size:.85rem;&quot;>🖼 図は準備中です（img/sg_r_sanmyaku.png）</div>'">
+  <div class="mchips" id="chips_chikei_q2"></div>
+  <div class="mdz-row"><span class="mdz-label">①</span><span class="mdz" id="mdz_chikei_q2_0" onclick="returnChip('chikei',2,0)">&nbsp;</span> <span class="mdz-label">②</span><span class="mdz" id="mdz_chikei_q2_1" onclick="returnChip('chikei',2,1)">&nbsp;</span> <span class="mdz-label">③</span><span class="mdz" id="mdz_chikei_q2_2" onclick="returnChip('chikei',2,2)">&nbsp;</span> <span class="mdz-label">④</span><span class="mdz" id="mdz_chikei_q2_3" onclick="returnChip('chikei',2,3)">&nbsp;</span> <span class="mdz-label">⑤</span><span class="mdz" id="mdz_chikei_q2_4" onclick="returnChip('chikei',2,4)">&nbsp;</span> <span class="mdz-label">⑥</span><span class="mdz" id="mdz_chikei_q2_5" onclick="returnChip('chikei',2,5)">&nbsp;</span> <span class="mdz-label">⑦</span><span class="mdz" id="mdz_chikei_q2_6" onclick="returnChip('chikei',2,6)">&nbsp;</span> <span class="mdz-label">⑧</span><span class="mdz" id="mdz_chikei_q2_7" onclick="returnChip('chikei',2,7)">&nbsp;</span></div>
+  <div class="btn-row">
+    <button class="check-btn" onclick="checkMiniBank('chikei',2)">✔ 答え合わせ</button>
+    <button class="sample-btn" onclick="showSample('chikei',2)">💡 答えを見る</button>
+  </div>
+  <div class="fb-msg" id="fb_chikei_q2"></div>
+  <div class="msample" id="samp_chikei_q2">答え: ①=奥羽 / ②=中国 / ③=九州 / ④=四国 / ⑤=紀伊 / ⑥=飛騨 / ⑦=木曽 / ⑧=赤石</div>
+</div><div class="q-block" id="qblock_chikei_q3">
+  <h4>Q3. 日本最大の湖（ア）、最大の平野（イ）、最長の川（ウ）、流域面積最大の川（エ）を入れましょう。</h4>
+  <img class="q-img" src="img/sg_r_sanmyaku.png"  onerror="this.outerHTML='<div style=&quot;padding:22px;border:2px dashed #86efac;border-radius:10px;text-align:center;color:#166534;font-size:.85rem;&quot;>🖼 図は準備中です（img/sg_r_sanmyaku.png）</div>'">
+  <div class="mchips" id="chips_chikei_q3"></div>
+  <div class="mdz-row"><span class="mdz-label">ア</span><span class="mdz" id="mdz_chikei_q3_0" onclick="returnChip('chikei',3,0)">&nbsp;</span> <span class="mdz-label">イ</span><span class="mdz" id="mdz_chikei_q3_1" onclick="returnChip('chikei',3,1)">&nbsp;</span> <span class="mdz-label">ウ</span><span class="mdz" id="mdz_chikei_q3_2" onclick="returnChip('chikei',3,2)">&nbsp;</span> <span class="mdz-label">エ</span><span class="mdz" id="mdz_chikei_q3_3" onclick="returnChip('chikei',3,3)">&nbsp;</span></div>
+  <div class="btn-row">
+    <button class="check-btn" onclick="checkMiniBank('chikei',3)">✔ 答え合わせ</button>
+    <button class="sample-btn" onclick="showSample('chikei',3)">💡 答えを見る</button>
+  </div>
+  <div class="fb-msg" id="fb_chikei_q3"></div>
+  <div class="msample" id="samp_chikei_q3">答え: ア=琵琶湖 / イ=関東平野 / ウ=信濃川 / エ=利根川</div>
+</div><div class="q-block" id="qblock_chikei_q4">
+  <h4>Q4. 日本の川は世界の川に比べて[①]く、傾斜が[②]。山地から平野に出るところには[③]ができる。</h4>
+  <div class="mchips" id="chips_chikei_q4"></div>
+  <div class="mdz-row"><span class="mdz-label">①</span><span class="mdz" id="mdz_chikei_q4_0" onclick="returnChip('chikei',4,0)">&nbsp;</span> <span class="mdz-label">②</span><span class="mdz" id="mdz_chikei_q4_1" onclick="returnChip('chikei',4,1)">&nbsp;</span> <span class="mdz-label">③</span><span class="mdz" id="mdz_chikei_q4_2" onclick="returnChip('chikei',4,2)">&nbsp;</span></div>
+  <div class="btn-row">
+    <button class="check-btn" onclick="checkMiniBank('chikei',4)">✔ 答え合わせ</button>
+    <button class="sample-btn" onclick="showSample('chikei',4)">💡 答えを見る</button>
+  </div>
+  <div class="fb-msg" id="fb_chikei_q4"></div>
+  <div class="msample" id="samp_chikei_q4">答え: ①=短 / ②=急 / ③=扇状地</div>
+</div><div class="q-block" id="qblock_chikei_q5">
+  <h4>Q5. 日本アルプスにふくまれない山脈は？</h4>
+  <div class="choice-list" id="choices_chikei_q5"><button class="choice-btn" id="ch_chikei_q5_0" onclick="pick4('chikei',5,0,3,'chikei_q5')">赤石山脈</button><button class="choice-btn" id="ch_chikei_q5_1" onclick="pick4('chikei',5,1,3,'chikei_q5')">飛騨山脈</button><button class="choice-btn" id="ch_chikei_q5_2" onclick="pick4('chikei',5,2,3,'chikei_q5')">木曽山脈</button><button class="choice-btn" id="ch_chikei_q5_3" onclick="pick4('chikei',5,3,3,'chikei_q5')">奥羽山脈</button></div>
+  <div class="fb-msg" id="fb_chikei_q5"></div>
+  <div class="msample" id="samp_chikei_q5">正解: 奥羽山脈　奥羽山脈は東北地方の山脈です。日本アルプスは飛騨・木曽・赤石の3つです。</div>
+</div><div class="q-block" id="qblock_chikei_q6">
+  <h4>Q6. 水はけがよく、果樹の栽培に向いている地形は？</h4>
+  <div class="choice-list" id="choices_chikei_q6"><button class="choice-btn" id="ch_chikei_q6_0" onclick="pick4('chikei',6,0,2,'chikei_q6')">盆地の底</button><button class="choice-btn" id="ch_chikei_q6_1" onclick="pick4('chikei',6,1,2,'chikei_q6')">リアス海岸</button><button class="choice-btn" id="ch_chikei_q6_2" onclick="pick4('chikei',6,2,2,'chikei_q6')">扇状地</button><button class="choice-btn" id="ch_chikei_q6_3" onclick="pick4('chikei',6,3,2,'chikei_q6')">三角州</button></div>
+  <div class="fb-msg" id="fb_chikei_q6"></div>
+  <div class="msample" id="samp_chikei_q6">正解: 扇状地　扇状地は水はけがよいので、果樹の栽培に向いています。</div>
+</div><div class="q-block" id="qblock_chikei_q7">
+  <h4>Q7. 川の河口付近に、細かい土砂がたまってできる地形は？</h4>
+  <div class="choice-list" id="choices_chikei_q7"><button class="choice-btn" id="ch_chikei_q7_0" onclick="pick4('chikei',7,0,2,'chikei_q7')">扇状地</button><button class="choice-btn" id="ch_chikei_q7_1" onclick="pick4('chikei',7,1,2,'chikei_q7')">台地</button><button class="choice-btn" id="ch_chikei_q7_2" onclick="pick4('chikei',7,2,2,'chikei_q7')">三角州</button><button class="choice-btn" id="ch_chikei_q7_3" onclick="pick4('chikei',7,3,2,'chikei_q7')">リアス海岸</button></div>
+  <div class="fb-msg" id="fb_chikei_q7"></div>
+  <div class="msample" id="samp_chikei_q7">正解: 三角州　三角州です。</div>
+</div><div class="q-block" id="qblock_chikei_q8">
+  <h4>Q8. リアス海岸が見られる場所は？</h4>
+  <div class="choice-list" id="choices_chikei_q8"><button class="choice-btn" id="ch_chikei_q8_0" onclick="pick4('chikei',8,0,3,'chikei_q8')">石狩平野</button><button class="choice-btn" id="ch_chikei_q8_1" onclick="pick4('chikei',8,1,3,'chikei_q8')">根釧台地</button><button class="choice-btn" id="ch_chikei_q8_2" onclick="pick4('chikei',8,2,3,'chikei_q8')">濃尾平野</button><button class="choice-btn" id="ch_chikei_q8_3" onclick="pick4('chikei',8,3,3,'chikei_q8')">三陸海岸</button></div>
+  <div class="fb-msg" id="fb_chikei_q8"></div>
+  <div class="msample" id="samp_chikei_q8">正解: 三陸海岸　三陸海岸は代表的なリアス海岸です。ほかに若狭湾、志摩半島があります。</div>
+</div>
+      <div class="pass-banner" id="pass_chikei">🎉 この単元クリア！すばらしい！ 🎉</div>
+    </div>
+  </div>
+</div>
+
+<div class="unit-card" id="card_kiko">
+  <div class="unit-header">
+    <div class="unit-num">4</div>
+    <h2>日本の気候</h2>
+  </div>
+  <div class="unit-body">
+    <div class="exp-img"><img  src="img/sg_kiko_ans.png" style="width:100%;border-radius:10px;" onerror="this.outerHTML='<div style=&quot;padding:22px;border:2px dashed #86efac;border-radius:10px;text-align:center;color:#166534;font-size:.85rem;&quot;>🖼 図は準備中です（img/sg_kiko_ans.png）</div>'"><div style="font-size:.8rem;color:var(--gray);text-align:center;margin-top:4px;">日本の気候区分と海流</div></div>
+    <div class="exp-text"><p>日本の気候は、夏と冬で向きがかわる<b>季節風（モンスーン）</b>の影響を受けています。夏は太平洋側、冬は日本海側に降水量が多くなります。冬の日本海側は、暖流の<b>対馬海流</b>から湿気をもらった北西の季節風が、多量の雪をもたらします。</p><p>日本の気候は6つに分けられます。<b>北海道</b>は冷帯、<b>日本海側</b>は冬に降水量が多く、<b>太平洋側</b>は夏に降水量が多く、<b>中央高地</b>は寒暖の差が大きく降水量が少なく、<b>瀬戸内</b>は中国山地と四国山地に雨雲がさえぎられて降水量が少なく、<b>沖縄</b>は亜熱帯です。</p><p>海流には、暖流の<b>日本海流</b>（黒潮）と<b>対馬海流</b>、寒流の<b>千島海流</b>（親潮）と<b>リマン海流</b>があります。夏に千島海流の上をふく冷たい北東風を<b>やませ</b>といい、東北地方の太平洋側に<b>冷害</b>をもたらします。日本海流と千島海流がぶつかる三陸沖は<b>潮目</b>とよばれ、よい漁場です。</p><div class="pt-box"><b>季節風</b>＝夏は太平洋側・冬は日本海側に雨雪／北海道＝<b>冷帯</b>・沖縄＝<b>亜熱帯</b>／<b>瀬戸内</b>＝雨が少ない／<b>中央高地</b>＝寒暖の差大<br>暖流＝<b>日本海流</b>・<b>対馬海流</b>／寒流＝<b>千島海流</b>・<b>リマン海流</b>／<b>やませ</b>→冷害／<b>潮目</b>＝よい漁場</div></div>
+    <div class="kw-list"></div>
+    <button class="mini-btn" onclick="toggleMini('kiko')">
+      🧪 ミニテストに挑戦！
+      <span id="mini-badge-kiko" style="background:#fff;color:var(--pink-d);border-radius:12px;padding:2px 10px;font-size:.82rem;margin-left:8px;">0 / 8</span>
+    </button>
+    <div class="mini-section" id="mini_kiko">
+      <div class="mini-score-row" id="pips_kiko"><div class="mini-score-pip" id="pip_kiko_1"></div><div class="mini-score-pip" id="pip_kiko_2"></div><div class="mini-score-pip" id="pip_kiko_3"></div><div class="mini-score-pip" id="pip_kiko_4"></div><div class="mini-score-pip" id="pip_kiko_5"></div><div class="mini-score-pip" id="pip_kiko_6"></div><div class="mini-score-pip" id="pip_kiko_7"></div><div class="mini-score-pip" id="pip_kiko_8"></div></div>
+<div class="q-block" id="qblock_kiko_q1">
+  <h4>Q1. 図のア〜エの海流の名を入れましょう。</h4>
+  <img class="q-img" src="img/sg_r_kiko.png"  onerror="this.outerHTML='<div style=&quot;padding:22px;border:2px dashed #86efac;border-radius:10px;text-align:center;color:#166534;font-size:.85rem;&quot;>🖼 図は準備中です（img/sg_r_kiko.png）</div>'">
+  <div class="mchips" id="chips_kiko_q1"></div>
+  <div class="mdz-row"><span class="mdz-label">ア</span><span class="mdz" id="mdz_kiko_q1_0" onclick="returnChip('kiko',1,0)">&nbsp;</span> <span class="mdz-label">イ</span><span class="mdz" id="mdz_kiko_q1_1" onclick="returnChip('kiko',1,1)">&nbsp;</span> <span class="mdz-label">ウ</span><span class="mdz" id="mdz_kiko_q1_2" onclick="returnChip('kiko',1,2)">&nbsp;</span> <span class="mdz-label">エ</span><span class="mdz" id="mdz_kiko_q1_3" onclick="returnChip('kiko',1,3)">&nbsp;</span></div>
+  <div class="btn-row">
+    <button class="check-btn" onclick="checkMiniBank('kiko',1)">✔ 答え合わせ</button>
+    <button class="sample-btn" onclick="showSample('kiko',1)">💡 答えを見る</button>
+  </div>
+  <div class="fb-msg" id="fb_kiko_q1"></div>
+  <div class="msample" id="samp_kiko_q1">答え: ア=リマン / イ=対馬 / ウ=日本 / エ=千島</div>
+</div><div class="q-block" id="qblock_kiko_q2">
+  <h4>Q2. 図のⒶ〜Ⓕの気候区分を語群から選びましょう。</h4>
+  <img class="q-img" src="img/sg_r_kiko.png"  onerror="this.outerHTML='<div style=&quot;padding:22px;border:2px dashed #86efac;border-radius:10px;text-align:center;color:#166534;font-size:.85rem;&quot;>🖼 図は準備中です（img/sg_r_kiko.png）</div>'">
+  <div class="mchips" id="chips_kiko_q2"></div>
+  <div class="mdz-row"><span class="mdz-label">Ⓐ</span><span class="mdz" id="mdz_kiko_q2_0" onclick="returnChip('kiko',2,0)">&nbsp;</span> <span class="mdz-label">Ⓑ</span><span class="mdz" id="mdz_kiko_q2_1" onclick="returnChip('kiko',2,1)">&nbsp;</span> <span class="mdz-label">Ⓒ</span><span class="mdz" id="mdz_kiko_q2_2" onclick="returnChip('kiko',2,2)">&nbsp;</span> <span class="mdz-label">Ⓓ</span><span class="mdz" id="mdz_kiko_q2_3" onclick="returnChip('kiko',2,3)">&nbsp;</span> <span class="mdz-label">Ⓔ</span><span class="mdz" id="mdz_kiko_q2_4" onclick="returnChip('kiko',2,4)">&nbsp;</span> <span class="mdz-label">Ⓕ</span><span class="mdz" id="mdz_kiko_q2_5" onclick="returnChip('kiko',2,5)">&nbsp;</span></div>
+  <div class="btn-row">
+    <button class="check-btn" onclick="checkMiniBank('kiko',2)">✔ 答え合わせ</button>
+    <button class="sample-btn" onclick="showSample('kiko',2)">💡 答えを見る</button>
+  </div>
+  <div class="fb-msg" id="fb_kiko_q2"></div>
+  <div class="msample" id="samp_kiko_q2">答え: Ⓐ=冷帯 / Ⓑ=太平洋側 / Ⓒ=日本海側 / Ⓓ=中央高地 / Ⓔ=瀬戸内 / Ⓕ=亜熱帯</div>
+</div><div class="q-block" id="qblock_kiko_q3">
+  <h4>Q3. 夏に千島海流の上をふく冷たい風を[①]といい、東北の太平洋側で[②]害をもたらす。暖流と寒流がぶつかる場所を[③]という。</h4>
+  <div class="mchips" id="chips_kiko_q3"></div>
+  <div class="mdz-row"><span class="mdz-label">①</span><span class="mdz" id="mdz_kiko_q3_0" onclick="returnChip('kiko',3,0)">&nbsp;</span> <span class="mdz-label">②</span><span class="mdz" id="mdz_kiko_q3_1" onclick="returnChip('kiko',3,1)">&nbsp;</span> <span class="mdz-label">③</span><span class="mdz" id="mdz_kiko_q3_2" onclick="returnChip('kiko',3,2)">&nbsp;</span></div>
+  <div class="btn-row">
+    <button class="check-btn" onclick="checkMiniBank('kiko',3)">✔ 答え合わせ</button>
+    <button class="sample-btn" onclick="showSample('kiko',3)">💡 答えを見る</button>
+  </div>
+  <div class="fb-msg" id="fb_kiko_q3"></div>
+  <div class="msample" id="samp_kiko_q3">答え: ①=やませ / ②=冷 / ③=潮目</div>
+</div><div class="q-block" id="qblock_kiko_q4">
+  <h4>Q4. 雨温図ア（那覇）が当てはまる気候区分は？</h4>
+  <img class="q-img" src="img/sg_r_ugraph.png"  onerror="this.outerHTML='<div style=&quot;padding:22px;border:2px dashed #86efac;border-radius:10px;text-align:center;color:#166534;font-size:.85rem;&quot;>🖼 図は準備中です（img/sg_r_ugraph.png）</div>'">
+  <div class="choice-list" id="choices_kiko_q4"><button class="choice-btn" id="ch_kiko_q4_0" onclick="pick4('kiko',4,0,0,'kiko_q4')">亜熱帯</button><button class="choice-btn" id="ch_kiko_q4_1" onclick="pick4('kiko',4,1,0,'kiko_q4')">冷帯</button><button class="choice-btn" id="ch_kiko_q4_2" onclick="pick4('kiko',4,2,0,'kiko_q4')">中央高地</button><button class="choice-btn" id="ch_kiko_q4_3" onclick="pick4('kiko',4,3,0,'kiko_q4')">瀬戸内</button></div>
+  <div class="fb-msg" id="fb_kiko_q4"></div>
+  <div class="msample" id="samp_kiko_q4">正解: 亜熱帯　那覇は気温が高い亜熱帯（Ⓕ）です。</div>
+</div><div class="q-block" id="qblock_kiko_q5">
+  <h4>Q5. 雨温図エ（高松）が当てはまる気候区分は？</h4>
+  <img class="q-img" src="img/sg_r_ugraph.png"  onerror="this.outerHTML='<div style=&quot;padding:22px;border:2px dashed #86efac;border-radius:10px;text-align:center;color:#166534;font-size:.85rem;&quot;>🖼 図は準備中です（img/sg_r_ugraph.png）</div>'">
+  <div class="choice-list" id="choices_kiko_q5"><button class="choice-btn" id="ch_kiko_q5_0" onclick="pick4('kiko',5,0,0,'kiko_q5')">瀬戸内</button><button class="choice-btn" id="ch_kiko_q5_1" onclick="pick4('kiko',5,1,0,'kiko_q5')">冷帯</button><button class="choice-btn" id="ch_kiko_q5_2" onclick="pick4('kiko',5,2,0,'kiko_q5')">日本海側</button><button class="choice-btn" id="ch_kiko_q5_3" onclick="pick4('kiko',5,3,0,'kiko_q5')">太平洋側</button></div>
+  <div class="fb-msg" id="fb_kiko_q5"></div>
+  <div class="msample" id="samp_kiko_q5">正解: 瀬戸内　高松は降水量が少ない瀬戸内（Ⓔ）の気候です。</div>
+</div><div class="q-block" id="qblock_kiko_q6">
+  <h4>Q6. 雨温図オ（上越）が当てはまる気候区分は？</h4>
+  <img class="q-img" src="img/sg_r_ugraph.png"  onerror="this.outerHTML='<div style=&quot;padding:22px;border:2px dashed #86efac;border-radius:10px;text-align:center;color:#166534;font-size:.85rem;&quot;>🖼 図は準備中です（img/sg_r_ugraph.png）</div>'">
+  <div class="choice-list" id="choices_kiko_q6"><button class="choice-btn" id="ch_kiko_q6_0" onclick="pick4('kiko',6,0,1,'kiko_q6')">亜熱帯</button><button class="choice-btn" id="ch_kiko_q6_1" onclick="pick4('kiko',6,1,1,'kiko_q6')">日本海側</button><button class="choice-btn" id="ch_kiko_q6_2" onclick="pick4('kiko',6,2,1,'kiko_q6')">太平洋側</button><button class="choice-btn" id="ch_kiko_q6_3" onclick="pick4('kiko',6,3,1,'kiko_q6')">中央高地</button></div>
+  <div class="fb-msg" id="fb_kiko_q6"></div>
+  <div class="msample" id="samp_kiko_q6">正解: 日本海側　上越は冬に降水量（雪）が多い日本海側（Ⓒ）の気候です。</div>
+</div><div class="q-block" id="qblock_kiko_q7">
+  <h4>Q7. 冬に日本海側に雪が多く降る理由として、正しいものは？</h4>
+  <div class="choice-list" id="choices_kiko_q7"><button class="choice-btn" id="ch_kiko_q7_0" onclick="pick4('kiko',7,0,1,'kiko_q7')">やませがふくから</button><button class="choice-btn" id="ch_kiko_q7_1" onclick="pick4('kiko',7,1,1,'kiko_q7')">暖流の対馬海流から湿気をもらった北西の季節風がふくから</button><button class="choice-btn" id="ch_kiko_q7_2" onclick="pick4('kiko',7,2,1,'kiko_q7')">南東の季節風がふくから</button><button class="choice-btn" id="ch_kiko_q7_3" onclick="pick4('kiko',7,3,1,'kiko_q7')">寒流の千島海流が流れ込むから</button></div>
+  <div class="fb-msg" id="fb_kiko_q7"></div>
+  <div class="msample" id="samp_kiko_q7">正解: 暖流の対馬海流から湿気をもらった北西の季節風がふくから　対馬海流の上で湿気をふくんだ北西の季節風が、山にぶつかって雪をふらせます。</div>
+</div><div class="q-block" id="qblock_kiko_q8">
+  <h4>Q8. 瀬戸内の降水量が少ない理由は？</h4>
+  <div class="choice-list" id="choices_kiko_q8"><button class="choice-btn" id="ch_kiko_q8_0" onclick="pick4('kiko',8,0,3,'kiko_q8')">標高が高いから</button><button class="choice-btn" id="ch_kiko_q8_1" onclick="pick4('kiko',8,1,3,'kiko_q8')">寒流が流れているから</button><button class="choice-btn" id="ch_kiko_q8_2" onclick="pick4('kiko',8,2,3,'kiko_q8')">やませがふくから</button><button class="choice-btn" id="ch_kiko_q8_3" onclick="pick4('kiko',8,3,3,'kiko_q8')">中国山地と四国山地が雨雲をさえぎるから</button></div>
+  <div class="fb-msg" id="fb_kiko_q8"></div>
+  <div class="msample" id="samp_kiko_q8">正解: 中国山地と四国山地が雨雲をさえぎるから　夏も冬も、中国山地と四国山地が季節風の雨雲をさえぎるため、乾いた風がふきます。</div>
+</div>
+      <div class="pass-banner" id="pass_kiko">🎉 この単元クリア！すばらしい！ 🎉</div>
+    </div>
+  </div>
+</div>
+
+</div><!-- /units -->
+
+<div class="bottom-nav">
+  <a class="nav-btn nav-back" href="geo_index.html">← 単元一覧に戻る</a>
+  <span class="nav-btn nav-disabled">次の単元へ（準備中）→</span>
+</div>
+<script>
+
+const miniState = {};
+const miniScore = {};
+const miniTotal = {};
+const miniDone = {};
+
+
+miniScore['ryoi'] = 0; miniTotal['ryoi'] = 8; miniDone['ryoi'] = [false, false, false, false, false, false, false, false];
+miniScore['ryodo'] = 0; miniTotal['ryodo'] = 8; miniDone['ryodo'] = [false, false, false, false, false, false, false, false];
+miniScore['chikei'] = 0; miniTotal['chikei'] = 8; miniDone['chikei'] = [false, false, false, false, false, false, false, false];
+miniScore['kiko'] = 0; miniTotal['kiko'] = 8; miniDone['kiko'] = [false, false, false, false, false, false, false, false];
+
+// ============================================================
+// Toggle mini section
+// ============================================================
+function toggleMini(secId) {
+  const el = document.getElementById('mini_' + secId);
+  el.classList.toggle('open');
+}
+
+// ============================================================
+// Word bank: initialize
+// ============================================================
+function initMiniBank(secId, qNum, words, answers, freeGroups) {
+  const key = secId + '_q' + qNum;
+  miniState[key] = {
+    words: [...words],
+    answers: [...answers],
+    filled: new Array(answers.length).fill(null),
+    chipUsed: new Array(words.length).fill(false),
+    freeGroups: freeGroups || []
+  };
+  // Build chips in shuffled order
+  const container = document.getElementById('chips_' + key);
+  if (!container) return;
+  container.innerHTML = '';
+  const order = [...Array(words.length).keys()];
+  for (let i = order.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [order[i], order[j]] = [order[j], order[i]];
+  }
+  order.forEach(i => {
+    const btn = document.createElement('button');
+    btn.className = 'mchip';
+    btn.id = 'chip_' + key + '_' + i;
+    btn.textContent = words[i];
+    btn.onclick = () => fillMDZ(secId, qNum, i);
+    container.appendChild(btn);
+  });
+}
+
+// ============================================================
+// Fill blank
+// ============================================================
+function fillMDZ(secId, qNum, chipIdx) {
+  const key = secId + '_q' + qNum;
+  const st = miniState[key];
+  if (!st || st.chipUsed[chipIdx]) return;
+  // Find first empty blank
+  const emptyIdx = st.filled.findIndex(v => v === null);
+  if (emptyIdx < 0) return;
+  st.filled[emptyIdx] = chipIdx;
+  st.chipUsed[chipIdx] = true;
+  document.getElementById('chip_' + key + '_' + chipIdx).classList.add('used');
+  const mdz = document.getElementById('mdz_' + key + '_' + emptyIdx);
+  if (mdz) { mdz.textContent = st.words[chipIdx]; mdz.classList.add('filled'); }
+}
+
+// ============================================================
+// Return chip (click on filled blank)
+// ============================================================
+function returnChip(secId, qNum, blankIdx) {
+  const key = secId + '_q' + qNum;
+  const st = miniState[key];
+  if (!st || st.filled[blankIdx] === null) return;
+  const chipIdx = st.filled[blankIdx];
+  st.filled[blankIdx] = null;
+  st.chipUsed[chipIdx] = false;
+  document.getElementById('chip_' + key + '_' + chipIdx).classList.remove('used');
+  const mdz = document.getElementById('mdz_' + key + '_' + blankIdx);
+  if (mdz) { mdz.textContent = '\u00a0'; mdz.className = 'mdz'; }
+}
+
+// ============================================================
+// Check word bank answer
+// ============================================================
+function checkMiniBank(secId, qNum) {
+  const key = secId + '_q' + qNum;
+  const st = miniState[key];
+  if (!st) return;
+  // Pre-compute which blank indices belong to freeGroups and whether each group is satisfied
+  const freeBlankSet = new Set();
+  const freeBlankCorrect = {};
+  (st.freeGroups || []).forEach(group => {
+    const filledVals = group.map(bi => st.filled[bi] !== null ? st.words[st.filled[bi]].replace(/（.*?）/,'') : null);
+    const correctVals = group.map(bi => st.answers[bi].replace(/（.*?）/,'')).slice().sort();
+    const filledSorted = [...filledVals].sort();
+    const groupOK = filledVals.every(v => v !== null) && filledSorted.every((v,i) => v === correctVals[i]);
+    group.forEach(bi => { freeBlankSet.add(bi); freeBlankCorrect[bi] = groupOK; });
+  });
+
+  let allCorrect = true;
+  st.filled.forEach((chipIdx, bi) => {
+    const mdz = document.getElementById('mdz_' + key + '_' + bi);
+    if (!mdz) return;
+    if (chipIdx === null) { allCorrect = false; return; }
+    let isCorrect;
+    if (freeBlankSet.has(bi)) {
+      isCorrect = freeBlankCorrect[bi];
+    } else {
+      const word = st.words[chipIdx];
+      const correct = st.answers[bi];
+      isCorrect = (word === correct || word.replace(/（.*?）/,'') === correct.replace(/（.*?）/,''));
+    }
+    if (isCorrect) {
+      mdz.classList.remove('wrong'); mdz.classList.add('correct');
+    } else {
+      mdz.classList.remove('correct'); mdz.classList.add('wrong');
+      allCorrect = false;
+    }
+  });
+  const fb = document.getElementById('fb_' + key);
+  if (allCorrect) {
+    if (fb) fb.textContent = '✅ 正解！すばらしい！';
+    markPass(secId, qNum - 1);
+    flowerPetals();
+  } else {
+    if (fb) fb.textContent = '❌ もう一度確認しよう！';
+  }
+}
+
+// ============================================================
+// Show sample answer
+// ============================================================
+function showSample(secId, qNum) {
+  const key = secId + '_q' + qNum;
+  const el = document.getElementById('samp_' + key);
+  if (el) el.classList.toggle('show');
+}
+
+// ============================================================
+// 4-choice picker
+// ============================================================
+function pick4(secId, qNum, chosen, correct, qid) {
+  const btns = document.querySelectorAll('#choices_' + qid + ' .choice-btn');
+  btns.forEach(b => b.disabled = true);
+  const fb = document.getElementById('fb_' + qid);
+  if (chosen === correct) {
+    btns[chosen].classList.add('correct');
+    if (fb) fb.textContent = '✅ 正解！';
+    markPass(secId, qNum - 1);
+    flowerPetals();
+  } else {
+    btns[chosen].classList.add('wrong');
+    btns[correct].classList.add('correct');
+    if (fb) fb.textContent = '❌ 残念！正解は上の緑のボタンです。';
+    document.getElementById('samp_' + qid).classList.add('show');
+  }
+}
+
+// ============================================================
+// Mark pass & check unit completion
+// ============================================================
+function markPass(secId, qIdx) {
+  if (miniDone[secId][qIdx]) return;
+  miniDone[secId][qIdx] = true;
+  miniScore[secId]++;
+  const pip = document.getElementById('pip_' + secId + '_' + (qIdx + 1));
+  if (pip) pip.classList.add('pass');
+  const badge = document.getElementById('mini-badge-' + secId);
+  if (badge) badge.textContent = miniScore[secId] + ' / ' + miniTotal[secId];
+  if (miniScore[secId] >= miniTotal[secId]) {
+    const banner = document.getElementById('pass_' + secId);
+    if (banner) banner.classList.add('show');
+    fireConfetti();
+  }
+}
+
+// ============================================================
+// Flower petals animation (single question correct)
+// ============================================================
+function flowerPetals() {
+  const canvas = document.getElementById('confetti-canvas');
+  const ctx = canvas.getContext('2d');
+  canvas.width = window.innerWidth; canvas.height = window.innerHeight;
+  const petals = [];
+  const colors = ['#f472b6','#fb7185','#fbbf24','#34d399','#60a5fa','#a78bfa'];
+  for (let i = 0; i < 60; i++) {
+    petals.push({
+      x: Math.random() * canvas.width,
+      y: -20 - Math.random() * 200,
+      r: 4 + Math.random() * 6,
+      color: colors[Math.floor(Math.random() * colors.length)],
+      vx: (Math.random() - 0.5) * 3,
+      vy: 2 + Math.random() * 3,
+      rot: Math.random() * Math.PI * 2,
+      rotV: (Math.random() - 0.5) * 0.15
+    });
+  }
+  let frame = 0;
+  function draw() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    petals.forEach(p => {
+      ctx.save();
+      ctx.translate(p.x, p.y);
+      ctx.rotate(p.rot);
+      ctx.fillStyle = p.color;
+      ctx.beginPath();
+      ctx.ellipse(0, 0, p.r, p.r * 0.55, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+      p.x += p.vx; p.y += p.vy; p.rot += p.rotV;
+    });
+    frame++;
+    if (frame < 80) requestAnimationFrame(draw);
+    else ctx.clearRect(0, 0, canvas.width, canvas.height);
+  }
+  draw();
+}
+
+// ============================================================
+// Confetti (unit complete)
+// ============================================================
+function fireConfetti() {
+  const canvas = document.getElementById('confetti-canvas');
+  const ctx = canvas.getContext('2d');
+  canvas.width = window.innerWidth; canvas.height = window.innerHeight;
+  const pieces = [];
+  const colors = ['#f472b6','#fbbf24','#34d399','#60a5fa','#a78bfa','#fb7185','#fff'];
+  for (let i = 0; i < 150; i++) {
+    pieces.push({
+      x: Math.random() * canvas.width,
+      y: -20 - Math.random() * 300,
+      w: 8 + Math.random() * 10,
+      h: 4 + Math.random() * 6,
+      color: colors[Math.floor(Math.random() * colors.length)],
+      vx: (Math.random() - 0.5) * 5,
+      vy: 3 + Math.random() * 4,
+      rot: Math.random() * Math.PI * 2,
+      rotV: (Math.random() - 0.5) * 0.2
+    });
+  }
+  let frame2 = 0;
+  function draw2() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    pieces.forEach(p => {
+      ctx.save();
+      ctx.translate(p.x, p.y);
+      ctx.rotate(p.rot);
+      ctx.fillStyle = p.color;
+      ctx.fillRect(-p.w/2, -p.h/2, p.w, p.h);
+      ctx.restore();
+      p.x += p.vx; p.y += p.vy; p.rot += p.rotV;
+    });
+    frame2++;
+    if (frame2 < 140) requestAnimationFrame(draw2);
+    else ctx.clearRect(0, 0, canvas.width, canvas.height);
+  }
+  draw2();
+}
+
+
+
+// Initialize all word banks
+initMiniBank('ryoi',1,["領土", "領海", "領空", "排他的経済水域"],["領土", "領海", "領空", "排他的経済水域"],[]);
+initMiniBank('ryoi',2,["12", "200", "排他的経済"],["12", "200", "排他的経済"],[]);
+initMiniBank('ryodo',1,["択捉", "与那国", "南鳥", "沖ノ鳥"],["択捉", "与那国", "南鳥", "沖ノ鳥"],[]);
+initMiniBank('ryodo',2,["択捉", "国後", "色丹", "歯舞"],["択捉", "国後", "色丹", "歯舞"],[]);
+initMiniBank('ryodo',3,["竹島", "北方領土", "尖閣諸島"],["竹島", "北方領土", "尖閣諸島"],[]);
+initMiniBank('chikei',1,["北海道", "東北", "関東", "中部", "近畿", "中国・四国", "九州"],["北海道", "東北", "関東", "中部", "近畿", "中国・四国", "九州"],[]);
+initMiniBank('chikei',2,["奥羽", "中国", "九州", "四国", "紀伊", "飛騨", "木曽", "赤石"],["奥羽", "中国", "九州", "四国", "紀伊", "飛騨", "木曽", "赤石"],[]);
+initMiniBank('chikei',3,["琵琶湖", "関東平野", "信濃川", "利根川"],["琵琶湖", "関東平野", "信濃川", "利根川"],[]);
+initMiniBank('chikei',4,["短", "急", "扇状地"],["短", "急", "扇状地"],[]);
+initMiniBank('kiko',1,["リマン", "対馬", "日本", "千島"],["リマン", "対馬", "日本", "千島"],[]);
+initMiniBank('kiko',2,["冷帯", "太平洋側", "日本海側", "中央高地", "瀬戸内", "亜熱帯"],["冷帯", "太平洋側", "日本海側", "中央高地", "瀬戸内", "亜熱帯"],[]);
+initMiniBank('kiko',3,["やませ", "冷", "潮目"],["やませ", "冷", "潮目"],[]);
+</script>
+</body></html>
