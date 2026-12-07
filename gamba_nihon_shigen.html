@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>中学地理　日本の資源とエネルギー</title>
+<style>
+:root{
+  --pri:#16a34a;--pri-d:#14532d;--pri-l:#bbf7d0;
+  --pink:#db2777;--pink-d:#9d174d;--pink-bg:#fce7f3;
+  --gray:#6b7280;--light:#f0fdf4;--card:#fff;
+  --radius:14px;--shadow:0 4px 18px rgba(0,0,0,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{background:#f0fdf4;font-family:'Helvetica Neue',Arial,'Hiragino Sans',sans-serif;color:#1e293b;}
+header{background:linear-gradient(135deg,var(--pri-d),var(--pri));color:#fff;text-align:center;padding:28px 20px 22px;}
+header h1{font-size:clamp(1.3rem,4vw,2rem);font-weight:900;letter-spacing:.04em;}
+header p{margin-top:6px;font-size:.93rem;opacity:.88;}
+.units{max-width:860px;margin:30px auto;padding:0 16px;}
+.unit-card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);margin-bottom:32px;overflow:hidden;}
+.unit-header{background:linear-gradient(90deg,var(--pri-d),var(--pri));color:#fff;padding:14px 22px;display:flex;align-items:center;gap:12px;}
+.unit-num{background:#fff;color:var(--pri-d);font-weight:900;font-size:1.1rem;border-radius:50%;width:36px;height:36px;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.unit-header h2{font-size:1.1rem;font-weight:800;}
+.unit-body{padding:22px;}
+.exp-img{margin:14px 0;}
+.exp-text{line-height:1.95;font-size:.97rem;margin:10px 0;}
+.exp-text p{margin-bottom:.85em;}
+.exp-text h3{font-size:.97rem;color:var(--pri-d);margin:1em 0 .5em;border-left:3px solid var(--pri);padding-left:8px;font-weight:800;}
+.pt-box{background:#dcfce7;border-left:4px solid #16a34a;border-radius:0 8px 8px 0;padding:11px 15px;margin:10px 0;font-size:.91rem;line-height:1.8;}
+.warn-box{background:#fee2e2;border-left:4px solid #dc2626;border-radius:0 8px 8px 0;padding:11px 15px;margin:10px 0;font-size:.91rem;line-height:1.8;}
+.memo-box{background:#f0fdf4;border-left:4px solid #16a34a;border-radius:0 8px 8px 0;padding:11px 15px;margin:10px 0;font-size:.88rem;line-height:1.8;}
+.amber-box{background:#fef3c7;border-left:4px solid #b45309;border-radius:0 8px 8px 0;padding:11px 15px;margin:10px 0;font-size:.91rem;line-height:1.8;}
+.info-box{background:#f0fdff;border-left:4px solid #0e7490;border-radius:0 8px 8px 0;padding:11px 15px;margin:10px 0;font-size:.91rem;line-height:1.8;}
+.eq-box{background:#f8fafc;border:1.5px solid #e2e8f0;border-radius:10px;padding:14px;margin:10px 0;text-align:center;}
+.eq-box .eq{font-size:1rem;font-weight:800;color:var(--pri-d);letter-spacing:.03em;}
+.exp-tbl{width:100%;border-collapse:collapse;font-size:.85rem;margin:10px 0;}
+.exp-tbl th{background:var(--pri);color:#fff;padding:8px 10px;text-align:left;}
+.exp-tbl td{padding:8px 10px;border-bottom:1px solid #e5e7eb;vertical-align:top;line-height:1.65;}
+.exp-tbl tr:nth-child(even) td{background:#f9fafb;}
+.exp-tbl .nc{font-weight:700;white-space:nowrap;}
+.badge-p{background:#dcfce7;color:#14532d;border:1px solid #bbf7d0;font-size:.68rem;font-weight:700;padding:1px 7px;border-radius:10px;display:inline-block;margin-left:4px;}
+.kw-list{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 16px;}
+.kw{background:var(--pri-l);color:var(--pri-d);border-radius:20px;padding:4px 14px;font-size:.88rem;font-weight:700;}
+/* mini-test toggle */
+.mini-btn{display:flex;align-items:center;gap:8px;cursor:pointer;user-select:none;background:var(--pink-bg);border:2.5px solid var(--pink);color:var(--pink-d);font-size:.97rem;font-weight:800;padding:10px 22px;border-radius:40px;margin:14px 0 0;transition:.2s;}
+.mini-btn:hover{background:var(--pink);color:#fff;}
+.mini-section{display:none;margin-top:16px;background:#fdf2f8;border:2px solid #f9a8d4;border-radius:12px;padding:18px;}
+.mini-section.open{display:block;}
+.q-block{margin-bottom:22px;}
+.q-block h4{font-size:.98rem;font-weight:800;color:var(--pri-d);margin-bottom:10px;}
+/* Word bank chips */
+.mchips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0;}
+.mchip{background:#fff;border:2.5px solid var(--pink);color:var(--pink-d);border-radius:20px;padding:5px 16px;font-size:.93rem;font-weight:700;cursor:pointer;transition:.18s;}
+.mchip:hover{background:var(--pink);color:#fff;}
+.mchip.used{opacity:.35;pointer-events:none;}
+/* Blanks */
+.mdz-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:8px 0;}
+.mdz{display:inline-flex;align-items:center;justify-content:center;min-width:80px;height:36px;border:2.5px dashed var(--pink);border-radius:8px;padding:0 10px;font-size:.93rem;font-weight:700;cursor:pointer;color:var(--pink-d);transition:.18s;background:#fff;}
+.mdz.filled{border-style:solid;background:#fce7f3;}
+.mdz.correct{border-color:#16a34a;background:#dcfce7;color:#166534;}
+.mdz.wrong{border-color:#dc2626;background:#fee2e2;color:#991b1b;}
+.mdz-label{font-size:.9rem;color:#374151;}
+/* 4択 */
+.choice-list{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0;}
+@media(max-width:480px){.choice-list{grid-template-columns:1fr;}}
+.choice-btn{padding:10px 14px;border:2.5px solid #d1d5db;border-radius:10px;background:#fff;font-size:.93rem;cursor:pointer;text-align:left;transition:.18s;}
+.choice-btn:hover{border-color:var(--pri);background:var(--pri-l);}
+.choice-btn.correct{border-color:#16a34a;background:#dcfce7;color:#166534;font-weight:700;}
+.choice-btn.wrong{border-color:#dc2626;background:#fee2e2;color:#991b1b;}
+.choice-btn:disabled{cursor:default;}
+/* Check / Sample buttons */
+.btn-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;}
+.check-btn{background:var(--pri);color:#fff;border:none;border-radius:22px;padding:8px 22px;font-size:.93rem;font-weight:700;cursor:pointer;transition:.18s;}
+.check-btn:hover{background:var(--pri-d);}
+.sample-btn{background:#fff;color:var(--gray);border:2px solid #d1d5db;border-radius:22px;padding:8px 22px;font-size:.93rem;font-weight:700;cursor:pointer;transition:.18s;}
+.sample-btn:hover{background:#f3f4f6;}
+.msample{display:none;background:#fef9c3;border:1.5px solid #fbbf24;border-radius:8px;padding:8px 14px;font-size:.9rem;margin-top:8px;}
+.msample.show{display:block;}
+.fb-msg{font-size:.9rem;margin-top:6px;font-weight:600;}
+/* Score pips */
+.mini-score-row{display:flex;gap:6px;align-items:center;margin-bottom:10px;}
+.mini-score-pip{width:14px;height:14px;border-radius:50%;background:#e5e7eb;border:2px solid #d1d5db;transition:.3s;}
+.mini-score-pip.pass{background:#16a34a;border-color:#166534;}
+/* Pass banner */
+.pass-banner{display:none;background:linear-gradient(90deg,#166534,#16a34a);color:#fff;text-align:center;padding:16px;border-radius:10px;margin-top:16px;font-size:1.1rem;font-weight:900;}
+.pass-banner.show{display:block;}
+canvas#confetti-canvas{position:fixed;top:0;left:0;pointer-events:none;width:100%;height:100%;z-index:9999;}
+
+header{position:relative;}
+.back-link{display:inline-flex;align-items:center;gap:5px;background:rgba(255,255,255,.15);color:#fff;border:1.5px solid rgba(255,255,255,.55);border-radius:20px;padding:5px 14px;font-size:.78rem;font-weight:700;text-decoration:none;margin-bottom:10px;transition:.18s;}
+.back-link:hover{background:rgba(255,255,255,.32);}
+
+.bottom-nav{max-width:860px;margin:28px auto 10px;padding:0 16px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap;}
+.nav-btn{display:inline-flex;align-items:center;gap:6px;border-radius:24px;padding:11px 24px;font-size:.92rem;font-weight:700;text-decoration:none;transition:.18s;border:2px solid var(--pri);}
+.nav-btn.nav-back{background:#fff;color:var(--pri-d);}
+.nav-btn.nav-back:hover{background:var(--pri-l);}
+.nav-btn.nav-next{background:var(--pri);color:#fff;}
+.nav-btn.nav-next:hover{background:var(--pri-d);}
+.nav-btn.nav-disabled{background:#f1f5f9;color:#94a3b8;border-color:#e2e8f0;cursor:default;pointer-events:none;}
+
+
+.q-img{width:100%;max-width:100%;display:block;margin:0 0 12px;border-radius:10px;border:1px solid #e5e7eb;}
+
+</style>
+</head>
+<body>
+<canvas id="confetti-canvas"></canvas>
+<header>
+  <div style="text-align:left;"><a class="back-link" href="geo_index.html">← 単元一覧に戻る</a></div>
+  <h1>日本の資源とエネルギー</h1>
+  <p>中学地理　地図で確認・ミニテストで実力チェック</p>
+</header>
+<div class="units">
+
+<div class="unit-card" id="card_sg1">
+  <div class="unit-header">
+    <div class="unit-num">1</div>
+    <h2>世界の鉱産資源</h2>
+  </div>
+  <div class="unit-body">
+    <div class="exp-img"><img  src="img/sh_map_ans.png" style="width:100%;border-radius:10px;" onerror="this.outerHTML='<div style=&quot;padding:22px;border:2px dashed #86efac;border-radius:10px;text-align:center;color:#166534;font-size:.85rem;&quot;>🖼 図は準備中です（img/sh_map_ans.png）</div>'"><div style="font-size:.8rem;color:var(--gray);text-align:center;margin-top:4px;">世界の主な鉱産資源の分布</div></div>
+    <div class="exp-text"><p>地下から掘り出される石油・石炭・鉄鉱石・銅などを<b>鉱産資源</b>といいます。鉱産資源は、かたよって分布しています。</p><p>オーストラリアは、<b>「左鉄（さてつ）」</b>で覚えましょう。地図の左側（西側）には<b>鉄鉱石</b>、右側（東側）には<b>石炭</b>が多く産出します。<b>ペルシャ湾岸</b>は世界最大の油田地帯で、<b>石油</b>が多く産出します。</p><p>国別では、石油はアメリカ・サウジアラビア・ロシア（2025年）、鉄鉱石はオーストラリア・ブラジル・中国・インド、石炭は中国が世界の半分強で、インド・インドネシア・アメリカ・オーストラリアが続きます。銅はチリが最大です。<b>サウジ＝石油、チリ＝銅、ブラジル＝鉄鉱石</b>は暗記しましょう。</p><img src="img/sh_prod_ans.png" style="width:100%;border-radius:10px;margin:4px 0 8px;" onerror="this.style.display='none'"><div class="pt-box"><b>鉱産資源</b>＝石油・石炭・鉄鉱石・銅など／<b>左鉄</b>＝オーストラリアの左側は鉄鉱石・右側は石炭<br><b>ペルシャ湾岸</b>＝世界最大の油田地帯／サウジ＝石油、チリ＝銅、ブラジル＝鉄鉱石</div></div>
+    <div class="kw-list"></div>
+    <button class="mini-btn" onclick="toggleMini('sg1')">
+      🧪 ミニテストに挑戦！
+      <span id="mini-badge-sg1" style="background:#fff;color:var(--pink-d);border-radius:12px;padding:2px 10px;font-size:.82rem;margin-left:8px;">0 / 8</span>
+    </button>
+    <div class="mini-section" id="mini_sg1">
+      <div class="mini-score-row" id="pips_sg1"><div class="mini-score-pip" id="pip_sg1_1"></div><div class="mini-score-pip" id="pip_sg1_2"></div><div class="mini-score-pip" id="pip_sg1_3"></div><div class="mini-score-pip" id="pip_sg1_4"></div><div class="mini-score-pip" id="pip_sg1_5"></div><div class="mini-score-pip" id="pip_sg1_6"></div><div class="mini-score-pip" id="pip_sg1_7"></div><div class="mini-score-pip" id="pip_sg1_8"></div></div>
+<div class="q-block" id="qblock_sg1_q1">
+  <h4>Q1. オーストラリアの左側（西側）で多く産出するのは[①]、右側（東側）で多く産出するのは[②]である。</h4>
+  <div class="mchips" id="chips_sg1_q1"></div>
+  <div class="mdz-row"><span class="mdz-label">①</span><span class="mdz" id="mdz_sg1_q1_0" onclick="returnChip('sg1',1,0)">&nbsp;</span> <span class="mdz-label">②</span><span class="mdz" id="mdz_sg1_q1_1" onclick="returnChip('sg1',1,1)">&nbsp;</span></div>
+  <div class="btn-row">
+    <button class="check-btn" onclick="checkMiniBank('sg1',1)">✔ 答え合わせ</button>
+    <button class="sample-btn" onclick="showSample('sg1',1)">💡 答えを見る</button>
+  </div>
+  <div class="fb-msg" id="fb_sg1_q1"></div>
+  <div class="msample" id="samp_sg1_q1">答え: ①=鉄鉱石 / ②=石炭</div>
+</div><div class="q-block" id="qblock_sg1_q2">
+  <h4>Q2. サウジアラビアは[①]、チリは[②]、ブラジルは[③]の生産が多い。</h4>
+  <div class="mchips" id="chips_sg1_q2"></div>
+  <div class="mdz-row"><span class="mdz-label">①</span><span class="mdz" id="mdz_sg1_q2_0" onclick="returnChip('sg1',2,0)">&nbsp;</span> <span class="mdz-label">②</span><span class="mdz" id="mdz_sg1_q2_1" onclick="returnChip('sg1',2,1)">&nbsp;</span> <span class="mdz-label">③</span><span class="mdz" id="mdz_sg1_q2_2" onclick="returnChip('sg1',2,2)">&nbsp;</span></div>
+  <div class="btn-row">
+    <button class="check-btn" onclick="checkMiniBank('sg1',2)">✔ 答え合わせ</button>
+    <button class="sample-btn" onclick="showSample('sg1',2)">💡 答えを見る</button>
+  </div>
+  <div class="fb-msg" id="fb_sg1_q2"></div>
+  <div class="msample" id="samp_sg1_q2">答え: ①=石油 / ②=銅 / ③=鉄鉱石</div>
+</div><div class="q-block" id="qblock_sg1_q3">
+  <h4>Q3. 世界最大の油田地帯があるのは、どこですか。</h4>
+  <div class="choice-list" id="choices_sg1_q3"><button class="choice-btn" id="ch_sg1_q3_0" onclick="pick4('sg1',3,0,2,'sg1_q3')">カリブ海</button><button class="choice-btn" id="ch_sg1_q3_1" onclick="pick4('sg1',3,1,2,'sg1_q3')">地中海沿岸</button><button class="choice-btn" id="ch_sg1_q3_2" onclick="pick4('sg1',3,2,2,'sg1_q3')">ペルシャ湾岸</button><button class="choice-btn" id="ch_sg1_q3_3" onclick="pick4('sg1',3,3,2,'sg1_q3')">北海</button></div>
+  <div class="fb-msg" id="fb_sg1_q3"></div>
+  <div class="msample" id="samp_sg1_q3">正解: ペルシャ湾岸　ペルシャ湾岸には世界最大の油田地帯があります。</div>
+</div><div class="q-block" id="qblock_sg1_q4">
+  <h4>Q4. 銅の生産量が世界で最も多い国は？</h4>
+  <div class="choice-list" id="choices_sg1_q4"><button class="choice-btn" id="ch_sg1_q4_0" onclick="pick4('sg1',4,0,3,'sg1_q4')">オーストラリア</button><button class="choice-btn" id="ch_sg1_q4_1" onclick="pick4('sg1',4,1,3,'sg1_q4')">ロシア</button><button class="choice-btn" id="ch_sg1_q4_2" onclick="pick4('sg1',4,2,3,'sg1_q4')">インド</button><button class="choice-btn" id="ch_sg1_q4_3" onclick="pick4('sg1',4,3,3,'sg1_q4')">チリ</button></div>
+  <div class="fb-msg" id="fb_sg1_q4"></div>
+  <div class="msample" id="samp_sg1_q4">正解: チリ　銅はチリが最大です。</div>
+</div><div class="q-block" id="qblock_sg1_q5">
+  <h4>Q5. 石炭の生産量が世界で最も多い国は？</h4>
+  <div class="choice-list" id="choices_sg1_q5"><button class="choice-btn" id="ch_sg1_q5_0" onclick="pick4('sg1',5,0,1,'sg1_q5')">サウジアラビア</button><button class="choice-btn" id="ch_sg1_q5_1" onclick="pick4('sg1',5,1,1,'sg1_q5')">中国</button><button class="choice-btn" id="ch_sg1_q5_2" onclick="pick4('sg1',5,2,1,'sg1_q5')">チリ</button><button class="choice-btn" id="ch_sg1_q5_3" onclick="pick4('sg1',5,3,1,'sg1_q5')">ブラジル</button></div>
+  <div class="fb-msg" id="fb_sg1_q5"></div>
+  <div class="msample" id="samp_sg1_q5">正解: 中国　中国が世界の半分強をしめています。</div>
+</div><div class="q-block" id="qblock_sg1_q6">
+  <h4>Q6. 鉄鉱石の生産量が多い国の組み合わせとして、正しいものは？</h4>
+  <div class="choice-list" id="choices_sg1_q6"><button class="choice-btn" id="ch_sg1_q6_0" onclick="pick4('sg1',6,0,2,'sg1_q6')">ドイツ・フランス</button><button class="choice-btn" id="ch_sg1_q6_1" onclick="pick4('sg1',6,1,2,'sg1_q6')">ロシア・カナダ</button><button class="choice-btn" id="ch_sg1_q6_2" onclick="pick4('sg1',6,2,2,'sg1_q6')">オーストラリア・ブラジル</button><button class="choice-btn" id="ch_sg1_q6_3" onclick="pick4('sg1',6,3,2,'sg1_q6')">サウジアラビア・チリ</button></div>
+  <div class="fb-msg" id="fb_sg1_q6"></div>
+  <div class="msample" id="samp_sg1_q6">正解: オーストラリア・ブラジル　鉄鉱石はオーストラリアとブラジルで多く産出します。</div>
+</div><div class="q-block" id="qblock_sg1_q7">
+  <h4>Q7. 石油の生産量が世界で最も多い国（2025年）は？</h4>
+  <div class="choice-list" id="choices_sg1_q7"><button class="choice-btn" id="ch_sg1_q7_0" onclick="pick4('sg1',7,0,1,'sg1_q7')">ブラジル</button><button class="choice-btn" id="ch_sg1_q7_1" onclick="pick4('sg1',7,1,1,'sg1_q7')">アメリカ</button><button class="choice-btn" id="ch_sg1_q7_2" onclick="pick4('sg1',7,2,1,'sg1_q7')">日本</button><button class="choice-btn" id="ch_sg1_q7_3" onclick="pick4('sg1',7,3,1,'sg1_q7')">インド</button></div>
+  <div class="fb-msg" id="fb_sg1_q7"></div>
+  <div class="msample" id="samp_sg1_q7">正解: アメリカ　2025年はアメリカが約2割で1位、サウジアラビアが2位です。</div>
+</div><div class="q-block" id="qblock_sg1_q8">
+  <h4>Q8. ドイツのルール工業地帯が発達した理由に関係の深い資源は？</h4>
+  <div class="choice-list" id="choices_sg1_q8"><button class="choice-btn" id="ch_sg1_q8_0" onclick="pick4('sg1',8,0,2,'sg1_q8')">銅</button><button class="choice-btn" id="ch_sg1_q8_1" onclick="pick4('sg1',8,1,2,'sg1_q8')">金</button><button class="choice-btn" id="ch_sg1_q8_2" onclick="pick4('sg1',8,2,2,'sg1_q8')">石炭</button><button class="choice-btn" id="ch_sg1_q8_3" onclick="pick4('sg1',8,3,2,'sg1_q8')">石油</button></div>
+  <div class="fb-msg" id="fb_sg1_q8"></div>
+  <div class="msample" id="samp_sg1_q8">正解: 石炭　ルール地方は石炭の産地で、ヨーロッパ最大の工業地帯になりました。</div>
+</div>
+      <div class="pass-banner" id="pass_sg1">🎉 この単元クリア！すばらしい！ 🎉</div>
+    </div>
+  </div>
+</div>
+
+<div class="unit-card" id="card_sg2">
+  <div class="unit-header">
+    <div class="unit-num">2</div>
+    <h2>日本の鉱産資源の輸入先</h2>
+  </div>
+  <div class="unit-body">
+    <div class="exp-img"><img  src="img/sh_imp_ans.png" style="width:100%;border-radius:10px;" onerror="this.outerHTML='<div style=&quot;padding:22px;border:2px dashed #86efac;border-radius:10px;text-align:center;color:#166534;font-size:.85rem;&quot;>🖼 図は準備中です（img/sh_imp_ans.png）</div>'"><div style="font-size:.8rem;color:var(--gray);text-align:center;margin-top:4px;">日本の鉱産資源の輸入先</div></div>
+    <div class="exp-text"><p>日本は、鉱産資源の<b>ほとんどを輸入にたよっています</b>。原油・石炭・天然ガスは、ほぼ100％近くを海外から輸入しています。</p><p><b>原油</b>は、<b>サウジアラビア</b>と<b>アラブ首長国連邦（UAE）</b>の2か国で約8割（順位は年によって入れかわります）、<b>中東</b>の国々から9割以上を輸入しています。</p><p><b>石炭</b>と<b>鉄鉱石</b>は、<b>オーストラリア</b>が1位です（石炭は約6割）。<b>天然ガス</b>（LNG）も、いまは<b>オーストラリア</b>が1位で約4割、マレーシア・ロシアが続きます。</p><div class="pt-box"><b>日本</b>＝資源のほとんどを輸入／原油＝サウジアラビアとUAEで約8割（中東9割超）<br>石炭・鉄鉱石・天然ガス＝1位オーストラリア</div></div>
+    <div class="kw-list"></div>
+    <button class="mini-btn" onclick="toggleMini('sg2')">
+      🧪 ミニテストに挑戦！
+      <span id="mini-badge-sg2" style="background:#fff;color:var(--pink-d);border-radius:12px;padding:2px 10px;font-size:.82rem;margin-left:8px;">0 / 8</span>
+    </button>
+    <div class="mini-section" id="mini_sg2">
+      <div class="mini-score-row" id="pips_sg2"><div class="mini-score-pip" id="pip_sg2_1"></div><div class="mini-score-pip" id="pip_sg2_2"></div><div class="mini-score-pip" id="pip_sg2_3"></div><div class="mini-score-pip" id="pip_sg2_4"></div><div class="mini-score-pip" id="pip_sg2_5"></div><div class="mini-score-pip" id="pip_sg2_6"></div><div class="mini-score-pip" id="pip_sg2_7"></div><div class="mini-score-pip" id="pip_sg2_8"></div></div>
+<div class="q-block" id="qblock_sg2_q1">
+  <h4>Q1. 日本は原油の大部分を[①]の国々から輸入し、石炭・鉄鉱石の輸入先1位は[②]である。</h4>
+  <div class="mchips" id="chips_sg2_q1"></div>
+  <div class="mdz-row"><span class="mdz-label">①</span><span class="mdz" id="mdz_sg2_q1_0" onclick="returnChip('sg2',1,0)">&nbsp;</span> <span class="mdz-label">②</span><span class="mdz" id="mdz_sg2_q1_1" onclick="returnChip('sg2',1,1)">&nbsp;</span></div>
+  <div class="btn-row">
+    <button class="check-btn" onclick="checkMiniBank('sg2',1)">✔ 答え合わせ</button>
+    <button class="sample-btn" onclick="showSample('sg2',1)">💡 答えを見る</button>
+  </div>
+  <div class="fb-msg" id="fb_sg2_q1"></div>
+  <div class="msample" id="samp_sg2_q1">答え: ①=中東 / ②=オーストラリア</div>
+</div><div class="q-block" id="qblock_sg2_q2">
+  <h4>Q2. 原油の輸入先は、サウジアラビアと[①]（UAE）の2か国で約8割をしめ、天然ガスの輸入先1位は[②]である。</h4>
+  <div class="mchips" id="chips_sg2_q2"></div>
+  <div class="mdz-row"><span class="mdz-label">①</span><span class="mdz" id="mdz_sg2_q2_0" onclick="returnChip('sg2',2,0)">&nbsp;</span> <span class="mdz-label">②</span><span class="mdz" id="mdz_sg2_q2_1" onclick="returnChip('sg2',2,1)">&nbsp;</span></div>
+  <div class="btn-row">
+    <button class="check-btn" onclick="checkMiniBank('sg2',2)">✔ 答え合わせ</button>
+    <button class="sample-btn" onclick="showSample('sg2',2)">💡 答えを見る</button>
+  </div>
+  <div class="fb-msg" id="fb_sg2_q2"></div>
+  <div class="msample" id="samp_sg2_q2">答え: ①=アラブ首長国連邦 / ②=オーストラリア</div>
+</div><div class="q-block" id="qblock_sg2_q3">
+  <h4>Q3. 日本が輸入する原油の産地として、最も割合が高い地域は？</h4>
+  <div class="choice-list" id="choices_sg2_q3"><button class="choice-btn" id="ch_sg2_q3_0" onclick="pick4('sg2',3,0,3,'sg2_q3')">東南アジア</button><button class="choice-btn" id="ch_sg2_q3_1" onclick="pick4('sg2',3,1,3,'sg2_q3')">アフリカ</button><button class="choice-btn" id="ch_sg2_q3_2" onclick="pick4('sg2',3,2,3,'sg2_q3')">ヨーロッパ</button><button class="choice-btn" id="ch_sg2_q3_3" onclick="pick4('sg2',3,3,3,'sg2_q3')">中東</button></div>
+  <div class="fb-msg" id="fb_sg2_q3"></div>
+  <div class="msample" id="samp_sg2_q3">正解: 中東　中東からの輸入が9割以上です。</div>
+</div><div class="q-block" id="qblock_sg2_q4">
+  <h4>Q4. 日本の天然ガス（LNG）の輸入先で、1位の国は？</h4>
+  <div class="choice-list" id="choices_sg2_q4"><button class="choice-btn" id="ch_sg2_q4_0" onclick="pick4('sg2',4,0,1,'sg2_q4')">ブルネイ</button><button class="choice-btn" id="ch_sg2_q4_1" onclick="pick4('sg2',4,1,1,'sg2_q4')">オーストラリア</button><button class="choice-btn" id="ch_sg2_q4_2" onclick="pick4('sg2',4,2,1,'sg2_q4')">カタール</button><button class="choice-btn" id="ch_sg2_q4_3" onclick="pick4('sg2',4,3,1,'sg2_q4')">インドネシア</button></div>
+  <div class="fb-msg" id="fb_sg2_q4"></div>
+  <div class="msample" id="samp_sg2_q4">正解: オーストラリア　現在はオーストラリアが約4割で1位です。</div>
+</div><div class="q-block" id="qblock_sg2_q5">
+  <h4>Q5. 日本の石炭の輸入先で、1位の国は？</h4>
+  <div class="choice-list" id="choices_sg2_q5"><button class="choice-btn" id="ch_sg2_q5_0" onclick="pick4('sg2',5,0,2,'sg2_q5')">アメリカ</button><button class="choice-btn" id="ch_sg2_q5_1" onclick="pick4('sg2',5,1,2,'sg2_q5')">サウジアラビア</button><button class="choice-btn" id="ch_sg2_q5_2" onclick="pick4('sg2',5,2,2,'sg2_q5')">オーストラリア</button><button class="choice-btn" id="ch_sg2_q5_3" onclick="pick4('sg2',5,3,2,'sg2_q5')">チリ</button></div>
+  <div class="fb-msg" id="fb_sg2_q5"></div>
+  <div class="msample" id="samp_sg2_q5">正解: オーストラリア　オーストラリアで、約6割を占めます。</div>
+</div><div class="q-block" id="qblock_sg2_q6">
+  <h4>Q6. 日本の鉄鉱石の輸入先で、オーストラリアとともに多い国は？</h4>
+  <div class="choice-list" id="choices_sg2_q6"><button class="choice-btn" id="ch_sg2_q6_0" onclick="pick4('sg2',6,0,3,'sg2_q6')">チリ</button><button class="choice-btn" id="ch_sg2_q6_1" onclick="pick4('sg2',6,1,3,'sg2_q6')">アラブ首長国連邦</button><button class="choice-btn" id="ch_sg2_q6_2" onclick="pick4('sg2',6,2,3,'sg2_q6')">サウジアラビア</button><button class="choice-btn" id="ch_sg2_q6_3" onclick="pick4('sg2',6,3,3,'sg2_q6')">ブラジル</button></div>
+  <div class="fb-msg" id="fb_sg2_q6"></div>
+  <div class="msample" id="samp_sg2_q6">正解: ブラジル　オーストラリアとブラジルで大半を占めます。</div>
+</div><div class="q-block" id="qblock_sg2_q7">
+  <h4>Q7. 日本の鉱産資源について、正しい説明は？</h4>
+  <div class="choice-list" id="choices_sg2_q7"><button class="choice-btn" id="ch_sg2_q7_0" onclick="pick4('sg2',7,0,1,'sg2_q7')">石炭は国産が中心</button><button class="choice-btn" id="ch_sg2_q7_1" onclick="pick4('sg2',7,1,1,'sg2_q7')">ほとんどを輸入にたよっている</button><button class="choice-btn" id="ch_sg2_q7_2" onclick="pick4('sg2',7,2,1,'sg2_q7')">ほとんどを国内でまかなっている</button><button class="choice-btn" id="ch_sg2_q7_3" onclick="pick4('sg2',7,3,1,'sg2_q7')">石油は国産が中心</button></div>
+  <div class="fb-msg" id="fb_sg2_q7"></div>
+  <div class="msample" id="samp_sg2_q7">正解: ほとんどを輸入にたよっている　日本は鉱産資源の大部分を輸入にたよっています。</div>
+</div><div class="q-block" id="qblock_sg2_q8">
+  <h4>Q8. 日本の原油輸入先として、サウジアラビアとともに上位にあるのは？</h4>
+  <div class="choice-list" id="choices_sg2_q8"><button class="choice-btn" id="ch_sg2_q8_0" onclick="pick4('sg2',8,0,3,'sg2_q8')">カナダ</button><button class="choice-btn" id="ch_sg2_q8_1" onclick="pick4('sg2',8,1,3,'sg2_q8')">インドネシア</button><button class="choice-btn" id="ch_sg2_q8_2" onclick="pick4('sg2',8,2,3,'sg2_q8')">ブラジル</button><button class="choice-btn" id="ch_sg2_q8_3" onclick="pick4('sg2',8,3,3,'sg2_q8')">アラブ首長国連邦</button></div>
+  <div class="fb-msg" id="fb_sg2_q8"></div>
+  <div class="msample" id="samp_sg2_q8">正解: アラブ首長国連邦　アラブ首長国連邦が2位です。</div>
+</div>
+      <div class="pass-banner" id="pass_sg2">🎉 この単元クリア！すばらしい！ 🎉</div>
+    </div>
+  </div>
+</div>
+
+<div class="unit-card" id="card_sg3">
+  <div class="unit-header">
+    <div class="unit-num">3</div>
+    <h2>日本の電力</h2>
+  </div>
+  <div class="unit-body">
+    <div class="exp-img"><img  src="img/sh_ratio_ans.png" style="width:100%;border-radius:10px;" onerror="this.outerHTML='<div style=&quot;padding:22px;border:2px dashed #86efac;border-radius:10px;text-align:center;color:#166534;font-size:.85rem;&quot;>🖼 図は準備中です（img/sh_ratio_ans.png）</div>'"><div style="font-size:.8rem;color:var(--gray);text-align:center;margin-top:4px;">各国の発電割合</div></div>
+    <div class="exp-text"><p>日本の発電の中心は<b>火力発電</b>で、2023年度は約68.6％です。そのほか、<b>原子力</b>が約8.5％、<b>水力などの再生可能エネルギー</b>が約22.9％でした。</p><p><b>火力発電所</b>は、石炭・石油・天然ガスを燃料とするため、燃料を運びこみやすい<b>臨海部</b>につくられます。<b>水力発電所</b>は、水量が多く落差の大きい<b>山間部</b>のダムにつくられます。<b>原子力発電所</b>は、冷却水が大量に必要で、地盤が固い海岸近くにつくられます。</p><p><b>フランス</b>は石油や石炭が少ないため、国が原子力発電を進め、発電の約6割（2022年）が原子力です。<b>カナダ</b>は河川が多く、水力発電が多い国です。日本では、2011年の<b>福島第一原発事故</b>のあと原子力発電が減り、火力発電にたよる割合が高くなりました。太陽光・風力・地熱などの<b>再生可能エネルギー</b>をふやすことが課題です。</p><div class="pt-box"><b>火力</b>＝臨海部・約7割／<b>水力</b>＝山間部のダム／<b>原子力</b>＝冷却水・固い地盤の海岸近く<br><b>フランス</b>＝原子力が約6割／<b>カナダ</b>＝水力が多い／<b>再生可能エネルギー</b>＝太陽光・風力・地熱</div></div>
+    <div class="kw-list"></div>
+    <button class="mini-btn" onclick="toggleMini('sg3')">
+      🧪 ミニテストに挑戦！
+      <span id="mini-badge-sg3" style="background:#fff;color:var(--pink-d);border-radius:12px;padding:2px 10px;font-size:.82rem;margin-left:8px;">0 / 8</span>
+    </button>
+    <div class="mini-section" id="mini_sg3">
+      <div class="mini-score-row" id="pips_sg3"><div class="mini-score-pip" id="pip_sg3_1"></div><div class="mini-score-pip" id="pip_sg3_2"></div><div class="mini-score-pip" id="pip_sg3_3"></div><div class="mini-score-pip" id="pip_sg3_4"></div><div class="mini-score-pip" id="pip_sg3_5"></div><div class="mini-score-pip" id="pip_sg3_6"></div><div class="mini-score-pip" id="pip_sg3_7"></div><div class="mini-score-pip" id="pip_sg3_8"></div></div>
+<div class="q-block" id="qblock_sg3_q1">
+  <h4>Q1. 発電所の立地：火力発電所は[①]に、水力発電所は[②]のダムに、つくられる。</h4>
+  <div class="mchips" id="chips_sg3_q1"></div>
+  <div class="mdz-row"><span class="mdz-label">①</span><span class="mdz" id="mdz_sg3_q1_0" onclick="returnChip('sg3',1,0)">&nbsp;</span> <span class="mdz-label">②</span><span class="mdz" id="mdz_sg3_q1_1" onclick="returnChip('sg3',1,1)">&nbsp;</span></div>
+  <div class="btn-row">
+    <button class="check-btn" onclick="checkMiniBank('sg3',1)">✔ 答え合わせ</button>
+    <button class="sample-btn" onclick="showSample('sg3',1)">💡 答えを見る</button>
+  </div>
+  <div class="fb-msg" id="fb_sg3_q1"></div>
+  <div class="msample" id="samp_sg3_q1">答え: ①=臨海部 / ②=山間部</div>
+</div><div class="q-block" id="qblock_sg3_q2">
+  <h4>Q2. 太陽光・風力・地熱などのエネルギーを[①]エネルギーといい、日本の発電の中心は[②]発電である。</h4>
+  <div class="mchips" id="chips_sg3_q2"></div>
+  <div class="mdz-row"><span class="mdz-label">①</span><span class="mdz" id="mdz_sg3_q2_0" onclick="returnChip('sg3',2,0)">&nbsp;</span> <span class="mdz-label">②</span><span class="mdz" id="mdz_sg3_q2_1" onclick="returnChip('sg3',2,1)">&nbsp;</span></div>
+  <div class="btn-row">
+    <button class="check-btn" onclick="checkMiniBank('sg3',2)">✔ 答え合わせ</button>
+    <button class="sample-btn" onclick="showSample('sg3',2)">💡 答えを見る</button>
+  </div>
+  <div class="fb-msg" id="fb_sg3_q2"></div>
+  <div class="msample" id="samp_sg3_q2">答え: ①=再生可能 / ②=火力</div>
+</div><div class="q-block" id="qblock_sg3_q3">
+  <h4>Q3. 日本の発電量で、最も割合が高い発電方法（2023年度）は？</h4>
+  <div class="choice-list" id="choices_sg3_q3"><button class="choice-btn" id="ch_sg3_q3_0" onclick="pick4('sg3',3,0,2,'sg3_q3')">風力発電</button><button class="choice-btn" id="ch_sg3_q3_1" onclick="pick4('sg3',3,1,2,'sg3_q3')">原子力発電</button><button class="choice-btn" id="ch_sg3_q3_2" onclick="pick4('sg3',3,2,2,'sg3_q3')">火力発電</button><button class="choice-btn" id="ch_sg3_q3_3" onclick="pick4('sg3',3,3,2,'sg3_q3')">水力発電</button></div>
+  <div class="fb-msg" id="fb_sg3_q3"></div>
+  <div class="msample" id="samp_sg3_q3">正解: 火力発電　火力発電が約7割をしめます。</div>
+</div><div class="q-block" id="qblock_sg3_q4">
+  <h4>Q4. ウランを燃料とする発電方法は？</h4>
+  <div class="choice-list" id="choices_sg3_q4"><button class="choice-btn" id="ch_sg3_q4_0" onclick="pick4('sg3',4,0,2,'sg3_q4')">火力発電</button><button class="choice-btn" id="ch_sg3_q4_1" onclick="pick4('sg3',4,1,2,'sg3_q4')">地熱発電</button><button class="choice-btn" id="ch_sg3_q4_2" onclick="pick4('sg3',4,2,2,'sg3_q4')">原子力発電</button><button class="choice-btn" id="ch_sg3_q4_3" onclick="pick4('sg3',4,3,2,'sg3_q4')">水力発電</button></div>
+  <div class="fb-msg" id="fb_sg3_q4"></div>
+  <div class="msample" id="samp_sg3_q4">正解: 原子力発電　ウランを原料とするのは原子力発電です。</div>
+</div><div class="q-block" id="qblock_sg3_q5">
+  <h4>Q5. 原子力発電所の立地条件として、正しいものは？</h4>
+  <div class="choice-list" id="choices_sg3_q5"><button class="choice-btn" id="ch_sg3_q5_0" onclick="pick4('sg3',5,0,3,'sg3_q5')">水量が多い山間部</button><button class="choice-btn" id="ch_sg3_q5_1" onclick="pick4('sg3',5,1,3,'sg3_q5')">降水量が少ない高原</button><button class="choice-btn" id="ch_sg3_q5_2" onclick="pick4('sg3',5,2,3,'sg3_q5')">大都市の中心部</button><button class="choice-btn" id="ch_sg3_q5_3" onclick="pick4('sg3',5,3,3,'sg3_q5')">冷却水が得やすく、地盤が固い海岸近く</button></div>
+  <div class="fb-msg" id="fb_sg3_q5"></div>
+  <div class="msample" id="samp_sg3_q5">正解: 冷却水が得やすく、地盤が固い海岸近く　冷却水が大量に必要で、地盤が固い海岸近くに建てられます。</div>
+</div><div class="q-block" id="qblock_sg3_q6">
+  <h4>Q6. 発電の約6割を原子力でまかなっている国は？</h4>
+  <div class="choice-list" id="choices_sg3_q6"><button class="choice-btn" id="ch_sg3_q6_0" onclick="pick4('sg3',6,0,0,'sg3_q6')">フランス</button><button class="choice-btn" id="ch_sg3_q6_1" onclick="pick4('sg3',6,1,0,'sg3_q6')">カナダ</button><button class="choice-btn" id="ch_sg3_q6_2" onclick="pick4('sg3',6,2,0,'sg3_q6')">サウジアラビア</button><button class="choice-btn" id="ch_sg3_q6_3" onclick="pick4('sg3',6,3,0,'sg3_q6')">ブラジル</button></div>
+  <div class="fb-msg" id="fb_sg3_q6"></div>
+  <div class="msample" id="samp_sg3_q6">正解: フランス　フランスは資源が少なく、国が原子力発電を進めました。</div>
+</div><div class="q-block" id="qblock_sg3_q7">
+  <h4>Q7. 水力発電の割合が高い国は？</h4>
+  <div class="choice-list" id="choices_sg3_q7"><button class="choice-btn" id="ch_sg3_q7_0" onclick="pick4('sg3',7,0,0,'sg3_q7')">カナダ</button><button class="choice-btn" id="ch_sg3_q7_1" onclick="pick4('sg3',7,1,0,'sg3_q7')">日本</button><button class="choice-btn" id="ch_sg3_q7_2" onclick="pick4('sg3',7,2,0,'sg3_q7')">サウジアラビア</button><button class="choice-btn" id="ch_sg3_q7_3" onclick="pick4('sg3',7,3,0,'sg3_q7')">フランス</button></div>
+  <div class="fb-msg" id="fb_sg3_q7"></div>
+  <div class="msample" id="samp_sg3_q7">正解: カナダ　カナダは河川が多く、水力発電がさかんです。</div>
+</div><div class="q-block" id="qblock_sg3_q8">
+  <h4>Q8. 福島第一原発事故（2011年）のあと、日本の発電で高くなった割合は？</h4>
+  <div class="choice-list" id="choices_sg3_q8"><button class="choice-btn" id="ch_sg3_q8_0" onclick="pick4('sg3',8,0,1,'sg3_q8')">潮力発電</button><button class="choice-btn" id="ch_sg3_q8_1" onclick="pick4('sg3',8,1,1,'sg3_q8')">火力発電</button><button class="choice-btn" id="ch_sg3_q8_2" onclick="pick4('sg3',8,2,1,'sg3_q8')">水力発電</button><button class="choice-btn" id="ch_sg3_q8_3" onclick="pick4('sg3',8,3,1,'sg3_q8')">地熱発電</button></div>
+  <div class="fb-msg" id="fb_sg3_q8"></div>
+  <div class="msample" id="samp_sg3_q8">正解: 火力発電　原子力発電が減り、火力発電にたよる割合が高くなりました。</div>
+</div>
+      <div class="pass-banner" id="pass_sg3">🎉 この単元クリア！すばらしい！ 🎉</div>
+    </div>
+  </div>
+</div>
+
+</div><!-- /units -->
+
+<div class="bottom-nav">
+  <a class="nav-btn nav-back" href="geo_index.html">← 単元一覧に戻る</a>
+  <span class="nav-btn nav-disabled">次の単元へ（準備中）→</span>
+</div>
+<script>
+
+const miniState = {};
+const miniScore = {};
+const miniTotal = {};
+const miniDone = {};
+
+
+miniScore['sg1'] = 0; miniTotal['sg1'] = 8; miniDone['sg1'] = [false, false, false, false, false, false, false, false];
+miniScore['sg2'] = 0; miniTotal['sg2'] = 8; miniDone['sg2'] = [false, false, false, false, false, false, false, false];
+miniScore['sg3'] = 0; miniTotal['sg3'] = 8; miniDone['sg3'] = [false, false, false, false, false, false, false, false];
+
+// ============================================================
+// Toggle mini section
+// ============================================================
+function toggleMini(secId) {
+  const el = document.getElementById('mini_' + secId);
+  el.classList.toggle('open');
+}
+
+// ============================================================
+// Word bank: initialize
+// ============================================================
+function initMiniBank(secId, qNum, words, answers, freeGroups) {
+  const key = secId + '_q' + qNum;
+  miniState[key] = {
+    words: [...words],
+    answers: [...answers],
+    filled: new Array(answers.length).fill(null),
+    chipUsed: new Array(words.length).fill(false),
+    freeGroups: freeGroups || []
+  };
+  // Build chips in shuffled order
+  const container = document.getElementById('chips_' + key);
+  if (!container) return;
+  container.innerHTML = '';
+  const order = [...Array(words.length).keys()];
+  for (let i = order.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [order[i], order[j]] = [order[j], order[i]];
+  }
+  order.forEach(i => {
+    const btn = document.createElement('button');
+    btn.className = 'mchip';
+    btn.id = 'chip_' + key + '_' + i;
+    btn.textContent = words[i];
+    btn.onclick = () => fillMDZ(secId, qNum, i);
+    container.appendChild(btn);
+  });
+}
+
+// ============================================================
+// Fill blank
+// ============================================================
+function fillMDZ(secId, qNum, chipIdx) {
+  const key = secId + '_q' + qNum;
+  const st = miniState[key];
+  if (!st || st.chipUsed[chipIdx]) return;
+  // Find first empty blank
+  const emptyIdx = st.filled.findIndex(v => v === null);
+  if (emptyIdx < 0) return;
+  st.filled[emptyIdx] = chipIdx;
+  st.chipUsed[chipIdx] = true;
+  document.getElementById('chip_' + key + '_' + chipIdx).classList.add('used');
+  const mdz = document.getElementById('mdz_' + key + '_' + emptyIdx);
+  if (mdz) { mdz.textContent = st.words[chipIdx]; mdz.classList.add('filled'); }
+}
+
+// ============================================================
+// Return chip (click on filled blank)
+// ============================================================
+function returnChip(secId, qNum, blankIdx) {
+  const key = secId + '_q' + qNum;
+  const st = miniState[key];
+  if (!st || st.filled[blankIdx] === null) return;
+  const chipIdx = st.filled[blankIdx];
+  st.filled[blankIdx] = null;
+  st.chipUsed[chipIdx] = false;
+  document.getElementById('chip_' + key + '_' + chipIdx).classList.remove('used');
+  const mdz = document.getElementById('mdz_' + key + '_' + blankIdx);
+  if (mdz) { mdz.textContent = '\u00a0'; mdz.className = 'mdz'; }
+}
+
+// ============================================================
+// Check word bank answer
+// ============================================================
+function checkMiniBank(secId, qNum) {
+  const key = secId + '_q' + qNum;
+  const st = miniState[key];
+  if (!st) return;
+  // Pre-compute which blank indices belong to freeGroups and whether each group is satisfied
+  const freeBlankSet = new Set();
+  const freeBlankCorrect = {};
+  (st.freeGroups || []).forEach(group => {
+    const filledVals = group.map(bi => st.filled[bi] !== null ? st.words[st.filled[bi]].replace(/（.*?）/,'') : null);
+    const correctVals = group.map(bi => st.answers[bi].replace(/（.*?）/,'')).slice().sort();
+    const filledSorted = [...filledVals].sort();
+    const groupOK = filledVals.every(v => v !== null) && filledSorted.every((v,i) => v === correctVals[i]);
+    group.forEach(bi => { freeBlankSet.add(bi); freeBlankCorrect[bi] = groupOK; });
+  });
+
+  let allCorrect = true;
+  st.filled.forEach((chipIdx, bi) => {
+    const mdz = document.getElementById('mdz_' + key + '_' + bi);
+    if (!mdz) return;
+    if (chipIdx === null) { allCorrect = false; return; }
+    let isCorrect;
+    if (freeBlankSet.has(bi)) {
+      isCorrect = freeBlankCorrect[bi];
+    } else {
+      const word = st.words[chipIdx];
+      const correct = st.answers[bi];
+      isCorrect = (word === correct || word.replace(/（.*?）/,'') === correct.replace(/（.*?）/,''));
+    }
+    if (isCorrect) {
+      mdz.classList.remove('wrong'); mdz.classList.add('correct');
+    } else {
+      mdz.classList.remove('correct'); mdz.classList.add('wrong');
+      allCorrect = false;
+    }
+  });
+  const fb = document.getElementById('fb_' + key);
+  if (allCorrect) {
+    if (fb) fb.textContent = '✅ 正解！すばらしい！';
+    markPass(secId, qNum - 1);
+    flowerPetals();
+  } else {
+    if (fb) fb.textContent = '❌ もう一度確認しよう！';
+  }
+}
+
+// ============================================================
+// Show sample answer
+// ============================================================
+function showSample(secId, qNum) {
+  const key = secId + '_q' + qNum;
+  const el = document.getElementById('samp_' + key);
+  if (el) el.classList.toggle('show');
+}
+
+// ============================================================
+// 4-choice picker
+// ============================================================
+function pick4(secId, qNum, chosen, correct, qid) {
+  const btns = document.querySelectorAll('#choices_' + qid + ' .choice-btn');
+  btns.forEach(b => b.disabled = true);
+  const fb = document.getElementById('fb_' + qid);
+  if (chosen === correct) {
+    btns[chosen].classList.add('correct');
+    if (fb) fb.textContent = '✅ 正解！';
+    markPass(secId, qNum - 1);
+    flowerPetals();
+  } else {
+    btns[chosen].classList.add('wrong');
+    btns[correct].classList.add('correct');
+    if (fb) fb.textContent = '❌ 残念！正解は上の緑のボタンです。';
+    document.getElementById('samp_' + qid).classList.add('show');
+  }
+}
+
+// ============================================================
+// Mark pass & check unit completion
+// ============================================================
+function markPass(secId, qIdx) {
+  if (miniDone[secId][qIdx]) return;
+  miniDone[secId][qIdx] = true;
+  miniScore[secId]++;
+  const pip = document.getElementById('pip_' + secId + '_' + (qIdx + 1));
+  if (pip) pip.classList.add('pass');
+  const badge = document.getElementById('mini-badge-' + secId);
+  if (badge) badge.textContent = miniScore[secId] + ' / ' + miniTotal[secId];
+  if (miniScore[secId] >= miniTotal[secId]) {
+    const banner = document.getElementById('pass_' + secId);
+    if (banner) banner.classList.add('show');
+    fireConfetti();
+  }
+}
+
+// ============================================================
+// Flower petals animation (single question correct)
+// ============================================================
+function flowerPetals() {
+  const canvas = document.getElementById('confetti-canvas');
+  const ctx = canvas.getContext('2d');
+  canvas.width = window.innerWidth; canvas.height = window.innerHeight;
+  const petals = [];
+  const colors = ['#f472b6','#fb7185','#fbbf24','#34d399','#60a5fa','#a78bfa'];
+  for (let i = 0; i < 60; i++) {
+    petals.push({
+      x: Math.random() * canvas.width,
+      y: -20 - Math.random() * 200,
+      r: 4 + Math.random() * 6,
+      color: colors[Math.floor(Math.random() * colors.length)],
+      vx: (Math.random() - 0.5) * 3,
+      vy: 2 + Math.random() * 3,
+      rot: Math.random() * Math.PI * 2,
+      rotV: (Math.random() - 0.5) * 0.15
+    });
+  }
+  let frame = 0;
+  function draw() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    petals.forEach(p => {
+      ctx.save();
+      ctx.translate(p.x, p.y);
+      ctx.rotate(p.rot);
+      ctx.fillStyle = p.color;
+      ctx.beginPath();
+      ctx.ellipse(0, 0, p.r, p.r * 0.55, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+      p.x += p.vx; p.y += p.vy; p.rot += p.rotV;
+    });
+    frame++;
+    if (frame < 80) requestAnimationFrame(draw);
+    else ctx.clearRect(0, 0, canvas.width, canvas.height);
+  }
+  draw();
+}
+
+// ============================================================
+// Confetti (unit complete)
+// ============================================================
+function fireConfetti() {
+  const canvas = document.getElementById('confetti-canvas');
+  const ctx = canvas.getContext('2d');
+  canvas.width = window.innerWidth; canvas.height = window.innerHeight;
+  const pieces = [];
+  const colors = ['#f472b6','#fbbf24','#34d399','#60a5fa','#a78bfa','#fb7185','#fff'];
+  for (let i = 0; i < 150; i++) {
+    pieces.push({
+      x: Math.random() * canvas.width,
+      y: -20 - Math.random() * 300,
+      w: 8 + Math.random() * 10,
+      h: 4 + Math.random() * 6,
+      color: colors[Math.floor(Math.random() * colors.length)],
+      vx: (Math.random() - 0.5) * 5,
+      vy: 3 + Math.random() * 4,
+      rot: Math.random() * Math.PI * 2,
+      rotV: (Math.random() - 0.5) * 0.2
+    });
+  }
+  let frame2 = 0;
+  function draw2() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    pieces.forEach(p => {
+      ctx.save();
+      ctx.translate(p.x, p.y);
+      ctx.rotate(p.rot);
+      ctx.fillStyle = p.color;
+      ctx.fillRect(-p.w/2, -p.h/2, p.w, p.h);
+      ctx.restore();
+      p.x += p.vx; p.y += p.vy; p.rot += p.rotV;
+    });
+    frame2++;
+    if (frame2 < 140) requestAnimationFrame(draw2);
+    else ctx.clearRect(0, 0, canvas.width, canvas.height);
+  }
+  draw2();
+}
+
+
+
+// Initialize all word banks
+initMiniBank('sg1',1,["鉄鉱石", "石炭"],["鉄鉱石", "石炭"],[]);
+initMiniBank('sg1',2,["石油", "銅", "鉄鉱石"],["石油", "銅", "鉄鉱石"],[]);
+initMiniBank('sg2',1,["中東", "オーストラリア"],["中東", "オーストラリア"],[]);
+initMiniBank('sg2',2,["アラブ首長国連邦", "オーストラリア"],["アラブ首長国連邦", "オーストラリア"],[]);
+initMiniBank('sg3',1,["臨海部", "山間部"],["臨海部", "山間部"],[]);
+initMiniBank('sg3',2,["再生可能", "火力"],["再生可能", "火力"],[]);
+</script>
+</body></html>

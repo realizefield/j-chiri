@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>中学地理　日本の農業・林業・水産業</title>
+<style>
+:root{
+  --pri:#16a34a;--pri-d:#14532d;--pri-l:#bbf7d0;
+  --pink:#db2777;--pink-d:#9d174d;--pink-bg:#fce7f3;
+  --gray:#6b7280;--light:#f0fdf4;--card:#fff;
+  --radius:14px;--shadow:0 4px 18px rgba(0,0,0,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{background:#f0fdf4;font-family:'Helvetica Neue',Arial,'Hiragino Sans',sans-serif;color:#1e293b;}
+header{background:linear-gradient(135deg,var(--pri-d),var(--pri));color:#fff;text-align:center;padding:28px 20px 22px;}
+header h1{font-size:clamp(1.3rem,4vw,2rem);font-weight:900;letter-spacing:.04em;}
+header p{margin-top:6px;font-size:.93rem;opacity:.88;}
+.units{max-width:860px;margin:30px auto;padding:0 16px;}
+.unit-card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);margin-bottom:32px;overflow:hidden;}
+.unit-header{background:linear-gradient(90deg,var(--pri-d),var(--pri));color:#fff;padding:14px 22px;display:flex;align-items:center;gap:12px;}
+.unit-num{background:#fff;color:var(--pri-d);font-weight:900;font-size:1.1rem;border-radius:50%;width:36px;height:36px;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.unit-header h2{font-size:1.1rem;font-weight:800;}
+.unit-body{padding:22px;}
+.exp-img{margin:14px 0;}
+.exp-text{line-height:1.95;font-size:.97rem;margin:10px 0;}
+.exp-text p{margin-bottom:.85em;}
+.exp-text h3{font-size:.97rem;color:var(--pri-d);margin:1em 0 .5em;border-left:3px solid var(--pri);padding-left:8px;font-weight:800;}
+.pt-box{background:#dcfce7;border-left:4px solid #16a34a;border-radius:0 8px 8px 0;padding:11px 15px;margin:10px 0;font-size:.91rem;line-height:1.8;}
+.warn-box{background:#fee2e2;border-left:4px solid #dc2626;border-radius:0 8px 8px 0;padding:11px 15px;margin:10px 0;font-size:.91rem;line-height:1.8;}
+.memo-box{background:#f0fdf4;border-left:4px solid #16a34a;border-radius:0 8px 8px 0;padding:11px 15px;margin:10px 0;font-size:.88rem;line-height:1.8;}
+.amber-box{background:#fef3c7;border-left:4px solid #b45309;border-radius:0 8px 8px 0;padding:11px 15px;margin:10px 0;font-size:.91rem;line-height:1.8;}
+.info-box{background:#f0fdff;border-left:4px solid #0e7490;border-radius:0 8px 8px 0;padding:11px 15px;margin:10px 0;font-size:.91rem;line-height:1.8;}
+.eq-box{background:#f8fafc;border:1.5px solid #e2e8f0;border-radius:10px;padding:14px;margin:10px 0;text-align:center;}
+.eq-box .eq{font-size:1rem;font-weight:800;color:var(--pri-d);letter-spacing:.03em;}
+.exp-tbl{width:100%;border-collapse:collapse;font-size:.85rem;margin:10px 0;}
+.exp-tbl th{background:var(--pri);color:#fff;padding:8px 10px;text-align:left;}
+.exp-tbl td{padding:8px 10px;border-bottom:1px solid #e5e7eb;vertical-align:top;line-height:1.65;}
+.exp-tbl tr:nth-child(even) td{background:#f9fafb;}
+.exp-tbl .nc{font-weight:700;white-space:nowrap;}
+.badge-p{background:#dcfce7;color:#14532d;border:1px solid #bbf7d0;font-size:.68rem;font-weight:700;padding:1px 7px;border-radius:10px;display:inline-block;margin-left:4px;}
+.kw-list{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 16px;}
+.kw{background:var(--pri-l);color:var(--pri-d);border-radius:20px;padding:4px 14px;font-size:.88rem;font-weight:700;}
+/* mini-test toggle */
+.mini-btn{display:flex;align-items:center;gap:8px;cursor:pointer;user-select:none;background:var(--pink-bg);border:2.5px solid var(--pink);color:var(--pink-d);font-size:.97rem;font-weight:800;padding:10px 22px;border-radius:40px;margin:14px 0 0;transition:.2s;}
+.mini-btn:hover{background:var(--pink);color:#fff;}
+.mini-section{display:none;margin-top:16px;background:#fdf2f8;border:2px solid #f9a8d4;border-radius:12px;padding:18px;}
+.mini-section.open{display:block;}
+.q-block{margin-bottom:22px;}
+.q-block h4{font-size:.98rem;font-weight:800;color:var(--pri-d);margin-bottom:10px;}
+/* Word bank chips */
+.mchips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0;}
+.mchip{background:#fff;border:2.5px solid var(--pink);color:var(--pink-d);border-radius:20px;padding:5px 16px;font-size:.93rem;font-weight:700;cursor:pointer;transition:.18s;}
+.mchip:hover{background:var(--pink);color:#fff;}
+.mchip.used{opacity:.35;pointer-events:none;}
+/* Blanks */
+.mdz-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:8px 0;}
+.mdz{display:inline-flex;align-items:center;justify-content:center;min-width:80px;height:36px;border:2.5px dashed var(--pink);border-radius:8px;padding:0 10px;font-size:.93rem;font-weight:700;cursor:pointer;color:var(--pink-d);transition:.18s;background:#fff;}
+.mdz.filled{border-style:solid;background:#fce7f3;}
+.mdz.correct{border-color:#16a34a;background:#dcfce7;color:#166534;}
+.mdz.wrong{border-color:#dc2626;background:#fee2e2;color:#991b1b;}
+.mdz-label{font-size:.9rem;color:#374151;}
+/* 4択 */
+.choice-list{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0;}
+@media(max-width:480px){.choice-list{grid-template-columns:1fr;}}
+.choice-btn{padding:10px 14px;border:2.5px solid #d1d5db;border-radius:10px;background:#fff;font-size:.93rem;cursor:pointer;text-align:left;transition:.18s;}
+.choice-btn:hover{border-color:var(--pri);background:var(--pri-l);}
+.choice-btn.correct{border-color:#16a34a;background:#dcfce7;color:#166534;font-weight:700;}
+.choice-btn.wrong{border-color:#dc2626;background:#fee2e2;color:#991b1b;}
+.choice-btn:disabled{cursor:default;}
+/* Check / Sample buttons */
+.btn-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;}
+.check-btn{background:var(--pri);color:#fff;border:none;border-radius:22px;padding:8px 22px;font-size:.93rem;font-weight:700;cursor:pointer;transition:.18s;}
+.check-btn:hover{background:var(--pri-d);}
+.sample-btn{background:#fff;color:var(--gray);border:2px solid #d1d5db;border-radius:22px;padding:8px 22px;font-size:.93rem;font-weight:700;cursor:pointer;transition:.18s;}
+.sample-btn:hover{background:#f3f4f6;}
+.msample{display:none;background:#fef9c3;border:1.5px solid #fbbf24;border-radius:8px;padding:8px 14px;font-size:.9rem;margin-top:8px;}
+.msample.show{display:block;}
+.fb-msg{font-size:.9rem;margin-top:6px;font-weight:600;}
+/* Score pips */
+.mini-score-row{display:flex;gap:6px;align-items:center;margin-bottom:10px;}
+.mini-score-pip{width:14px;height:14px;border-radius:50%;background:#e5e7eb;border:2px solid #d1d5db;transition:.3s;}
+.mini-score-pip.pass{background:#16a34a;border-color:#166534;}
+/* Pass banner */
+.pass-banner{display:none;background:linear-gradient(90deg,#166534,#16a34a);color:#fff;text-align:center;padding:16px;border-radius:10px;margin-top:16px;font-size:1.1rem;font-weight:900;}
+.pass-banner.show{display:block;}
+canvas#confetti-canvas{position:fixed;top:0;left:0;pointer-events:none;width:100%;height:100%;z-index:9999;}
+
+header{position:relative;}
+.back-link{display:inline-flex;align-items:center;gap:5px;background:rgba(255,255,255,.15);color:#fff;border:1.5px solid rgba(255,255,255,.55);border-radius:20px;padding:5px 14px;font-size:.78rem;font-weight:700;text-decoration:none;margin-bottom:10px;transition:.18s;}
+.back-link:hover{background:rgba(255,255,255,.32);}
+
+.bottom-nav{max-width:860px;margin:28px auto 10px;padding:0 16px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap;}
+.nav-btn{display:inline-flex;align-items:center;gap:6px;border-radius:24px;padding:11px 24px;font-size:.92rem;font-weight:700;text-decoration:none;transition:.18s;border:2px solid var(--pri);}
+.nav-btn.nav-back{background:#fff;color:var(--pri-d);}
+.nav-btn.nav-back:hover{background:var(--pri-l);}
+.nav-btn.nav-next{background:var(--pri);color:#fff;}
+.nav-btn.nav-next:hover{background:var(--pri-d);}
+.nav-btn.nav-disabled{background:#f1f5f9;color:#94a3b8;border-color:#e2e8f0;cursor:default;pointer-events:none;}
+
+
+.q-img{width:100%;max-width:100%;display:block;margin:0 0 12px;border-radius:10px;border:1px solid #e5e7eb;}
+
+</style>
+</head>
+<body>
+<canvas id="confetti-canvas"></canvas>
+<header>
+  <div style="text-align:left;"><a class="back-link" href="geo_index.html">← 単元一覧に戻る</a></div>
+  <h1>日本の農業・林業・水産業</h1>
+  <p>中学地理　地図で確認・ミニテストで実力チェック</p>
+</header>
+<div class="units">
+
+<div class="unit-card" id="card_ns1">
+  <div class="unit-header">
+    <div class="unit-num">1</div>
+    <h2>世界の主な穀物生産</h2>
+  </div>
+  <div class="unit-body">
+    <div class="exp-img"><img  src="img/no_grain_ans.png" style="width:100%;border-radius:10px;" onerror="this.outerHTML='<div style=&quot;padding:22px;border:2px dashed #86efac;border-radius:10px;text-align:center;color:#166534;font-size:.85rem;&quot;>🖼 図は準備中です（img/no_grain_ans.png）</div>'"><div style="font-size:.8rem;color:var(--gray);text-align:center;margin-top:4px;">米・小麦・とうもろこしの国別生産割合</div></div>
+    <div class="exp-text"><p>世界の三大穀物は、<b>米・小麦・とうもろこし</b>です。</p><p><b>米</b>は、アジアのモンスーン地域でさかんで、中国が約27％、インドが約25％を生産します。バングラデシュ・インドネシア・ベトナム・タイなど、東南アジアや南アジアの国が目立ちます。</p><p><b>小麦</b>は、中国・インド・ロシア・アメリカ・フランス・カナダ・オーストラリアなど、広い地域で栽培されます。<b>とうもろこし</b>は、アメリカが最大で、中国・ブラジルが続きます。主食にするほか、家畜の<b>飼料</b>にも使われます。メキシコの人々の主食はとうもろこしです。</p><div class="pt-box"><b>米</b>＝アジア（中国・インド）／<b>小麦</b>＝中国・インド・ロシア・アメリカなど<br><b>とうもろこし</b>＝アメリカ・中国・ブラジル、飼料にも使う／メキシコの主食</div></div>
+    <div class="kw-list"></div>
+    <button class="mini-btn" onclick="toggleMini('ns1')">
+      🧪 ミニテストに挑戦！
+      <span id="mini-badge-ns1" style="background:#fff;color:var(--pink-d);border-radius:12px;padding:2px 10px;font-size:.82rem;margin-left:8px;">0 / 8</span>
+    </button>
+    <div class="mini-section" id="mini_ns1">
+      <div class="mini-score-row" id="pips_ns1"><div class="mini-score-pip" id="pip_ns1_1"></div><div class="mini-score-pip" id="pip_ns1_2"></div><div class="mini-score-pip" id="pip_ns1_3"></div><div class="mini-score-pip" id="pip_ns1_4"></div><div class="mini-score-pip" id="pip_ns1_5"></div><div class="mini-score-pip" id="pip_ns1_6"></div><div class="mini-score-pip" id="pip_ns1_7"></div><div class="mini-score-pip" id="pip_ns1_8"></div></div>
+<div class="q-block" id="qblock_ns1_q1">
+  <h4>Q1. 米の生産は[①]が最も多く、とうもろこしの生産は[②]が最も多い。</h4>
+  <div class="mchips" id="chips_ns1_q1"></div>
+  <div class="mdz-row"><span class="mdz-label">①</span><span class="mdz" id="mdz_ns1_q1_0" onclick="returnChip('ns1',1,0)">&nbsp;</span> <span class="mdz-label">②</span><span class="mdz" id="mdz_ns1_q1_1" onclick="returnChip('ns1',1,1)">&nbsp;</span></div>
+  <div class="btn-row">
+    <button class="check-btn" onclick="checkMiniBank('ns1',1)">✔ 答え合わせ</button>
+    <button class="sample-btn" onclick="showSample('ns1',1)">💡 答えを見る</button>
+  </div>
+  <div class="fb-msg" id="fb_ns1_q1"></div>
+  <div class="msample" id="samp_ns1_q1">答え: ①=中国 / ②=アメリカ</div>
+</div><div class="q-block" id="qblock_ns1_q2">
+  <h4>Q2. 米は[①]のモンスーン地域でさかんで、とうもろこしは主食のほか家畜の[②]にも使われる。</h4>
+  <div class="mchips" id="chips_ns1_q2"></div>
+  <div class="mdz-row"><span class="mdz-label">①</span><span class="mdz" id="mdz_ns1_q2_0" onclick="returnChip('ns1',2,0)">&nbsp;</span> <span class="mdz-label">②</span><span class="mdz" id="mdz_ns1_q2_1" onclick="returnChip('ns1',2,1)">&nbsp;</span></div>
+  <div class="btn-row">
+    <button class="check-btn" onclick="checkMiniBank('ns1',2)">✔ 答え合わせ</button>
+    <button class="sample-btn" onclick="showSample('ns1',2)">💡 答えを見る</button>
+  </div>
+  <div class="fb-msg" id="fb_ns1_q2"></div>
+  <div class="msample" id="samp_ns1_q2">答え: ①=アジア / ②=飼料</div>
+</div><div class="q-block" id="qblock_ns1_q3">
+  <h4>Q3. 世界の三大穀物の組み合わせとして、正しいものは？</h4>
+  <div class="choice-list" id="choices_ns1_q3"><button class="choice-btn" id="ch_ns1_q3_0" onclick="pick4('ns1',3,0,2,'ns1_q3')">米・コーヒー・カカオ</button><button class="choice-btn" id="ch_ns1_q3_1" onclick="pick4('ns1',3,1,2,'ns1_q3')">米・大豆・じゃがいも</button><button class="choice-btn" id="ch_ns1_q3_2" onclick="pick4('ns1',3,2,2,'ns1_q3')">米・小麦・とうもろこし</button><button class="choice-btn" id="ch_ns1_q3_3" onclick="pick4('ns1',3,3,2,'ns1_q3')">小麦・綿花・茶</button></div>
+  <div class="fb-msg" id="fb_ns1_q3"></div>
+  <div class="msample" id="samp_ns1_q3">正解: 米・小麦・とうもろこし　米・小麦・とうもろこしが三大穀物です。</div>
+</div><div class="q-block" id="qblock_ns1_q4">
+  <h4>Q4. 米の生産が世界で最も多い国は？</h4>
+  <div class="choice-list" id="choices_ns1_q4"><button class="choice-btn" id="ch_ns1_q4_0" onclick="pick4('ns1',4,0,3,'ns1_q4')">アメリカ</button><button class="choice-btn" id="ch_ns1_q4_1" onclick="pick4('ns1',4,1,3,'ns1_q4')">フランス</button><button class="choice-btn" id="ch_ns1_q4_2" onclick="pick4('ns1',4,2,3,'ns1_q4')">ブラジル</button><button class="choice-btn" id="ch_ns1_q4_3" onclick="pick4('ns1',4,3,3,'ns1_q4')">中国</button></div>
+  <div class="fb-msg" id="fb_ns1_q4"></div>
+  <div class="msample" id="samp_ns1_q4">正解: 中国　中国が約27％で1位、インドが約25％で2位です。</div>
+</div><div class="q-block" id="qblock_ns1_q5">
+  <h4>Q5. バングラデシュ・ベトナム・タイで多く生産されるのは？</h4>
+  <div class="choice-list" id="choices_ns1_q5"><button class="choice-btn" id="ch_ns1_q5_0" onclick="pick4('ns1',5,0,1,'ns1_q5')">小麦</button><button class="choice-btn" id="ch_ns1_q5_1" onclick="pick4('ns1',5,1,1,'ns1_q5')">米</button><button class="choice-btn" id="ch_ns1_q5_2" onclick="pick4('ns1',5,2,1,'ns1_q5')">綿花</button><button class="choice-btn" id="ch_ns1_q5_3" onclick="pick4('ns1',5,3,1,'ns1_q5')">とうもろこし</button></div>
+  <div class="fb-msg" id="fb_ns1_q5"></div>
+  <div class="msample" id="samp_ns1_q5">正解: 米　アジアのモンスーン地域では米づくりがさかんです。</div>
+</div><div class="q-block" id="qblock_ns1_q6">
+  <h4>Q6. とうもろこしの生産が世界で最も多い国は？</h4>
+  <div class="choice-list" id="choices_ns1_q6"><button class="choice-btn" id="ch_ns1_q6_0" onclick="pick4('ns1',6,0,2,'ns1_q6')">ロシア</button><button class="choice-btn" id="ch_ns1_q6_1" onclick="pick4('ns1',6,1,2,'ns1_q6')">インド</button><button class="choice-btn" id="ch_ns1_q6_2" onclick="pick4('ns1',6,2,2,'ns1_q6')">アメリカ</button><button class="choice-btn" id="ch_ns1_q6_3" onclick="pick4('ns1',6,3,2,'ns1_q6')">中国</button></div>
+  <div class="fb-msg" id="fb_ns1_q6"></div>
+  <div class="msample" id="samp_ns1_q6">正解: アメリカ　アメリカが最大で、中国・ブラジルが続きます。</div>
+</div><div class="q-block" id="qblock_ns1_q7">
+  <h4>Q7. メキシコの人々の主食は？</h4>
+  <div class="choice-list" id="choices_ns1_q7"><button class="choice-btn" id="ch_ns1_q7_0" onclick="pick4('ns1',7,0,1,'ns1_q7')">小麦</button><button class="choice-btn" id="ch_ns1_q7_1" onclick="pick4('ns1',7,1,1,'ns1_q7')">とうもろこし</button><button class="choice-btn" id="ch_ns1_q7_2" onclick="pick4('ns1',7,2,1,'ns1_q7')">米</button><button class="choice-btn" id="ch_ns1_q7_3" onclick="pick4('ns1',7,3,1,'ns1_q7')">いも類</button></div>
+  <div class="fb-msg" id="fb_ns1_q7"></div>
+  <div class="msample" id="samp_ns1_q7">正解: とうもろこし　メキシコではとうもろこしが主食です。</div>
+</div><div class="q-block" id="qblock_ns1_q8">
+  <h4>Q8. 小麦の生産量が多い国の組み合わせとして、正しいものは？</h4>
+  <div class="choice-list" id="choices_ns1_q8"><button class="choice-btn" id="ch_ns1_q8_0" onclick="pick4('ns1',8,0,2,'ns1_q8')">日本・韓国</button><button class="choice-btn" id="ch_ns1_q8_1" onclick="pick4('ns1',8,1,2,'ns1_q8')">ブラジル・ペルー</button><button class="choice-btn" id="ch_ns1_q8_2" onclick="pick4('ns1',8,2,2,'ns1_q8')">中国・インド・ロシア</button><button class="choice-btn" id="ch_ns1_q8_3" onclick="pick4('ns1',8,3,2,'ns1_q8')">サウジアラビア・チリ</button></div>
+  <div class="fb-msg" id="fb_ns1_q8"></div>
+  <div class="msample" id="samp_ns1_q8">正解: 中国・インド・ロシア　小麦は中国・インド・ロシアなどで多く生産されます。</div>
+</div>
+      <div class="pass-banner" id="pass_ns1">🎉 この単元クリア！すばらしい！ 🎉</div>
+    </div>
+  </div>
+</div>
+
+<div class="unit-card" id="card_ns2">
+  <div class="unit-header">
+    <div class="unit-num">2</div>
+    <h2>日本の農業</h2>
+  </div>
+  <div class="unit-body">
+    <div class="exp-img"><img  src="img/no_map_ans.png" style="width:100%;border-radius:10px;" onerror="this.outerHTML='<div style=&quot;padding:22px;border:2px dashed #86efac;border-radius:10px;text-align:center;color:#166534;font-size:.85rem;&quot;>🖼 図は準備中です（img/no_map_ans.png）</div>'"><div style="font-size:.8rem;color:var(--gray);text-align:center;margin-top:4px;">日本の主な農産物の産地</div></div>
+    <div class="exp-text"><p>日本には、農業のほかに会社づとめなどもする<b>兼業農家</b>が多くあります。大都市の周辺では、新鮮な野菜や花などをつくる<b>近郊農業</b>がさかんです。</p><p>暖かい気候とビニールハウスを使って野菜の出荷を早める栽培を<b>促成栽培</b>といい、<b>宮崎平野・高知平野</b>（ピーマン・なす・きゅうり）などでさかんです。反対に、夏でもすずしい高地で、キャベツやレタスの出荷をおくらせる栽培を<b>抑制栽培</b>といい、群馬県の<b>嬬恋村</b>のキャベツが有名です。このような農業を<b>高冷地農業</b>といいます。</p><p>北海道の<b>根釧台地</b>は火山灰地で<b>酪農</b>、<b>十勝平野</b>は大規模な畑作、青森の<b>津軽平野</b>はりんごです。熊本の<b>八代平野</b>はいぐさ、<b>シラス台地</b>の鹿児島では茶やさつまいもなどが栽培されます。近年、貿易の自由化がすすみ、食料自給率は<b>38％</b>（カロリーベース、令和6年度）まで低下し、外国との貿易摩擦も生じています。</p><div class="pt-box"><b>近郊農業</b>＝大都市周辺／<b>促成栽培</b>＝宮崎・高知／<b>抑制栽培</b>＝嬬恋村のキャベツ／<b>高冷地農業</b><br><b>根釧台地</b>＝火山灰地の酪農／<b>食料自給率</b>＝38％／<b>貿易摩擦</b></div></div>
+    <div class="kw-list"></div>
+    <button class="mini-btn" onclick="toggleMini('ns2')">
+      🧪 ミニテストに挑戦！
+      <span id="mini-badge-ns2" style="background:#fff;color:var(--pink-d);border-radius:12px;padding:2px 10px;font-size:.82rem;margin-left:8px;">0 / 8</span>
+    </button>
+    <div class="mini-section" id="mini_ns2">
+      <div class="mini-score-row" id="pips_ns2"><div class="mini-score-pip" id="pip_ns2_1"></div><div class="mini-score-pip" id="pip_ns2_2"></div><div class="mini-score-pip" id="pip_ns2_3"></div><div class="mini-score-pip" id="pip_ns2_4"></div><div class="mini-score-pip" id="pip_ns2_5"></div><div class="mini-score-pip" id="pip_ns2_6"></div><div class="mini-score-pip" id="pip_ns2_7"></div><div class="mini-score-pip" id="pip_ns2_8"></div></div>
+<div class="q-block" id="qblock_ns2_q1">
+  <h4>Q1. 野菜の出荷を早める栽培を[①]栽培、出荷をおくらせる栽培を[②]栽培という。</h4>
+  <div class="mchips" id="chips_ns2_q1"></div>
+  <div class="mdz-row"><span class="mdz-label">①</span><span class="mdz" id="mdz_ns2_q1_0" onclick="returnChip('ns2',1,0)">&nbsp;</span> <span class="mdz-label">②</span><span class="mdz" id="mdz_ns2_q1_1" onclick="returnChip('ns2',1,1)">&nbsp;</span></div>
+  <div class="btn-row">
+    <button class="check-btn" onclick="checkMiniBank('ns2',1)">✔ 答え合わせ</button>
+    <button class="sample-btn" onclick="showSample('ns2',1)">💡 答えを見る</button>
+  </div>
+  <div class="fb-msg" id="fb_ns2_q1"></div>
+  <div class="msample" id="samp_ns2_q1">答え: ①=促成 / ②=抑制</div>
+</div><div class="q-block" id="qblock_ns2_q2">
+  <h4>Q2. 大都市の周辺で行う農業を[①]農業といい、すずしい高地で行う農業を[②]農業という。</h4>
+  <div class="mchips" id="chips_ns2_q2"></div>
+  <div class="mdz-row"><span class="mdz-label">①</span><span class="mdz" id="mdz_ns2_q2_0" onclick="returnChip('ns2',2,0)">&nbsp;</span> <span class="mdz-label">②</span><span class="mdz" id="mdz_ns2_q2_1" onclick="returnChip('ns2',2,1)">&nbsp;</span></div>
+  <div class="btn-row">
+    <button class="check-btn" onclick="checkMiniBank('ns2',2)">✔ 答え合わせ</button>
+    <button class="sample-btn" onclick="showSample('ns2',2)">💡 答えを見る</button>
+  </div>
+  <div class="fb-msg" id="fb_ns2_q2"></div>
+  <div class="msample" id="samp_ns2_q2">答え: ①=近郊 / ②=高冷地</div>
+</div><div class="q-block" id="qblock_ns2_q3">
+  <h4>Q3. 宮崎平野や高知平野でさかんな、ピーマンやなすの栽培方法は？</h4>
+  <div class="choice-list" id="choices_ns2_q3"><button class="choice-btn" id="ch_ns2_q3_0" onclick="pick4('ns2',3,0,3,'ns2_q3')">抑制栽培</button><button class="choice-btn" id="ch_ns2_q3_1" onclick="pick4('ns2',3,1,3,'ns2_q3')">輪作</button><button class="choice-btn" id="ch_ns2_q3_2" onclick="pick4('ns2',3,2,3,'ns2_q3')">二期作</button><button class="choice-btn" id="ch_ns2_q3_3" onclick="pick4('ns2',3,3,3,'ns2_q3')">促成栽培</button></div>
+  <div class="fb-msg" id="fb_ns2_q3"></div>
+  <div class="msample" id="samp_ns2_q3">正解: 促成栽培　ビニールハウスなどで出荷を早める促成栽培です。</div>
+</div><div class="q-block" id="qblock_ns2_q4">
+  <h4>Q4. 群馬県の嬬恋村で、夏にさかんに栽培される野菜は？</h4>
+  <div class="choice-list" id="choices_ns2_q4"><button class="choice-btn" id="ch_ns2_q4_0" onclick="pick4('ns2',4,0,1,'ns2_q4')">みかん</button><button class="choice-btn" id="ch_ns2_q4_1" onclick="pick4('ns2',4,1,1,'ns2_q4')">キャベツ</button><button class="choice-btn" id="ch_ns2_q4_2" onclick="pick4('ns2',4,2,1,'ns2_q4')">なす</button><button class="choice-btn" id="ch_ns2_q4_3" onclick="pick4('ns2',4,3,1,'ns2_q4')">ピーマン</button></div>
+  <div class="fb-msg" id="fb_ns2_q4"></div>
+  <div class="msample" id="samp_ns2_q4">正解: キャベツ　すずしい気候を生かした抑制栽培のキャベツです。</div>
+</div><div class="q-block" id="qblock_ns2_q5">
+  <h4>Q5. 北海道の根釧台地でさかんな農業は？</h4>
+  <div class="choice-list" id="choices_ns2_q5"><button class="choice-btn" id="ch_ns2_q5_0" onclick="pick4('ns2',5,0,2,'ns2_q5')">稲作</button><button class="choice-btn" id="ch_ns2_q5_1" onclick="pick4('ns2',5,1,2,'ns2_q5')">果樹栽培</button><button class="choice-btn" id="ch_ns2_q5_2" onclick="pick4('ns2',5,2,2,'ns2_q5')">酪農</button><button class="choice-btn" id="ch_ns2_q5_3" onclick="pick4('ns2',5,3,2,'ns2_q5')">いぐさの栽培</button></div>
+  <div class="fb-msg" id="fb_ns2_q5"></div>
+  <div class="msample" id="samp_ns2_q5">正解: 酪農　火山灰地のため、酪農がさかんです。</div>
+</div><div class="q-block" id="qblock_ns2_q6">
+  <h4>Q6. 日本の食料自給率（カロリーベース、令和6年度）は、およそ何％ですか。</h4>
+  <div class="choice-list" id="choices_ns2_q6"><button class="choice-btn" id="ch_ns2_q6_0" onclick="pick4('ns2',6,0,3,'ns2_q6')">60％</button><button class="choice-btn" id="ch_ns2_q6_1" onclick="pick4('ns2',6,1,3,'ns2_q6')">100％</button><button class="choice-btn" id="ch_ns2_q6_2" onclick="pick4('ns2',6,2,3,'ns2_q6')">80％</button><button class="choice-btn" id="ch_ns2_q6_3" onclick="pick4('ns2',6,3,3,'ns2_q6')">38％</button></div>
+  <div class="fb-msg" id="fb_ns2_q6"></div>
+  <div class="msample" id="samp_ns2_q6">正解: 38％　約38％で、多くを輸入にたよっています。</div>
+</div><div class="q-block" id="qblock_ns2_q7">
+  <h4>Q7. 農産物の輸入がふえて、外国との間で生じる問題を何といいますか。</h4>
+  <div class="choice-list" id="choices_ns2_q7"><button class="choice-btn" id="ch_ns2_q7_0" onclick="pick4('ns2',7,0,1,'ns2_q7')">ドーナツ化現象</button><button class="choice-btn" id="ch_ns2_q7_1" onclick="pick4('ns2',7,1,1,'ns2_q7')">貿易摩擦</button><button class="choice-btn" id="ch_ns2_q7_2" onclick="pick4('ns2',7,2,1,'ns2_q7')">産業の空洞化</button><button class="choice-btn" id="ch_ns2_q7_3" onclick="pick4('ns2',7,3,1,'ns2_q7')">過疎</button></div>
+  <div class="fb-msg" id="fb_ns2_q7"></div>
+  <div class="msample" id="samp_ns2_q7">正解: 貿易摩擦　貿易摩擦です。</div>
+</div><div class="q-block" id="qblock_ns2_q8">
+  <h4>Q8. 熊本県の八代平野が日本一の生産地として有名な作物は？</h4>
+  <div class="choice-list" id="choices_ns2_q8"><button class="choice-btn" id="ch_ns2_q8_0" onclick="pick4('ns2',8,0,3,'ns2_q8')">さくらんぼ</button><button class="choice-btn" id="ch_ns2_q8_1" onclick="pick4('ns2',8,1,3,'ns2_q8')">りんご</button><button class="choice-btn" id="ch_ns2_q8_2" onclick="pick4('ns2',8,2,3,'ns2_q8')">茶</button><button class="choice-btn" id="ch_ns2_q8_3" onclick="pick4('ns2',8,3,3,'ns2_q8')">いぐさ</button></div>
+  <div class="fb-msg" id="fb_ns2_q8"></div>
+  <div class="msample" id="samp_ns2_q8">正解: いぐさ　畳表の原料となるいぐさです。</div>
+</div>
+      <div class="pass-banner" id="pass_ns2">🎉 この単元クリア！すばらしい！ 🎉</div>
+    </div>
+  </div>
+</div>
+
+<div class="unit-card" id="card_ns3">
+  <div class="unit-header">
+    <div class="unit-num">3</div>
+    <h2>日本の水産業</h2>
+  </div>
+  <div class="unit-body">
+    <div class="exp-img"><img  src="img/no_gyogyo_ans.png" style="width:100%;border-radius:10px;" onerror="this.outerHTML='<div style=&quot;padding:22px;border:2px dashed #86efac;border-radius:10px;text-align:center;color:#166534;font-size:.85rem;&quot;>🖼 図は準備中です（img/no_gyogyo_ans.png）</div>'"><div style="font-size:.8rem;color:var(--gray);text-align:center;margin-top:4px;">漁業の種類別生産量の移り変わり</div></div>
+    <div class="exp-text"><p>日本列島の周辺には、深さ約200mまでの傾斜がゆるやかな海底である<b>大陸だな</b>が発達し、日本海流（黒潮）・千島海流（親潮）などの暖流と寒流がぶつかる<b>潮目（潮境）</b>もあり、好漁場となっています。</p><p>漁業は、遠い海で数十日から数か月の漁をする<b>遠洋漁業</b>、日帰りから2〜3日の<b>沖合漁業</b>、すぐ目の前の海での<b>沿岸漁業</b>、いけすなどで魚を育てる<b>養殖業</b>に分けられます。</p><p>遠洋漁業・沖合漁業は、1980年代後半をピークに減りました。遠洋漁業は、1973年の<b>オイルショック</b>以降の燃料費の高騰や、1970年代に各国が<b>排他的経済水域</b>（200海里）を設定したことで漁場が減りました。沖合漁業は、乱獲や水質汚染などで<b>マイワシ</b>が減ったことが原因です。そこで、<b>養殖業</b>や稚魚を放流する<b>栽培漁業</b>に力が入れられています。</p><div class="pt-box"><b>大陸だな</b>＝深さ約200mまでの浅い海底／<b>潮目</b>＝暖流と寒流がぶつかる好漁場<br>遠洋・沖合・沿岸・養殖／遠洋漁業の減少＝<b>オイルショック</b>と<b>排他的経済水域</b></div></div>
+    <div class="kw-list"></div>
+    <button class="mini-btn" onclick="toggleMini('ns3')">
+      🧪 ミニテストに挑戦！
+      <span id="mini-badge-ns3" style="background:#fff;color:var(--pink-d);border-radius:12px;padding:2px 10px;font-size:.82rem;margin-left:8px;">0 / 8</span>
+    </button>
+    <div class="mini-section" id="mini_ns3">
+      <div class="mini-score-row" id="pips_ns3"><div class="mini-score-pip" id="pip_ns3_1"></div><div class="mini-score-pip" id="pip_ns3_2"></div><div class="mini-score-pip" id="pip_ns3_3"></div><div class="mini-score-pip" id="pip_ns3_4"></div><div class="mini-score-pip" id="pip_ns3_5"></div><div class="mini-score-pip" id="pip_ns3_6"></div><div class="mini-score-pip" id="pip_ns3_7"></div><div class="mini-score-pip" id="pip_ns3_8"></div></div>
+<div class="q-block" id="qblock_ns3_q1">
+  <h4>Q1. 深さ約200mまでの浅い海底を[①]といい、暖流と寒流がぶつかるところを[②]という。</h4>
+  <div class="mchips" id="chips_ns3_q1"></div>
+  <div class="mdz-row"><span class="mdz-label">①</span><span class="mdz" id="mdz_ns3_q1_0" onclick="returnChip('ns3',1,0)">&nbsp;</span> <span class="mdz-label">②</span><span class="mdz" id="mdz_ns3_q1_1" onclick="returnChip('ns3',1,1)">&nbsp;</span></div>
+  <div class="btn-row">
+    <button class="check-btn" onclick="checkMiniBank('ns3',1)">✔ 答え合わせ</button>
+    <button class="sample-btn" onclick="showSample('ns3',1)">💡 答えを見る</button>
+  </div>
+  <div class="fb-msg" id="fb_ns3_q1"></div>
+  <div class="msample" id="samp_ns3_q1">答え: ①=大陸だな / ②=潮目</div>
+</div><div class="q-block" id="qblock_ns3_q2">
+  <h4>Q2. 遠洋漁業は1973年の[①]以降の燃料費の高騰や、各国の[②]の設定で減少した。</h4>
+  <div class="mchips" id="chips_ns3_q2"></div>
+  <div class="mdz-row"><span class="mdz-label">①</span><span class="mdz" id="mdz_ns3_q2_0" onclick="returnChip('ns3',2,0)">&nbsp;</span> <span class="mdz-label">②</span><span class="mdz" id="mdz_ns3_q2_1" onclick="returnChip('ns3',2,1)">&nbsp;</span></div>
+  <div class="btn-row">
+    <button class="check-btn" onclick="checkMiniBank('ns3',2)">✔ 答え合わせ</button>
+    <button class="sample-btn" onclick="showSample('ns3',2)">💡 答えを見る</button>
+  </div>
+  <div class="fb-msg" id="fb_ns3_q2"></div>
+  <div class="msample" id="samp_ns3_q2">答え: ①=オイルショック / ②=排他的経済水域</div>
+</div><div class="q-block" id="qblock_ns3_q3">
+  <h4>Q3. 遠い海で数十日から数か月かけて行う漁業は？</h4>
+  <div class="choice-list" id="choices_ns3_q3"><button class="choice-btn" id="ch_ns3_q3_0" onclick="pick4('ns3',3,0,2,'ns3_q3')">養殖業</button><button class="choice-btn" id="ch_ns3_q3_1" onclick="pick4('ns3',3,1,2,'ns3_q3')">沿岸漁業</button><button class="choice-btn" id="ch_ns3_q3_2" onclick="pick4('ns3',3,2,2,'ns3_q3')">遠洋漁業</button><button class="choice-btn" id="ch_ns3_q3_3" onclick="pick4('ns3',3,3,2,'ns3_q3')">沖合漁業</button></div>
+  <div class="fb-msg" id="fb_ns3_q3"></div>
+  <div class="msample" id="samp_ns3_q3">正解: 遠洋漁業　遠洋漁業です。</div>
+</div><div class="q-block" id="qblock_ns3_q4">
+  <h4>Q4. 日本から2〜3日で帰れる漁場で行う漁業は？</h4>
+  <div class="choice-list" id="choices_ns3_q4"><button class="choice-btn" id="ch_ns3_q4_0" onclick="pick4('ns3',4,0,2,'ns3_q4')">遠洋漁業</button><button class="choice-btn" id="ch_ns3_q4_1" onclick="pick4('ns3',4,1,2,'ns3_q4')">栽培漁業</button><button class="choice-btn" id="ch_ns3_q4_2" onclick="pick4('ns3',4,2,2,'ns3_q4')">沖合漁業</button><button class="choice-btn" id="ch_ns3_q4_3" onclick="pick4('ns3',4,3,2,'ns3_q4')">沿岸漁業</button></div>
+  <div class="fb-msg" id="fb_ns3_q4"></div>
+  <div class="msample" id="samp_ns3_q4">正解: 沖合漁業　沖合漁業です。</div>
+</div><div class="q-block" id="qblock_ns3_q5">
+  <h4>Q5. いけすの中で魚を育てる漁業は？</h4>
+  <div class="choice-list" id="choices_ns3_q5"><button class="choice-btn" id="ch_ns3_q5_0" onclick="pick4('ns3',5,0,3,'ns3_q5')">沿岸漁業</button><button class="choice-btn" id="ch_ns3_q5_1" onclick="pick4('ns3',5,1,3,'ns3_q5')">沖合漁業</button><button class="choice-btn" id="ch_ns3_q5_2" onclick="pick4('ns3',5,2,3,'ns3_q5')">遠洋漁業</button><button class="choice-btn" id="ch_ns3_q5_3" onclick="pick4('ns3',5,3,3,'ns3_q5')">養殖業</button></div>
+  <div class="fb-msg" id="fb_ns3_q5"></div>
+  <div class="msample" id="samp_ns3_q5">正解: 養殖業　養殖業です。</div>
+</div><div class="q-block" id="qblock_ns3_q6">
+  <h4>Q6. 稚魚を放流し、大きくなってからとる漁業を何といいますか。</h4>
+  <div class="choice-list" id="choices_ns3_q6"><button class="choice-btn" id="ch_ns3_q6_0" onclick="pick4('ns3',6,0,0,'ns3_q6')">栽培漁業</button><button class="choice-btn" id="ch_ns3_q6_1" onclick="pick4('ns3',6,1,0,'ns3_q6')">遠洋漁業</button><button class="choice-btn" id="ch_ns3_q6_2" onclick="pick4('ns3',6,2,0,'ns3_q6')">沿岸漁業</button><button class="choice-btn" id="ch_ns3_q6_3" onclick="pick4('ns3',6,3,0,'ns3_q6')">近郊農業</button></div>
+  <div class="fb-msg" id="fb_ns3_q6"></div>
+  <div class="msample" id="samp_ns3_q6">正解: 栽培漁業　栽培漁業です。</div>
+</div><div class="q-block" id="qblock_ns3_q7">
+  <h4>Q7. 沖合漁業が減少した理由として、あてはまるのは？</h4>
+  <div class="choice-list" id="choices_ns3_q7"><button class="choice-btn" id="ch_ns3_q7_0" onclick="pick4('ns3',7,0,0,'ns3_q7')">マイワシが乱獲や水質汚染などで減った</button><button class="choice-btn" id="ch_ns3_q7_1" onclick="pick4('ns3',7,1,0,'ns3_q7')">石炭が不足した</button><button class="choice-btn" id="ch_ns3_q7_2" onclick="pick4('ns3',7,2,0,'ns3_q7')">マグロが増えすぎた</button><button class="choice-btn" id="ch_ns3_q7_3" onclick="pick4('ns3',7,3,0,'ns3_q7')">大陸だながなくなった</button></div>
+  <div class="fb-msg" id="fb_ns3_q7"></div>
+  <div class="msample" id="samp_ns3_q7">正解: マイワシが乱獲や水質汚染などで減った　1980年代から世界的にマイワシが減少しました。</div>
+</div><div class="q-block" id="qblock_ns3_q8">
+  <h4>Q8. 各国が排他的経済水域を設定したことで、とくに減少した漁業は？</h4>
+  <div class="choice-list" id="choices_ns3_q8"><button class="choice-btn" id="ch_ns3_q8_0" onclick="pick4('ns3',8,0,1,'ns3_q8')">栽培漁業</button><button class="choice-btn" id="ch_ns3_q8_1" onclick="pick4('ns3',8,1,1,'ns3_q8')">遠洋漁業</button><button class="choice-btn" id="ch_ns3_q8_2" onclick="pick4('ns3',8,2,1,'ns3_q8')">養殖業</button><button class="choice-btn" id="ch_ns3_q8_3" onclick="pick4('ns3',8,3,1,'ns3_q8')">沿岸漁業</button></div>
+  <div class="fb-msg" id="fb_ns3_q8"></div>
+  <div class="msample" id="samp_ns3_q8">正解: 遠洋漁業　他国の水域で漁ができなくなり、遠洋漁業が減りました。</div>
+</div>
+      <div class="pass-banner" id="pass_ns3">🎉 この単元クリア！すばらしい！ 🎉</div>
+    </div>
+  </div>
+</div>
+
+</div><!-- /units -->
+
+<div class="bottom-nav">
+  <a class="nav-btn nav-back" href="geo_index.html">← 単元一覧に戻る</a>
+  <span class="nav-btn nav-disabled">次の単元へ（準備中）→</span>
+</div>
+<script>
+
+const miniState = {};
+const miniScore = {};
+const miniTotal = {};
+const miniDone = {};
+
+
+miniScore['ns1'] = 0; miniTotal['ns1'] = 8; miniDone['ns1'] = [false, false, false, false, false, false, false, false];
+miniScore['ns2'] = 0; miniTotal['ns2'] = 8; miniDone['ns2'] = [false, false, false, false, false, false, false, false];
+miniScore['ns3'] = 0; miniTotal['ns3'] = 8; miniDone['ns3'] = [false, false, false, false, false, false, false, false];
+
+// ============================================================
+// Toggle mini section
+// ============================================================
+function toggleMini(secId) {
+  const el = document.getElementById('mini_' + secId);
+  el.classList.toggle('open');
+}
+
+// ============================================================
+// Word bank: initialize
+// ============================================================
+function initMiniBank(secId, qNum, words, answers, freeGroups) {
+  const key = secId + '_q' + qNum;
+  miniState[key] = {
+    words: [...words],
+    answers: [...answers],
+    filled: new Array(answers.length).fill(null),
+    chipUsed: new Array(words.length).fill(false),
+    freeGroups: freeGroups || []
+  };
+  // Build chips in shuffled order
+  const container = document.getElementById('chips_' + key);
+  if (!container) return;
+  container.innerHTML = '';
+  const order = [...Array(words.length).keys()];
+  for (let i = order.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [order[i], order[j]] = [order[j], order[i]];
+  }
+  order.forEach(i => {
+    const btn = document.createElement('button');
+    btn.className = 'mchip';
+    btn.id = 'chip_' + key + '_' + i;
+    btn.textContent = words[i];
+    btn.onclick = () => fillMDZ(secId, qNum, i);
+    container.appendChild(btn);
+  });
+}
+
+// ============================================================
+// Fill blank
+// ============================================================
+function fillMDZ(secId, qNum, chipIdx) {
+  const key = secId + '_q' + qNum;
+  const st = miniState[key];
+  if (!st || st.chipUsed[chipIdx]) return;
+  // Find first empty blank
+  const emptyIdx = st.filled.findIndex(v => v === null);
+  if (emptyIdx < 0) return;
+  st.filled[emptyIdx] = chipIdx;
+  st.chipUsed[chipIdx] = true;
+  document.getElementById('chip_' + key + '_' + chipIdx).classList.add('used');
+  const mdz = document.getElementById('mdz_' + key + '_' + emptyIdx);
+  if (mdz) { mdz.textContent = st.words[chipIdx]; mdz.classList.add('filled'); }
+}
+
+// ============================================================
+// Return chip (click on filled blank)
+// ============================================================
+function returnChip(secId, qNum, blankIdx) {
+  const key = secId + '_q' + qNum;
+  const st = miniState[key];
+  if (!st || st.filled[blankIdx] === null) return;
+  const chipIdx = st.filled[blankIdx];
+  st.filled[blankIdx] = null;
+  st.chipUsed[chipIdx] = false;
+  document.getElementById('chip_' + key + '_' + chipIdx).classList.remove('used');
+  const mdz = document.getElementById('mdz_' + key + '_' + blankIdx);
+  if (mdz) { mdz.textContent = '\u00a0'; mdz.className = 'mdz'; }
+}
+
+// ============================================================
+// Check word bank answer
+// ============================================================
+function checkMiniBank(secId, qNum) {
+  const key = secId + '_q' + qNum;
+  const st = miniState[key];
+  if (!st) return;
+  // Pre-compute which blank indices belong to freeGroups and whether each group is satisfied
+  const freeBlankSet = new Set();
+  const freeBlankCorrect = {};
+  (st.freeGroups || []).forEach(group => {
+    const filledVals = group.map(bi => st.filled[bi] !== null ? st.words[st.filled[bi]].replace(/（.*?）/,'') : null);
+    const correctVals = group.map(bi => st.answers[bi].replace(/（.*?）/,'')).slice().sort();
+    const filledSorted = [...filledVals].sort();
+    const groupOK = filledVals.every(v => v !== null) && filledSorted.every((v,i) => v === correctVals[i]);
+    group.forEach(bi => { freeBlankSet.add(bi); freeBlankCorrect[bi] = groupOK; });
+  });
+
+  let allCorrect = true;
+  st.filled.forEach((chipIdx, bi) => {
+    const mdz = document.getElementById('mdz_' + key + '_' + bi);
+    if (!mdz) return;
+    if (chipIdx === null) { allCorrect = false; return; }
+    let isCorrect;
+    if (freeBlankSet.has(bi)) {
+      isCorrect = freeBlankCorrect[bi];
+    } else {
+      const word = st.words[chipIdx];
+      const correct = st.answers[bi];
+      isCorrect = (word === correct || word.replace(/（.*?）/,'') === correct.replace(/（.*?）/,''));
+    }
+    if (isCorrect) {
+      mdz.classList.remove('wrong'); mdz.classList.add('correct');
+    } else {
+      mdz.classList.remove('correct'); mdz.classList.add('wrong');
+      allCorrect = false;
+    }
+  });
+  const fb = document.getElementById('fb_' + key);
+  if (allCorrect) {
+    if (fb) fb.textContent = '✅ 正解！すばらしい！';
+    markPass(secId, qNum - 1);
+    flowerPetals();
+  } else {
+    if (fb) fb.textContent = '❌ もう一度確認しよう！';
+  }
+}
+
+// ============================================================
+// Show sample answer
+// ============================================================
+function showSample(secId, qNum) {
+  const key = secId + '_q' + qNum;
+  const el = document.getElementById('samp_' + key);
+  if (el) el.classList.toggle('show');
+}
+
+// ============================================================
+// 4-choice picker
+// ============================================================
+function pick4(secId, qNum, chosen, correct, qid) {
+  const btns = document.querySelectorAll('#choices_' + qid + ' .choice-btn');
+  btns.forEach(b => b.disabled = true);
+  const fb = document.getElementById('fb_' + qid);
+  if (chosen === correct) {
+    btns[chosen].classList.add('correct');
+    if (fb) fb.textContent = '✅ 正解！';
+    markPass(secId, qNum - 1);
+    flowerPetals();
+  } else {
+    btns[chosen].classList.add('wrong');
+    btns[correct].classList.add('correct');
+    if (fb) fb.textContent = '❌ 残念！正解は上の緑のボタンです。';
+    document.getElementById('samp_' + qid).classList.add('show');
+  }
+}
+
+// ============================================================
+// Mark pass & check unit completion
+// ============================================================
+function markPass(secId, qIdx) {
+  if (miniDone[secId][qIdx]) return;
+  miniDone[secId][qIdx] = true;
+  miniScore[secId]++;
+  const pip = document.getElementById('pip_' + secId + '_' + (qIdx + 1));
+  if (pip) pip.classList.add('pass');
+  const badge = document.getElementById('mini-badge-' + secId);
+  if (badge) badge.textContent = miniScore[secId] + ' / ' + miniTotal[secId];
+  if (miniScore[secId] >= miniTotal[secId]) {
+    const banner = document.getElementById('pass_' + secId);
+    if (banner) banner.classList.add('show');
+    fireConfetti();
+  }
+}
+
+// ============================================================
+// Flower petals animation (single question correct)
+// ============================================================
+function flowerPetals() {
+  const canvas = document.getElementById('confetti-canvas');
+  const ctx = canvas.getContext('2d');
+  canvas.width = window.innerWidth; canvas.height = window.innerHeight;
+  const petals = [];
+  const colors = ['#f472b6','#fb7185','#fbbf24','#34d399','#60a5fa','#a78bfa'];
+  for (let i = 0; i < 60; i++) {
+    petals.push({
+      x: Math.random() * canvas.width,
+      y: -20 - Math.random() * 200,
+      r: 4 + Math.random() * 6,
+      color: colors[Math.floor(Math.random() * colors.length)],
+      vx: (Math.random() - 0.5) * 3,
+      vy: 2 + Math.random() * 3,
+      rot: Math.random() * Math.PI * 2,
+      rotV: (Math.random() - 0.5) * 0.15
+    });
+  }
+  let frame = 0;
+  function draw() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    petals.forEach(p => {
+      ctx.save();
+      ctx.translate(p.x, p.y);
+      ctx.rotate(p.rot);
+      ctx.fillStyle = p.color;
+      ctx.beginPath();
+      ctx.ellipse(0, 0, p.r, p.r * 0.55, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+      p.x += p.vx; p.y += p.vy; p.rot += p.rotV;
+    });
+    frame++;
+    if (frame < 80) requestAnimationFrame(draw);
+    else ctx.clearRect(0, 0, canvas.width, canvas.height);
+  }
+  draw();
+}
+
+// ============================================================
+// Confetti (unit complete)
+// ============================================================
+function fireConfetti() {
+  const canvas = document.getElementById('confetti-canvas');
+  const ctx = canvas.getContext('2d');
+  canvas.width = window.innerWidth; canvas.height = window.innerHeight;
+  const pieces = [];
+  const colors = ['#f472b6','#fbbf24','#34d399','#60a5fa','#a78bfa','#fb7185','#fff'];
+  for (let i = 0; i < 150; i++) {
+    pieces.push({
+      x: Math.random() * canvas.width,
+      y: -20 - Math.random() * 300,
+      w: 8 + Math.random() * 10,
+      h: 4 + Math.random() * 6,
+      color: colors[Math.floor(Math.random() * colors.length)],
+      vx: (Math.random() - 0.5) * 5,
+      vy: 3 + Math.random() * 4,
+      rot: Math.random() * Math.PI * 2,
+      rotV: (Math.random() - 0.5) * 0.2
+    });
+  }
+  let frame2 = 0;
+  function draw2() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    pieces.forEach(p => {
+      ctx.save();
+      ctx.translate(p.x, p.y);
+      ctx.rotate(p.rot);
+      ctx.fillStyle = p.color;
+      ctx.fillRect(-p.w/2, -p.h/2, p.w, p.h);
+      ctx.restore();
+      p.x += p.vx; p.y += p.vy; p.rot += p.rotV;
+    });
+    frame2++;
+    if (frame2 < 140) requestAnimationFrame(draw2);
+    else ctx.clearRect(0, 0, canvas.width, canvas.height);
+  }
+  draw2();
+}
+
+
+
+// Initialize all word banks
+initMiniBank('ns1',1,["中国", "アメリカ"],["中国", "アメリカ"],[]);
+initMiniBank('ns1',2,["アジア", "飼料"],["アジア", "飼料"],[]);
+initMiniBank('ns2',1,["促成", "抑制"],["促成", "抑制"],[]);
+initMiniBank('ns2',2,["近郊", "高冷地"],["近郊", "高冷地"],[]);
+initMiniBank('ns3',1,["大陸だな", "潮目"],["大陸だな", "潮目"],[]);
+initMiniBank('ns3',2,["オイルショック", "排他的経済水域"],["オイルショック", "排他的経済水域"],[]);
+</script>
+</body></html>
